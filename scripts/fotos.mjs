@@ -6,7 +6,7 @@ import { CAPA } from './capa.mjs';
 const UA = 'SoldadosYConstitucionAlDia/1.0 (https://github.com/haroldco45/soldados-y-constitucion-al-dia; app ciudadana de Vibras Positivas HM)';
 const SLOTS = [
   { id: 'soldados', q: ['Ejército Nacional de Colombia soldados', 'soldados Ejército de Colombia', 'Colombian Army soldiers', 'National Army of Colombia'], debe: /ej[eé]rcito|army|soldad|soldier|militar|military/i, no: /retrato|portrait|general |medalla|uniforme de gala/i },
-  { id: 'desfile', q: ['desfile militar 20 de julio Bogotá', 'desfile militar Colombia', 'Colombian military parade'], debe: /desfile|parade|militar|military/i },
+  { id: 'desfile', q: ['Colombian Army soldiers training', 'Colombian Army soldiers patrol', 'Ejército Nacional de Colombia patrulla', 'Colombian Army soldiers'], debe: /army|ej[eé]rcito|soldier|soldad/i, no: /retrato|portrait|puentes|desfile|parade|general |ministr|presidente|president/i },
   { id: 'plaza', q: ['Plaza de Bolívar Bogotá', 'Capitolio Nacional Plaza de Bolívar', 'Bogotá Plaza de Bolívar'], debe: /bol[ií]var|capitolio/i },
   { id: 'narino', q: ['Casa de Nariño', 'Casa de Nariño Bogotá fachada', 'Palacio de Nariño'], debe: /nari[ñn]o/i },
   { id: 'campesinos', q: ['campesinos Colombia cultivo', 'agricultores Colombia campo', 'Colombian farmers', 'campesino Boyacá'], debe: /campesin|agricult|farmer|cultivo|cosecha|harvest/i },
