@@ -1,0 +1,9 @@
+/* Soldados y Constitución al Día — ajustes propios */
+.cita{margin:18px 0 22px;max-width:760px;padding:18px 22px;border-left:5px solid var(--oro);background:rgba(11,20,36,.55);backdrop-filter:blur(8px);border-radius:0 var(--r) var(--r) 0;font-size:17px;line-height:1.5;font-style:italic}
+.cita footer{margin-top:8px;font-style:normal;font-size:13px;opacity:.8}
+.cita footer a{color:var(--oro2)}
+.vm-tag{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+.vs-c .vs-lado{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--oro2)}
+.v-lado{--v:#c8102e}.v-cifra{--v:#d98a00}
+.hero-fotos div{filter:saturate(1.05) contrast(1.05)}
+@media (max-width:860px){.vs{grid-template-columns:1fr}.vs-x{justify-self:center}.cita{font-size:15px}}

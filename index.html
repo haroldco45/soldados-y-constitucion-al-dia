@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soldados y Constitución al Día — el llamado a los soldados, la ley y las cifras</title>
+<meta name="description" content="Seguimiento ciudadano al llamado del expresidente Petro a los soldados a reunirse con obreros y campesinos: qué dice la Constitución, las dos posturas, las cifras en disputa, encuesta, noticias cada 30 minutos y derecho de petición.">
+<meta name="theme-color" content="#0b1424">
+<link rel="canonical" href="https://soldados-y-constitucion-al-dia.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vibras Positivas HM">
+<meta property="og:title" content="Soldados y Constitución al Día — ¿qué dice la ley del llamado a los soldados?">
+<meta property="og:description" content="La fuerza pública no es deliberante (art. 219). Conozca las dos posturas, las cifras en disputa, vote la encuesta y envíe el derecho de petición.">
+<meta property="og:url" content="https://soldados-y-constitucion-al-dia.netlify.app/">
+<meta property="og:image" content="https://raw.githubusercontent.com/haroldco45/soldados-y-constitucion-al-dia/main/portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Soldados y Constitución al Día">
+<meta name="twitter:description" content="El llamado a los soldados: qué dice la Constitución, las dos posturas y el derecho de petición.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/haroldco45/soldados-y-constitucion-al-dia/main/portada.jpg">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="extra.css?v=1">
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="#inicio"><span class="marca-mw">SC</span><span>Soldados y Constitución <b>al Día</b></span></a>
+  <nav class="menu">
+    <a href="#hoy" data-i18n="nav_hoy">Hoy</a>
+    <a href="#ley" data-i18n="nav_ley">La ley</a>
+    <a href="#posturas" data-i18n="nav_posturas">Dos posturas</a>
+    <a href="#encuesta" data-i18n="nav_encuesta">Encuesta</a>
+    <a href="#peticion" data-i18n="nav_peticion">Petición</a>
+  </nav>
+  <div class="acciones">
+    <button class="btn-lang" id="btnLang" aria-label="Cambiar idioma">EN</button>
+    <button class="btn-act" id="btnActualizar"><span class="giro"></span><span data-i18n="actualizar">Actualizar</span></button>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-fotos" id="heroFotos"></div>
+  <div class="hero-velo"></div>
+  <div class="hero-in">
+    <div class="pildora"><i></i><span data-i18n="hero_pildora">Seguimiento ciudadano · Fuerza pública y Constitución</span></div>
+    <h1 data-i18n="hero_titulo">El llamado a los soldados: ¿qué dice la Constitución?</h1>
+    <p class="hero-sub" data-i18n="hero_sub">El expresidente Gustavo Petro invitó a los soldados a reunirse con obreros y campesinos. El Gobierno lo ve como un llamado ilegal a la tropa; él dice que defiende la vida de los soldados. Aquí están la ley, las dos posturas, las cifras y cómo exigir respuestas.</p>
+    <blockquote class="cita" id="cita"></blockquote>
+    <div class="marcador" id="marcador"></div>
+    <p class="hero-pie" data-i18n="hero_pie">Fotos reales del Ejército de Colombia, la Plaza de Bolívar y el campo colombiano.</p>
+  </div>
+</section>
+
+<div class="cinta"><div class="cinta-in" id="cinta"></div></div>
+
+<main>
+
+<section class="bloque" id="hoy">
+  <div class="cab">
+    <h2 data-i18n="hoy_t">Hoy</h2>
+    <span class="vivo"><i></i><span id="hoyFecha"></span></span>
+  </div>
+  <p class="intro" data-i18n="hoy_i">Lo último sobre el llamado a los soldados, la respuesta del Gobierno, los antidrones y las denuncias. Se actualiza cada vez que usted entra y el robot trae noticias nuevas cada 30 minutos.</p>
+  <div class="buscador">
+    <input id="q" type="search" data-i18n-ph="buscar_ph" placeholder="Buscar en vivo: Petro soldados, ministro Mora, antidrones…">
+    <button id="btnBuscar" data-i18n="buscar">Buscar</button>
+  </div>
+  <div class="rapidas" id="rapidas"></div>
+  <div class="estado-busq" id="estadoBusq"></div>
+  <div class="tarjetas" id="hoyLista"></div>
+</section>
+
+<section class="bloque oscuro foto-banda" id="ley">
+  <h2 data-i18n="ley_t">Lo que dice la ley</h2>
+  <p class="intro" data-i18n="ley_i">Los artículos que se están citando en este debate, en palabras sencillas y con su fuente. Que haya o no delito solo lo decide un juez.</p>
+  <div class="vm" id="listaLey"></div>
+</section>
+
+<section class="bloque gris" id="posturas">
+  <h2 data-i18n="po_t">Las dos posturas</h2>
+  <p class="intro" data-i18n="po_i">Lo que dice cada lado, con sus propias razones. Usted saca sus conclusiones.</p>
+  <div class="vs" id="vs"></div>
+</section>
+
+<section class="bloque region foto-banda" id="encuesta">
+  <h2 data-i18n="en_t">Encuesta: ¿usted qué dice?</h2>
+  <p class="intro" data-i18n="en_i">Vote y vea al instante cómo va. Un voto por celular; puede cambiarlo cuando quiera.</p>
+  <div class="encuestas" id="encuestas"></div>
+  <p class="mini" style="margin-top:14px" data-i18n="en_nota">Encuesta ciudadana informal, no es una medición estadística. La app no guarda su nombre ni sus datos.</p>
+</section>
+
+<section class="bloque oscuro" id="disputa">
+  <h2 data-i18n="di_t">Las cifras en disputa</h2>
+  <p class="intro" data-i18n="di_i">Detrás del llamado hay una pelea por los antidrones y por los soldados caídos. Esto dice cada parte.</p>
+  <div class="vm" id="listaDisputa"></div>
+</section>
+
+<section class="bloque gris" id="hacer">
+  <h2 data-i18n="ha_t">¿Y el ciudadano de a pie qué puede hacer?</h2>
+  <p class="intro" data-i18n="ha_i">Caminos legales y concretos, sirven para cualquier ciudadano piense lo que piense del caso.</p>
+  <div class="acciones-l" id="listaAcciones"></div>
+</section>
+
+<section class="bloque" id="linea">
+  <h2 data-i18n="li_t">Cómo llegamos hasta aquí</h2>
+  <ol class="linea" id="lineaT"></ol>
+</section>
+
+<section class="bloque oscuro foto-banda" id="quienresponde">
+  <h2 data-i18n="qu_t">¿Quién responde?</h2>
+  <p class="intro" data-i18n="qu_i">Las autoridades que deben investigar o dar las cifras. A todas les llega la petición de abajo.</p>
+  <div class="regiones" id="autoridades"></div>
+</section>
+
+<section class="bloque" id="videos">
+  <h2 data-i18n="vi_t">Videos reales</h2>
+  <p class="intro" data-i18n="vi_i">Reportajes y debates sobre el caso. El robot busca videos nuevos cada 30 minutos.</p>
+  <div class="reproductor" id="reproductor"></div>
+  <div class="videos" id="listaVideos"></div>
+</section>
+
+<section class="bloque gris" id="preguntas">
+  <h2 data-i18n="pg_t">Lo que queremos saber</h2>
+  <div class="preguntas" id="listaPreguntas"></div>
+</section>
+
+<section class="bloque peticion" id="peticion">
+  <h2 data-i18n="pe_t">Derecho de petición: que nos digan qué pasó</h2>
+  <p class="intro" data-i18n="pe_i">Llene sus datos y envíe una sola petición a todas las entidades a la vez. Deben responder en 15 días hábiles, o 10 si se pide información (artículo 23 de la Constitución y Ley 1755 de 2015). Si una entidad no es la competente, debe pasarla a la que sí.</p>
+  <div class="pet-grid">
+    <form id="formPet" class="pet-form">
+      <label><span data-i18n="pe_nombre">Nombre completo</span><input name="nombre" required></label>
+      <label><span data-i18n="pe_cc">Cédula</span><input name="cc" inputmode="numeric" required></label>
+      <label><span data-i18n="pe_ciudad">Ciudad</span><input name="ciudad" value="Caucasia, Antioquia" required></label>
+      <label><span data-i18n="pe_correo">Su correo para la respuesta</span><input name="correo" type="email" required></label>
+      <label><span data-i18n="pe_tel">Celular (opcional)</span><input name="tel" inputmode="tel"></label>
+      <label><span data-i18n="pe_soy">Usted es</span><select name="soy" id="selSoy"></select></label>
+      <div class="pet-dest"><span data-i18n="pe_dest">Se envía a</span><ul id="destinos"></ul></div>
+      <div class="pet-botones">
+        <button type="submit" class="btn-prim" data-i18n="pe_enviar">Enviar a todas las entidades</button>
+        <button type="button" id="btnGmail" class="btn-sec" data-i18n="pe_gmail">Abrir en Gmail</button>
+        <button type="button" id="btnCopiar" class="btn-sec" data-i18n="pe_copiar">Copiar texto</button>
+      </div>
+      <p class="mini" data-i18n="pe_nota">La app no guarda sus datos: el correo sale desde su propia cuenta. El Ministerio de Defensa y la Cámara reciben peticiones en sus formularios web: copie el texto y péguelo allí. Revise los correos antes de enviar; pueden cambiar.</p>
+    </form>
+    <pre class="pet-texto" id="petTexto"></pre>
+  </div>
+</section>
+
+<section class="bloque" id="fuentes">
+  <h2 data-i18n="fu_t">Todas las noticias</h2>
+  <div class="lista-fuentes" id="todas"></div>
+  <button class="btn-sec centro" id="btnMas" data-i18n="ver_mas">Ver más</button>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div>
+    <b>Vibras Positivas HM</b>
+    <p data-i18n="pie_txt">App ciudadana independiente. No es del Gobierno, de las Fuerzas Militares, de Petro ni de ningún partido. Presenta las dos posturas y los datos vienen de medios y entidades públicas, siempre con su fuente.</p>
+    <p class="mini" id="creditosFotos"></p>
+    <p>Caucasia, Antioquia · WhatsApp <a href="https://wa.me/573117700431">311 770 0431</a></p>
+  </div>
+  <div class="pie-der">
+    <button class="btn-prim" id="btnCompartir" data-i18n="compartir">Compartir por WhatsApp</button>
+    <p class="mini" id="robotHora"></p>
+  </div>
+</footer>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
