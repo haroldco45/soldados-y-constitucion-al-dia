@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T22:53:21.168Z",
+ "actualizado": "2026-12-14T22:54:58.157Z",
  "items": [
   {
    "titulo": "Ministro de Defensa envió duro mensaje a Gustavo Petro por sistema antidrones",
@@ -11,10 +11,11 @@
   },
   {
    "titulo": "Ministro de Defensa reta a Petro a demostrar que dejó $800.000 millones para sistemas antidrones",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2dfRzFGUEJqYU1wSFczcWpPSjRiREtHQl9KR2txa1JCY1ZlTEZhaVY3aFBjZjBHcFd1NEN2RnRkaVkwZ1dOSHpFOUszMks2UHlMclQwZWFPVUhucTEzN1JoTkNRbDVUUlMxcHVWRWpQY1VLd1dwZDctWDZDbEhuNGYyUi15M1VIMTdHNXotT1ZKV0k0U2UzWElwekY2Q196d2hJU1ZrSTJhVHNua1Fva2ViM0xBZF9jTlZiUzNMQmY1NlB1VFEzT2lCc09aQ0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2dfRzFGUEJqYU1wSFczcWpPSjRiREtHQl9KR2txa1JCY1ZlTEZhaVY3aFBjZjBHcFd1NEN2RnRkaVkwZ1dOSHpFOUszMks2UHlMclQwZWFPVUhucTEzN1JoTkNRbDVUUlMxcHVWRWpQY1VLd1dwZDctWDZDbEhuNGYyUi15M1VIMTdHNXotT1ZKV0k0U2UzWElwekY2Q196d2hJU1ZrSTJhVHNua1Fva2ViM0xBZF9jTlZiUzNMQmY1NlB1VFEzT2lCc09aQ0E?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "elespaciodigital",
    "fecha": "2026-12-14T20:25:45.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ministro de Defensa retó a Gustavo Petro a probar si dejó $800.000 millones para sistemas antidrones",
@@ -62,17 +63,18 @@
   },
   {
    "titulo": "Oleada de ataques contra la Fuerza Pública deja seis militares muertos en Colombia",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzlYTFRSQTEwbXRkX3JuRkhiQVpRTEgzdk1iWXdtekdCU2JaRmNJNWNfdFlFQVBONkUwNjRKNkhzV181TWcyQlV3T2N5dU1sa1RMRGF1X05iN0EyV0o0T2FsVzE1UGgyWklqUmxmVUZPX3oyVjR4SlpYWlpqc3Q0SnhLSHpkWWdKZllWWDRFT21qaTA0bi1KMEdB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzlYTFRSQTEwbXRkX3JuRkhiQVpRTEgzdk1iWXdtekdCU2JaRmNJNWNfdFlFQVBONkUwNjRKNkhzV181TWcyQlV3T2N5dU1sa1RMRGF1X05iN0EyV0o0T2FsVzE1UGgyWklqUmxmVUZPX3oyVjR4SlpYWlpqc3Q0SnhLSHpkWWdKZllWWDRFT21qaTA0bi1KMEdB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "teleSUR",
    "fecha": "2026-12-14T11:13:28.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "«Deje de mentirle al país»: Mindefensa enfrenta a Petro por polémica sobre las operaciones militares",
    "url": "https://rionoticias.co/deje-de-mentirle-al-pais-mindefensa-enfrenta-a-petro-por-polemica-sobre-las-operaciones-militares/",
    "fuente": "RÍO NOTICIAS",
    "fecha": "2026-12-14T07:06:00.000Z",
-   "imagen": ""
+   "imagen": "https://rionoticias.co/wp-content/uploads/2026/12/IMAGEN-DE-REFERENCIA-DE-LA-NOTICIA-2026-12-14T100554.012.png"
   },
   {
    "titulo": "“A Abelardo no le importa que mueran, sino salir cómicamente en televisión”: Petro les pide a los soldados, campesinos y obreros que se unan",
@@ -86,7 +88,7 @@
    "url": "https://www.elcolombiano.com/colombia/atentados-norte-de-santander-guerra-drones-fuerza-publica-JA44779198",
    "fuente": "El Colombiano",
    "fecha": "2026-12-14T05:13:00.000Z",
-   "imagen": ""
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/CSCD/militares-1-1_52370934_20261214071942.jpg"
   },
   {
    "titulo": "Invito a los soldados a reunirse con los obreros, obreras de los barrios, con los campesinos en las veredas y plantear la defensa del ejército de Colombia que Abelardo esta destruyendo en su estrategia equivocada de lanzar ofensivas sin tener armas de def",
@@ -101,13 +103,21 @@
    "url": "https://www.eltiempo.com/politica/partidos-politicos/usted-no-tiene-autoridad-moral-dura-respuesta-del-ministro-de-defensa-jorge-mora-al-expresidente-gustavo-petro-por-supuesto-escudo-antidrones-3609241",
    "fuente": "El Tiempo",
    "fecha": "2026-12-14T03:56:00.000Z",
-   "imagen": ""
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/16/6aaaebc4ed1c7.r_d.641-326-0.jpeg"
   },
   {
    "titulo": "Seis militares muertos por un ataque con drones en Colombia: De la Espriella segura que los responsables \"pagarán con sangre\"",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ2NBVVFNS3A3WWRGNXNEWm9lWkl0Qko2ejctZmJ2T1FkUjZXejZCbEppaXJoNTFFTjJBTllDLTRYWV9ueVpiNlJCMTJ5LWdKMXZMX1cwMXN3R3Q5RTEtZThsMUtiQmNVb0dKWlBkR3Bhank3VTViOGxKWnp6Y2ozaWJvdWhuellkN2xCZW1KY2VpNTVBaW9uWGw3NjhIVjVOdkVXT3VrSkZDb29CWVVrQ3BtLWREMFdMY2dBNGFkSE1vY0ExTER3alJkWUNzWGZzMmJsa2c2RF83UkF1N01rbW13WWbSAfgBQVVfeXFMUElKRWdPa2U3dVFPVmpjTlhiT2NIekRYQzBKOWstd0I4WlFnczJFclJIMUtHaWZDZGpIS3Q4ZUt6NnpBc2NjQXZraFBXWnFJS2s3elNMaWVXd3Jvc2Nfc3p1YmhkUjhscGdKMFRRU1VvbnFlNmo0VFY3ZFFKNEItLVJNSDVZLWFuSkVqU1VETlhBUExSdjBLWHc0UWxCNWlJRWpWSzllODZxbUt6Y1R6Wmd6S3diRFVPb0RGcFdPMG5pZGtiM1FfY3lpbUhjSE10ZDAwaWk1TzBFS3FNWW1CQXZhQzFwWTA0YmhpZEozZEN5SGl3c3hLZVM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ2NBVVFNS3A3WWRGNXNEWm9lWkl0Qko2ejctZmJ2T1FkUjZXejZCbEppaXJoNTFFTjJBTllDLTRYWV9ueVpiNlJCMTJ5LWdKMXZMX1cwMXN3R3Q5RTEtZThsMUtiQmNVb0dKWlBkR3Bhank3VTViOGxKWnp6Y2ozaWJvdWhuellkN2xCZW1KY2VpNTVBaW9uWGw3NjhIVjVOdkVXT3VrSkZDb29CWVVrQ3BtLWREMFdMY2dBNGFkSE1vY0ExTER3alJkWUNzWGZzMmJsa2c2RF83UkF1N01rbW13WWbSAfgBQVVfeXFMUElKRWdPa2U3dVFPVmpjTlhiT2NIekRYQzBKOWstd0I4WlFnczJFclJIMUtHaWZDZGpIS3Q4ZUt6NnpBc2NjQXZraFBXWnFJS2s3elNMaWVXd3Jvc2Nfc3p1YmhkUjhscGdKMFRRU1VvbnFlNmo0VFY3ZFFKNEItLVJNSDVZLWFuSkVqU1VETlhBUExSdjBLWHc0UWxCNWlJRWpWSzllODZxbUt6Y1R6Wmd6S3diRFVPb0RGcFdPMG5pZGtiM1FfY3lpbUhjSE10ZDAwaWk1TzBFS3FNWW1CQXZhQzFwWTA0YmhpZEozZEN5SGl3c3hLZVM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Destape",
    "fecha": "2026-12-13T21:59:13.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Dos ataques contra el Ejército de Colombia dejan seis soldados muertos y nueve heridos",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcm43M0NHcEJOZTZSOG10OHVGVDJTVlB1MmYwQllxZndOQ1ZZN3NySTlTRHBxZTd2SjNLaG9fYTUtb296bjU3d1NnYVcwY1JLZUVfSk04U244WV8wRE8xQWJuWUZEZ3BpZy15cnZ3Y0NiWTlPc1FSUGctSzZ6TmpSWXBVVHB0UHBpZDlCYUNRQklyQm03SWt2RkVQVDVybFdxNUlwckhvYzJCY3dCVHY3aHMtY2UyQTMzVWpaOUtzQVYwQW5iTGRINEVBVkVORndLNmVza3Qtb1Aya3c5N0UtbTh4UW4?oc=5",
+   "fuente": "Proceso",
+   "fecha": "2026-12-13T19:32:29.000Z",
    "imagen": ""
   },
   {
@@ -120,24 +130,27 @@
   },
   {
    "titulo": "Ataque con drones en Ábrego, Norte de Santander: de la Espriella",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWFR1NlkybGRRSUdEZGJTS3BtUnBfczNvQXFDdjJhdW9QXzRyUkdESnh3bVJlWU5KQ25hRzhacXFEVFBINV9YeHJzYmM1RTZndkljNE5HdE1fRGlER3RpLXVrT2N4NVZCRFZmd2N0ZmtsOVhfUGlBdmcwb0pwaXdfMVd5VGRBbGQ3SWk1MEh3WTlCaklWQU5YeU82WVNpTDJxZWJUb1lyRklkT0QwUWV1MUxkYTc0RXM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWFR1NlkybGRRSUdEZGJTS3BtUnBfczNvQXFDdjJhdW9QXzRyUkdESnh3bVJlWU5KQ25hRzhacXFEVFBINV9YeHJzYmM1RTZndkljNE5HdE1fRGlER3RpLXVrT2N4NVZCRFZmd2N0ZmtsOVhfUGlBdmcwb0pwaXdfMVd5VGRBbGQ3SWk1MEh3WTlCaklWQU5YeU82WVNpTDJxZWJUb1lyRklkT0QwUWV1MUxkYTc0RXM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Colombia.com",
    "fecha": "2026-12-13T16:10:29.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abelardo de la Espriella rechazó el ataque con drones en Ábrego, Norte de Santander, que dejó seis militares muertos y cuatro heridos: “Los vamos a perseguir”",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWlR0SUlZc3BKYU9QN1FSeU9yRWc2elg5ci1qcUc0VWM0QmV5OFpkRC1sbmd2bzRiNmRjY0daekM1WU5aVGJ4d0tzLW45Y0JDWm5YUms1WkRQSG1JY0owck9KSks1c1BGSndURkpwTXlub0huUy16SnB5V0FLME1YdmFuYTF1RkJsczhhUTFiM1hrYjBqeERiOHhYMnZxbW5malF4WnViWmdkSlJuWlJOcE9FVzk4TmppRjQ4Ni1FWWxaZEdYdlRHZ1d3VkdFR09OUFNLU3ZpYUltcm0wUm54cU1xMHhYR21ObHEzTWJ1TlF3Vi1EM180dzFuRERLV1lSdmwtVXliVDhkaWgyU2fSAagCQVVfeXFMTjk2Z2pfNDZfbE5PR0hfby1wZHJXbThhVW94enZxcDZXRy1vYjNuRWc0c1NHRXhaWnJfdERWTzBjVmVvNWlBQS1YbUF1dnJ3VllKZDBNZW1RRC1HcElhODI5ZTRZSVdGLXV3bndOSlhtUnlFSmRQUS1MZXdROFBVeG9hdlh2WGZmX29tUXljQlZ1Z0JCOG9lLXI5ZXMzU0FoWWhuQkJ6MnlremV4bHREN0s3YkF4ZUYzUEVoUGlpcG5JWHFHZXFLQndEa1hReGdDOW9WUjRjTnBuWmdBN2Zhd2VScm1yVWpBbU0wcEtTRGt4YWxnZThwRjJ4RVhVUU4zWUpFUURicUZvMTFMMkZLbWJNUWQ2QlRjNS1yeUpMaWp3NThkbEMwa0Q?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWlR0SUlZc3BKYU9QN1FSeU9yRWc2elg5ci1qcUc0VWM0QmV5OFpkRC1sbmd2bzRiNmRjY0daekM1WU5aVGJ4d0tzLW45Y0JDWm5YUms1WkRQSG1JY0owck9KSks1c1BGSndURkpwTXlub0huUy16SnB5V0FLME1YdmFuYTF1RkJsczhhUTFiM1hrYjBqeERiOHhYMnZxbW5malF4WnViWmdkSlJuWlJOcE9FVzk4TmppRjQ4Ni1FWWxaZEdYdlRHZ1d3VkdFR09OUFNLU3ZpYUltcm0wUm54cU1xMHhYR21ObHEzTWJ1TlF3Vi1EM180dzFuRERLV1lSdmwtVXliVDhkaWgyU2fSAagCQVVfeXFMTjk2Z2pfNDZfbE5PR0hfby1wZHJXbThhVW94enZxcDZXRy1vYjNuRWc0c1NHRXhaWnJfdERWTzBjVmVvNWlBQS1YbUF1dnJ3VllKZDBNZW1RRC1HcElhODI5ZTRZSVdGLXV3bndOSlhtUnlFSmRQUS1MZXdROFBVeG9hdlh2WGZmX29tUXljQlZ1Z0JCOG9lLXI5ZXMzU0FoWWhuQkJ6MnlremV4bHREN0s3YkF4ZUYzUEVoUGlpcG5JWHFHZXFLQndEa1hReGdDOW9WUjRjTnBuWmdBN2Zhd2VScm1yVWpBbU0wcEtTRGt4YWxnZThwRjJ4RVhVUU4zWUpFUURicUZvMTFMMkZLbWJNUWQ2QlRjNS1yeUpMaWp3NThkbEMwa0Q?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-12-13T14:55:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ataques con drones dejan varios militares heridos en bases del Ejército en el sur de Bolívar",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWF9UVURLdjVIUFhsaXJ0eTNzT2VhanRPbVlBYmo3My1OWGQ1V0xJcUZzUkE0RnJmdWFoZ0VlaW5td1UyaEx1R1dxajFVR05pbVNBbGkwQm8yMjRSM2tVYWs4Q0dENHN4Wm55SzNLV3RQX0xSWVNpbDJyYnFEYnRVbGxMSkZLRnZQZHM2bWtjYXlkMHVHZzhrbG5HU0dNU1hJWW5vQ1V4c2FxZFpDbU13N2tqaHBQSVpDZkZKdWkzVklDRjlJRk50YVhBSHl0RlHSAdQBQVVfeXFMTzJDVDdaNnJnY3JiRWdVeDhUZ2tNeHk4S2d1RnVRVTRRMmpSNDZINDd6aG5MSHc5MTU2Z28zenhzeUJBa2QyUEUwbTd2Ujk2bGE4NHFFY2dJaTRTVmZhakFWNFY5MnYxaTVZYmxNdURhQ0hFRG1xM0lrb3g0cG15R1BRRkJxSVI3ODNOSDZrY3pfeGUweFM5T1duc3JpZC1QWlhFa3RQMXMtTGRSMXV6d2RwaHI1QTJ5aXRIWjRBd3VrbjZQVXRSbU9YT2NuQ2YtVk1DeHM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWF9UVURLdjVIUFhsaXJ0eTNzT2VhanRPbVlBYmo3My1OWGQ1V0xJcUZzUkE0RnJmdWFoZ0VlaW5td1UyaEx1R1dxajFVR05pbVNBbGkwQm8yMjRSM2tVYWs4Q0dENHN4Wm55SzNLV3RQX0xSWVNpbDJyYnFEYnRVbGxMSkZLRnZQZHM2bWtjYXlkMHVHZzhrbG5HU0dNU1hJWW5vQ1V4c2FxZFpDbU13N2tqaHBQSVpDZkZKdWkzVklDRjlJRk50YVhBSHl0RlHSAdQBQVVfeXFMTzJDVDdaNnJnY3JiRWdVeDhUZ2tNeHk4S2d1RnVRVTRRMmpSNDZINDd6aG5MSHc5MTU2Z28zenhzeUJBa2QyUEUwbTd2Ujk2bGE4NHFFY2dJaTRTVmZhakFWNFY5MnYxaTVZYmxNdURhQ0hFRG1xM0lrb3g0cG15R1BRRkJxSVI3ODNOSDZrY3pfeGUweFM5T1duc3JpZC1QWlhFa3RQMXMtTGRSMXV6d2RwaHI1QTJ5aXRIWjRBd3VrbjZQVXRSbU9YT2NuQ2YtVk1DeHM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Pulzo",
    "fecha": "2026-12-13T14:01:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Pedro Sánchez, exministro de Defensa de Petro, reaccionó al asesinato de seis militares con drones en Norte de Santander",
@@ -148,31 +161,32 @@
   },
   {
    "titulo": "Ataque contra el Ejército colombiano deja seis muertos y cuatro heridos",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQWlTajd0SHhvT19jaGE4MXZtVzIwQkU4M280TUpJNVJTa2dkMXVQQWhhc2dyWHltaTVDeHhqX0poTmNFMlp2NElELVczcmViQUFielFOdHpOa01UaVZURHozRkowOFpEOFpydzNocjdzYVBuT0xnVzU1ck5lQjhSQWdPS2tkTWpINVpFcHRMekpDc1VYbUxXamhPZlVsVFhOUk9zZ19xbWprMFhZYXZPWmRHejZRcHJNSXVDTEo2blFxZ9IBxwFBVV95cUxQTjkwSDVIUUFtSnE3THZqRkEtRHNZeGROSmktcTFuaFQxVTdma0hQYklZbGU3QndkTjQyMlRRcTB3VWxtVF9XQlhleEFtWmJzUVJQaHFGaE9oQ1VpQVNGdWl2MXBENTE1Nk1lbnhFYXQ2dU83REdrSzZ5UlZvc0xPU0h4ZWpZSHcwbHNLSnB3enhIVFhsVHNJRktWU3hvY2tYTEp1TkR2dS1XU2tZX2ctOE5uWVpCMlVvNXVCXzl2RlQ4TTRjdEdB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQWlTajd0SHhvT19jaGE4MXZtVzIwQkU4M280TUpJNVJTa2dkMXVQQWhhc2dyWHltaTVDeHhqX0poTmNFMlp2NElELVczcmViQUFielFOdHpOa01UaVZURHozRkowOFpEOFpydzNocjdzYVBuT0xnVzU1ck5lQjhSQWdPS2tkTWpINVpFcHRMekpDc1VYbUxXamhPZlVsVFhOUk9zZ19xbWprMFhZYXZPWmRHejZRcHJNSXVDTEo2blFxZ9IBxwFBVV95cUxQTjkwSDVIUUFtSnE3THZqRkEtRHNZeGROSmktcTFuaFQxVTdma0hQYklZbGU3QndkTjQyMlRRcTB3VWxtVF9XQlhleEFtWmJzUVJQaHFGaE9oQ1VpQVNGdWl2MXBENTE1Nk1lbnhFYXQ2dU83REdrSzZ5UlZvc0xPU0h4ZWpZSHcwbHNLSnB3enhIVFhsVHNJRktWU3hvY2tYTEp1TkR2dS1XU2tZX2ctOE5uWVpCMlVvNXVCXzl2RlQ4TTRjdEdB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Diario Libre",
    "fecha": "2026-12-13T12:29:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Crece rechazo por ataque al Ejército en Ábrego, Norte de Santander: esto dice país político",
    "url": "https://www.elespectador.com/politica/abelardo-de-la-espriella-alejandro-ordonez-alvaro-uribe-honorio-henriquez-y-pais-politico-rechazaron-ataque-al-ejercito-en-norte-de-santander/",
    "fuente": "El Espectador",
    "fecha": "2026-12-13T12:14:00.000Z",
-   "imagen": ""
+   "imagen": "https://www.elespectador.com/wp-content/uploads/2026/12/Pais-politico-reacciona-al-ataque-contra-el-Ejercito-en-Abrego-Norte-de-Santander.jpg?resize=1200,630"
   },
   {
    "titulo": "Drones explosivos en Colombia: el arma que dispara la violencia y desafía la mano dura de Abelardo de la Espriella",
    "url": "https://www.elobservador.com.uy/estados-unidos/america-latina/drones-explosivos-colombia-el-arma-que-dispara-la-violencia-y-desafia-la-mano-dura-abelardo-la-espriella-n6066820",
    "fuente": "El Observador",
    "fecha": "2026-12-12T10:00:00.000Z",
-   "imagen": ""
+   "imagen": "https://media.elobservador.com.uy/p/e9d252fee45c1534d78312e709670d01/adjuntos/367/imagenes/100/793/0100793489/1200x675/smart/afp-colombia-drones.webp"
   },
   {
    "titulo": "Comisión de Acusación estudiará queja contra expresidente Petro por denuncias de presuntos “sexocontratos”",
    "url": "https://www.noticiasrcn.com/colombia/comision-de-acusacion-estudiara-queja-contra-petro-por-denuncias-de-presuntos-sexocontratos-1091260",
    "fuente": "Noticias RCN",
    "fecha": "2026-12-12T01:19:00.000Z",
-   "imagen": ""
+   "imagen": "https://imagenes.noticiasrcn.com/cms/2026/12/03111033/expresidente-petro-comision.webp?w=1280"
   },
   {
    "titulo": "Video de soldados en oficinas de Ecopetrol muestra visita por una campaña navideña, no militarización",
@@ -184,24 +198,26 @@
   },
   {
    "titulo": "Procuraduría pide suspender licitación de drones del Ejército por posibles irregularidades",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSlFVYUNydEFKVFJnSDBEbUtNSDJTdTlFVzM4WWFLXzV6cXVFeTVzM29JaHJhZEY0b19pcDZDc0ZDcHY1UXlQXzRLaFQ2SDZiRklmZUZrTkIxN3dwZEFUWjFURVNKY0hhbl93LUF1TUlUekU2M1Nqb3kzSjBCN2UwTGxVMlQ2NVdiTm1abjdVM0c1anpNVUNfdl9Vc0tWbThheG5XUUlxbDJxOEt2OFc4ZUN1aUQ5bEVrZ091blVWTWxhZU9ESzZTdG1lQVA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSlFVYUNydEFKVFJnSDBEbUtNSDJTdTlFVzM4WWFLXzV6cXVFeTVzM29JaHJhZEY0b19pcDZDc0ZDcHY1UXlQXzRLaFQ2SDZiRklmZUZrTkIxN3dwZEFUWjFURVNKY0hhbl93LUF1TUlUekU2M1Nqb3kzSjBCN2UwTGxVMlQ2NVdiTm1abjdVM0c1anpNVUNfdl9Vc0tWbThheG5XUUlxbDJxOEt2OFc4ZUN1aUQ5bEVrZ091blVWTWxhZU9ESzZTdG1lQVA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Agencia de Periodismo Investigativo",
    "fecha": "2026-12-11T15:42:10.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "'Sexocontratos': Farigua y fichas del esquema de seguridad del expresidente Petro que pedirán citar a Fiscalía",
    "url": "https://www.eltiempo.com/unidad-investigativa/sexocontratos-farigua-y-las-otras-fichas-del-esquema-de-seguridad-privada-del-expresidente-gustavo-petro-que-pediran-citar-a-la-fiscalia-3608840",
    "fuente": "El Tiempo",
    "fecha": "2026-12-11T14:40:00.000Z",
-   "imagen": ""
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1caf959bc1c.r_d.634-224-0.png"
   },
   {
    "titulo": "Intento de atentado contra De la Espriella: ¿Necesita Colombia un sistema antidrones?",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGc0elZpdDhIdm1YWFA1Ump0Mlc0bnNxRC1yVVJ4cFhXb0VzY0VxMl8zRk5qWmVmVWRBSDRXRTZZMWhPa1F4ck80VGNVdW8wS2ptekFDT2Y3VU90QThnTmE0ejVMMEwxM3Q1NHU3OTMwT19YVENZUFZVeVF2MnZFQW5TTTBISDJwUzhrZnRTbzFHb1RibXZjdGhnRHJ2VGo3enlmNFVxbUdNc0k4TFVVa1ZPdWZRNjh6aXV3X3kwdnJnNkJiS01iUFlIc9IBywFBVV95cUxPdXp2S29jUVpuRjRCVHB6UWRPNmJyd3ZXQW9lYWxBMXpFcnd2b2dLdUlCY2I3S1hndHptb0pETmJjNHJ2S1pGNUY5YlZsUHN2V1pnNTlTZG9JWUY1TkpWSzN3Q2dlR0UtOG1yRUROTU91dllZXzNVN1l1VUZOOFJIUmJsVzNpbEtucllGcFhRbDVzT29DZDNTM1F6bjgyWW9aUHViN2NSajlmN2RMSlBhWFdDcTY4N2xjWGJMNUljZDhQMTM5Vy15cUhFZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGc0elZpdDhIdm1YWFA1Ump0Mlc0bnNxRC1yVVJ4cFhXb0VzY0VxMl8zRk5qWmVmVWRBSDRXRTZZMWhPa1F4ck80VGNVdW8wS2ptekFDT2Y3VU90QThnTmE0ejVMMEwxM3Q1NHU3OTMwT19YVENZUFZVeVF2MnZFQW5TTTBISDJwUzhrZnRTbzFHb1RibXZjdGhnRHJ2VGo3enlmNFVxbUdNc0k4TFVVa1ZPdWZRNjh6aXV3X3kwdnJnNkJiS01iUFlIc9IBywFBVV95cUxPdXp2S29jUVpuRjRCVHB6UWRPNmJyd3ZXQW9lYWxBMXpFcnd2b2dLdUlCY2I3S1hndHptb0pETmJjNHJ2S1pGNUY5YlZsUHN2V1pnNTlTZG9JWUY1TkpWSzN3Q2dlR0UtOG1yRUROTU91dllZXzNVN1l1VUZOOFJIUmJsVzNpbEtucllGcFhRbDVzT29DZDNTM1F6bjgyWW9aUHViN2NSajlmN2RMSlBhWFdDcTY4N2xjWGJMNUljZDhQMTM5Vy15cUhFZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "NTN24",
    "fecha": "2026-12-10T22:11:54.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "¿Se dejaron recursos para comprar antidrones? MinDefensa Jorge Mora contradijo afirmación de Gustavo Petro",
@@ -215,21 +231,22 @@
    "url": "https://www.eluniversal.com.co/colombia/2026/12/10/de-la-espriella-lanzo-fuertes-criticas-a-la-jep-y-prometio-defender-a-la-fuerza-publica/",
    "fuente": "El Universal",
    "fecha": "2026-12-10T14:08:00.000Z",
-   "imagen": ""
+   "imagen": "https://www.eluniversal.com.co/resizer/v2/BWE5EKTVAJEV7DGT4DK6UB6SFI.jpg?auth=9bb95635bbdd2c0038ab542e3f9c6a2eec8a43c210efb979895efbbef386ceb3&smart=true&width=1200&height=630&quality=70"
   },
   {
    "titulo": "Fuerzas Militares fundieron 43 toneladas de armas ilegales para fabricar catres e infraestructura",
    "url": "https://caracol.com.co/2026/12/10/fuerzas-militares-fundieron-43-toneladas-de-armas-ilegales-para-fabricar-catres-e-infraestructura/",
    "fuente": "Caracol Radio",
    "fecha": "2026-12-10T08:40:00.000Z",
-   "imagen": ""
+   "imagen": "https://caracol.com.co/resizer/v2/M4KYNUZZ6ZE5PE3DXNMWGGLGTU.jpeg?auth=118ff036c47217be72a40451678dcb22bf6b09a970be73b92e09afcad86cec5a&quality=70&width=1200&height=675&smart=true"
   },
   {
    "titulo": "MinDefensa insiste en la urgencia del CONPES antidrones tras nuevo ataque que dejó cuatro militares heridos en el Cesar",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaW5KdWNNVW45VnZOdUI2WXFVbzhLSFJjTWNZUVJIQktpS2J5VGtaYjlJbTZXZDgweDNfNUFGdUF1eTk3VnRvQ0p6ZHAydU12YnpUMzNMM1B1ZFRWSmowNjJPVzUzenIyVzZibWN5UnZZbUo5S1QyWkZ2TFpjYngwM1Q2aG11OTFXWFlqZ1VCaDFzNVBpY1p0dkwxQlpNX01ibW9tYktZakZUVTljY1phVlpqeUR2TmhxRjBjSNIBvAFBVV95cUxQeGdyeE9ZR2hUanh0NlAzbU9JNnJwOEVRVW1rV0pGQjhjT2RhMVZLR2g5eFFwY0lLS3lZcElub3ZzREs2eVlqRTE3N3YzWWI2LTZpTnFqNFpmem1VN1hKQzBMMlNqRUJGdlVFdUxMV3hhOFFYbFVycVN5VXNJWVR1Q3k1RENoa0pUS1I3XzlNZ2pLR0FqTVFMc2tsZktQVFhIaTFVLVMwUWVOa0o5NmxMczJZOFQ2QmlnVjZOcA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaW5KdWNNVW45VnZOdUI2WXFVbzhLSFJjTWNZUVJIQktpS2J5VGtaYjlJbTZXZDgweDNfNUFGdUF1eTk3VnRvQ0p6ZHAydU12YnpUMzNMM1B1ZFRWSmowNjJPVzUzenIyVzZibWN5UnZZbUo5S1QyWkZ2TFpjYngwM1Q2aG11OTFXWFlqZ1VCaDFzNVBpY1p0dkwxQlpNX01ibW9tYktZakZUVTljY1phVlpqeUR2TmhxRjBjSNIBvAFBVV95cUxQeGdyeE9ZR2hUanh0NlAzbU9JNnJwOEVRVW1rV0pGQjhjT2RhMVZLR2g5eFFwY0lLS3lZcElub3ZzREs2eVlqRTE3N3YzWWI2LTZpTnFqNFpmem1VN1hKQzBMMlNqRUJGdlVFdUxMV3hhOFFYbFVycVN5VXNJWVR1Q3k1RENoa0pUS1I3XzlNZ2pLR0FqTVFMc2tsZktQVFhIaTFVLVMwUWVOa0o5NmxMczJZOFQ2QmlnVjZOcA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "La FM",
    "fecha": "2026-12-09T21:42:45.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Petro y Mindefensa se enfrentan por cifras de militares muertos",
@@ -251,14 +268,14 @@
    "url": "https://www.eluniversal.com.co/colombia/2026/12/08/rifirrafe-entre-el-ministro-de-defensa-y-gustavo-petro-por-situacion-del-ejercito/",
    "fuente": "El Universal",
    "fecha": "2026-12-09T12:24:00.000Z",
-   "imagen": ""
+   "imagen": "https://www.eluniversal.com.co/resizer/v2/L46N2STGZNGAFGDB4OH6JOK4OQ.jpg?auth=3f02e07cf01e16d75884f40c20ab72d904b1601b8f210061549b582f09856d63&smart=true&width=1200&height=630&quality=70"
   },
   {
    "titulo": "Petro y Mindefensa se enfrentan por aumento de militares muertos: expresidente advierte derrota estratégica del Ejército",
    "url": "https://elnorte.com.co/petro-y-mindefensa-se-enfrentan-por-aumento-de-militares-muertos-expresidente-advierte-derrota-estrategica-del-ejercito/",
    "fuente": "El Norte",
    "fecha": "2026-12-09T09:04:00.000Z",
-   "imagen": ""
+   "imagen": "https://elnorte.com.co/wp-content/uploads/2026/12/unnamed-6.jpg"
   },
   {
    "titulo": "Petro y el ministro Jorge Mora chocan por las cifras de militares muertos con De La Espriella",
@@ -272,14 +289,15 @@
    "url": "https://lalenguacaribe.co/2026/nacional/le-salio-el-tiro-por-la-culata-lloralo-petrista-fiscalia-recibio-denuncia-contra-petro-por-sus-llamados-a-movilizaciones-contra-el-gobierno-de-abelardo/",
    "fuente": "lalenguacaribe",
    "fecha": "2026-12-09T07:32:00.000Z",
-   "imagen": ""
+   "imagen": "https://media.lalenguacaribe.co/2026/12/09153211/WEB-Andrea-3.png"
   },
   {
    "titulo": "“A mí no me viene a asustar”: el desafío de Petro al ministro Jorge Mora por bajas militares",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM1pEbk1TcXlHTVpJR2hidS1tQUpVWmhGanplbmlWcGFVam9ja0ZGTW55OG5MRE9LZGJ1OGVzZ0oweS1nRUo0TERBNEtHWk9KNEw1MmlZamROYS04c0JtNE9HOUdEWnd1ekdZQ2xIdTJ3dmFrbHFDWHd2eXE3bDhsVk1QMTZJclNvUWNOUTFBVTl2UWp5OWVSNHgycWhuejdfUDEwRGVHY3A0QQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM1pEbk1TcXlHTVpJR2hidS1tQUpVWmhGanplbmlWcGFVam9ja0ZGTW55OG5MRE9LZGJ1OGVzZ0oweS1nRUo0TERBNEtHWk9KNEw1MmlZamROYS04c0JtNE9HOUdEWnd1ekdZQ2xIdTJ3dmFrbHFDWHd2eXE3bDhsVk1QMTZJclNvUWNOUTFBVTl2UWp5OWVSNHgycWhuejdfUDEwRGVHY3A0QQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Colombia.com",
    "fecha": "2026-12-08T23:29:36.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ministro de Defensa, Jorge Mora, lanzó duro mensaje contra Petro por calificar de “matadero” las cifras de militares muertos: “Le exijo que respete”",
@@ -294,21 +312,23 @@
    "url": "https://diariolalibertad.com/2026/12/08/jorge-mora-responde-a-petro-y-rechaza-pronostico-de-derrota-estrategica-del-ejercito/",
    "fuente": "Diario La Libertad",
    "fecha": "2026-12-08T19:21:00.000Z",
-   "imagen": ""
+   "imagen": "https://diariolalibertad.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-08-a-las-10.20.15-p.m.webp"
   },
   {
    "titulo": "Petro, bajo la lupa de la Fiscalía: investigan sus llamados a exigir la salida de De La Espriella",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUR1RUozMXQ3SDQzaXV2eU1qWkNSc1N5ay1ZMTVqZjNWWGl4UTBGTVp2WU9oOVpJZUtCeXdTN25lb0RaRHZpMVZCRU14NFRQY0tBSWdtTkhPc2JIbENZWTZZUW5XM0VGOHdQOFVsN3RaUlVlcUFlVUVFejZMWDNPSFBUZWthQ3pCUnJyR2ZhcEFDSXFkaGZjQjY4dXF0djNYSGRrMzJKdlZpVUhTNWtoTUUzMUVXR205cVJpTg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUR1RUozMXQ3SDQzaXV2eU1qWkNSc1N5ay1ZMTVqZjNWWGl4UTBGTVp2WU9oOVpJZUtCeXdTN25lb0RaRHZpMVZCRU14NFRQY0tBSWdtTkhPc2JIbENZWTZZUW5XM0VGOHdQOFVsN3RaUlVlcUFlVUVFejZMWDNPSFBUZWthQ3pCUnJyR2ZhcEFDSXFkaGZjQjY4dXF0djNYSGRrMzJKdlZpVUhTNWtoTUUzMUVXR205cVJpTg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "La Otra Verdad",
    "fecha": "2026-12-08T17:38:11.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abren investigación a Gustavo Petro por presunta promoción de golpe de Estado",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdkk2cGFoeEVGOEMwNVdHZjFPTkFOeEZGX0ZwdnYyMkpteWR2SWpTZEFldHQwRmUtUGRJMFV5QnZRMGJmQ3ltOHBkeUNxNi1GOUxoSWZNUUd2YVBnblpUU0dfaE9Fb1VpSjZER1ViWHlpMWxIYUNtZGVkTlJEcnF2OEhmTkIwRGp3RUo3X2dXYzhoSHZYbEtJZWYxSzliVjBU0gGgAUFVX3lxTE1uQmFwWW52UmhSblhsV09IYndtMWZFSzZEMDlqLUhWdXJtaUFyLUtEYkJiRWdKdGktRU5QeXI3dkU1RUUtNHN0NloyM3ptQmx4TEdUZndrMjBnUTZ4SzNYM3lfa0dBcC1XNEdJTE1BWkZGUkR5cG5TMWxVOEVScjhTdU8zME54d3FXenpRdkxhTTdEVDdDem9MRXN1QzN4Mjg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdkk2cGFoeEVGOEMwNVdHZjFPTkFOeEZGX0ZwdnYyMkpteWR2SWpTZEFldHQwRmUtUGRJMFV5QnZRMGJmQ3ltOHBkeUNxNi1GOUxoSWZNUUd2YVBnblpUU0dfaE9Fb1VpSjZER1ViWHlpMWxIYUNtZGVkTlJEcnF2OEhmTkIwRGp3RUo3X2dXYzhoSHZYbEtJZWYxSzliVjBU0gGgAUFVX3lxTE1uQmFwWW52UmhSblhsV09IYndtMWZFSzZEMDlqLUhWdXJtaUFyLUtEYkJiRWdKdGktRU5QeXI3dkU1RUUtNHN0NloyM3ptQmx4TEdUZndrMjBnUTZ4SzNYM3lfa0dBcC1XNEdJTE1BWkZGUkR5cG5TMWxVOEVScjhTdU8zME54d3FXenpRdkxhTTdEVDdDem9MRXN1QzN4Mjg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "MARCA",
    "fecha": "2026-12-08T15:27:19.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "“A mí no me viene a asustar”: Petro desafió al ministro de Defensa y cuestionó su gestión por las bajas militares",
@@ -326,17 +346,19 @@
   },
   {
    "titulo": "Fiscalía de Colombia investiga a Gustavo Petro por presunta instigación a delinquir",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlBJaldzVlBMb0pic1lyT0tDNVY4YnhhSkxkUmxJbzlmMm9EYlJWMVlXQi12VmUtN3ZDTi1kTHNfTlB5akhrRWM0Z0h0RldSUlc0dk9zUGFqVmpGT2p4bzhLOEVlMU9Cb01lQUJxRmlwaGo1dVg5QXhaWDVXdzg2dk9PeDh0b1RMQ3B2alRvcWV5M0NYNDgxNkJ4b3dmSFJybUdJTldSdmh2STdJY3ZHcHNjUVBSUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlBJaldzVlBMb0pic1lyT0tDNVY4YnhhSkxkUmxJbzlmMm9EYlJWMVlXQi12VmUtN3ZDTi1kTHNfTlB5akhrRWM0Z0h0RldSUlc0dk9zUGFqVmpGT2p4bzhLOEVlMU9Cb01lQUJxRmlwaGo1dVg5QXhaWDVXdzg2dk9PeDh0b1RMQ3B2alRvcWV5M0NYNDgxNkJ4b3dmSFJybUdJTldSdmh2STdJY3ZHcHNjUVBSUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Yaracuy al Día",
    "fecha": "2026-12-08T12:48:39.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Petro, a responder por presunto golpe de Estado",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTF1S3FEUUpEUzVWMzhNNVlFaW9mZlJYVWtUdGJneGtOakpabjA3Z3lBdVpZVnllZDNxcVZKUWt2UlEyUXlHT1lvUUFxb2lNajh6Ynd1S1VDOTdZRDd3eGxZVXRZOHd6V2dMQlZoN3M5a19iLTNGdG1oUXU5YnRSMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTF1S3FEUUpEUzVWMzhNNVlFaW9mZlJYVWtUdGJneGtOakpabjA3Z3lBdVpZVnllZDNxcVZKUWt2UlEyUXlHT1lvUUFxb2lNajh6Ynd1S1VDOTdZRDd3eGxZVXRZOHd6V2dMQlZoN3M5a19iLTNGdG1oUXU5YnRSMA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Nos Cogió la Noche",
    "fecha": "2026-12-08T12:30:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "33 militares asesinados y 230 heridos en los primeros meses del Gobierno de Abelardo de la Espriella: cifras superan las de Petro y Duque",
@@ -351,105 +373,120 @@
    "url": "https://www.msn.com/es-mx/noticias/other/gustavo-petro-bajo-investigaci%C3%B3n-promovi%C3%B3-un-golpe-de-estado-en-colombia/ar-AA2j7Zr7",
    "fuente": "NotiPress on MSN",
    "fecha": "2026-12-08T08:25:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "“En Perú hubo un golpe de Estado”: Gustavo Petro reaccionó tras el pronunciamiento de la ONU sobre Pedro Castillo",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYWUwYjRBOGo0SmlVWmd0SGF6bFp5N3c3bUEyRUFZV3FJYUdWbmlEY1hCNWdMbXVPMkVGNmFBQzZEb1ZKeXp5eTB3Y29XRUJIeWJUUlBEZ3ZJcmhzTm9BclNIbWREVzAwVUVEdjhRbkZVUmluRndIT29TanVJVjR3ZnVhUXphT2pFM1BpVW0wUHY1b2FpN21uQ04zUENDejNMazMyUFBUbG5mV3VvRVFwQjBQMTA0T2VEelUzZW16VUNJYnlja0xRNWJWRVY3UUg5elZaSzBrdFN4Rkp6akdTUFZIYjNoOTFJb0xfOdIB8gFBVV95cUxONWVwSDVYaHJqSWNVMWFtWEV4ZEZtS1Fwcm9TR2d2T0RtNWsxWGE2NTdYRjEtd3RlY0RVOFVQamFHZ0JkdXB5VzZ0QjdzVEsxQ2ZzaVJyM013VUFGQ2hLcjg5UGs1SmNnRnp1VkYtbEtVdGtTcWZGSmlValhVc0FtazFXUHhSZXNCTW5wY0w0QnhNaS1yeGpnNTByZ1FqVmdFS0hpeENKNXpFUzhSVm92RG83RUdDbktkaXRfWEliSWpPeTF5cTRJS2R2bWNYZ3FmSXZvXzFJLVRNQU1FT2txbi1MNXRzcmtMTVJLTjRURzBJQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYWUwYjRBOGo0SmlVWmd0SGF6bFp5N3c3bUEyRUFZV3FJYUdWbmlEY1hCNWdMbXVPMkVGNmFBQzZEb1ZKeXp5eTB3Y29XRUJIeWJUUlBEZ3ZJcmhzTm9BclNIbWREVzAwVUVEdjhRbkZVUmluRndIT29TanVJVjR3ZnVhUXphT2pFM1BpVW0wUHY1b2FpN21uQ04zUENDejNMazMyUFBUbG5mV3VvRVFwQjBQMTA0T2VEelUzZW16VUNJYnlja0xRNWJWRVY3UUg5elZaSzBrdFN4Rkp6akdTUFZIYjNoOTFJb0xfOdIB8gFBVV95cUxONWVwSDVYaHJqSWNVMWFtWEV4ZEZtS1Fwcm9TR2d2T0RtNWsxWGE2NTdYRjEtd3RlY0RVOFVQamFHZ0JkdXB5VzZ0QjdzVEsxQ2ZzaVJyM013VUFGQ2hLcjg5UGs1SmNnRnp1VkYtbEtVdGtTcWZGSmlValhVc0FtazFXUHhSZXNCTW5wY0w0QnhNaS1yeGpnNTByZ1FqVmdFS0hpeENKNXpFUzhSVm92RG83RUdDbktkaXRfWEliSWpPeTF5cTRJS2R2bWNYZ3FmSXZvXzFJLVRNQU1FT2txbi1MNXRzcmtMTVJLTjRURzBJQQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Revista Semana",
    "fecha": "2026-12-08T02:54:49.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía abre investigación contra Gustavo Petro por presunto llamado a golpe de Estado",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR2RIV1IwOUdhbHRyMnJGT1JjVlkxcGlwOElreUVabUVsd1ptSk05SV9zUzQ3enozbVo2amRmSHB6dTVaSWd5MEY0bVNVbFEyaVR2X0RmV29oVzltdFJMbld0QzVJN0xkXzJtcE5Ucl85RzJTeHhHZkNMMGRGeklLREstYlFodWJ4T3lnLUV0bFpsR192QU5rZWJZYnZiU1ZyWXFzdXE5T0hLUm9USU9KNDNyRVJQa2hZNkNsSmJpOU1NeHdYZHJybVZVdTJncnlRdC1kNWJDcnF2YTRVTzhhYnRhazFBNU1p?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR2RIV1IwOUdhbHRyMnJGT1JjVlkxcGlwOElreUVabUVsd1ptSk05SV9zUzQ3enozbVo2amRmSHB6dTVaSWd5MEY0bVNVbFEyaVR2X0RmV29oVzltdFJMbld0QzVJN0xkXzJtcE5Ucl85RzJTeHhHZkNMMGRGeklLREstYlFodWJ4T3lnLUV0bFpsR192QU5rZWJZYnZiU1ZyWXFzdXE5T0hLUm9USU9KNDNyRVJQa2hZNkNsSmJpOU1NeHdYZHJybVZVdTJncnlRdC1kNWJDcnF2YTRVTzhhYnRhazFBNU1p?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "HSB Noticias",
    "fecha": "2026-12-08T02:48:01.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "La Fiscalía habría iniciado una investigación contra el expresidente Gustavo Petro por presuntamente querer promover un golpe de Estado",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZDZpUmlTYkNfbFhTV0M2YmtDUlBWSmZWWVFqc3FnSWl6SXdDYTI0ZVFJYnZ4SFNTM3BpV1lMUkFuZ0FfTEFFS3A5aDB6eG5MOUI3dlJDQXBiS3BTN1luOEdrYlJHaDhGaHdzMVktQ3JzU0sxQ1g1enlaVDYtekZYWTZIckMwbkJKMzVWc1NQb2NyWWxaRE00R1c0U0RXWXNZZ3hwVFRDWDFvYXZJRzJ5czZXajRNb1ZOc1VHRUl0VVE5N1lXeGZVc2tmYXI1QjA3aTJpT3Q3RFVZX29HSUkyS3dkRzh3eGYzSWs2cm5hWWVPT0g3XzVEdEo3RkpsS2d0bC0zOXp5cWxqQ2VV0gGnAkFVX3lxTFBpUlY5OFNiQTFiNjBSY1pyMDBfNVVSQ1Z0bEFZSFJHR2xQS2xUSVQ0WHphSGJJVE0yNDJXVGVuak1PY0g3YndMLTFvcGVwR2RhLXpEVDhFbEVxUGlJYWRPQUdjTnRKTGJ5X1VNSGl1S19VcldHMjYydG42bk9GSXg2c1BRZVVOZHNfd3IwNkJMY2xxQTl1WkEwb1lvMDVjNDA0Um9fUDY4WE5qZDNYY0ZCUjlNUmNtSEJLNkhDd3pRT0lKeUV2RklzRzlyRUxXNEp5SDVSMlBjSnZORXdYMVpvc1dRMExqTUhlVDc3UmJlcGtJZmN5eWFKejFSQ0J3c0RXcjU3ejItVE1ZT1ltWFFRend0SFhsR0QyYTBPeGF1Qi1laGpXUG8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZDZpUmlTYkNfbFhTV0M2YmtDUlBWSmZWWVFqc3FnSWl6SXdDYTI0ZVFJYnZ4SFNTM3BpV1lMUkFuZ0FfTEFFS3A5aDB6eG5MOUI3dlJDQXBiS3BTN1luOEdrYlJHaDhGaHdzMVktQ3JzU0sxQ1g1enlaVDYtekZYWTZIckMwbkJKMzVWc1NQb2NyWWxaRE00R1c0U0RXWXNZZ3hwVFRDWDFvYXZJRzJ5czZXajRNb1ZOc1VHRUl0VVE5N1lXeGZVc2tmYXI1QjA3aTJpT3Q3RFVZX29HSUkyS3dkRzh3eGYzSWs2cm5hWWVPT0g3XzVEdEo3RkpsS2d0bC0zOXp5cWxqQ2VV0gGnAkFVX3lxTFBpUlY5OFNiQTFiNjBSY1pyMDBfNVVSQ1Z0bEFZSFJHR2xQS2xUSVQ0WHphSGJJVE0yNDJXVGVuak1PY0g3YndMLTFvcGVwR2RhLXpEVDhFbEVxUGlJYWRPQUdjTnRKTGJ5X1VNSGl1S19VcldHMjYydG42bk9GSXg2c1BRZVVOZHNfd3IwNkJMY2xxQTl1WkEwb1lvMDVjNDA0Um9fUDY4WE5qZDNYY0ZCUjlNUmNtSEJLNkhDd3pRT0lKeUV2RklzRzlyRUxXNEp5SDVSMlBjSnZORXdYMVpvc1dRMExqTUhlVDc3UmJlcGtJZmN5eWFKejFSQ0J3c0RXcjU3ejItVE1ZT1ltWFFRend0SFhsR0QyYTBPeGF1Qi1laGpXUG8?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-12-08T00:42:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía recibe denuncia contra Gustavo Petro por presunta instigación a movilizaciones contra el Gobierno",
    "url": "https://www.radiosantafe.com/2026/12/08/fiscalia-recibe-denuncia-contra-gustavo-petro-por-presunta-instigacion-a-movilizaciones-contra-el-gobierno/",
    "fuente": "Radio Santa Fe",
    "fecha": "2026-12-07T23:56:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Denuncian al expresidente Petro por instigación para delinquir",
    "url": "https://www.ecosdelcombeima.com/index.php/judicial/nota-198932-denuncian-al-expresidente-petro-por-instigacion-para",
    "fuente": "ECOS INTERACTIVA",
    "fecha": "2026-12-07T23:51:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía recibió denuncia contra expresidente Gustavo Petro por promover un supuesto golpe de Estado y mensajes en redes: 'Posible comisión de delito'",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOQlRnZlpTS3JOX0lWTFR0LVFOV3k5MEhSUzFrdC1URGlEQnhrUWpzT3dqVUpyZm9LUjdjSmUwMDd6aEVjV1ZtSUk2aVpqd2tyZFNzTWRoM2d6M1dnX09oLWVDZ2hfbFYxdExKNGpReENrbUhWWGNnN21MRFoxRDVTeUw1SjZqaHBWQ3lCTG4wWDIyMzJnT2RfSE9zc19LSFZjRFhidkp1LXgzd3ZMQ09Mdmk3SXk2eTNxNldDNVpVV3NjUXdCTGFuUmk5ckRPZGljZlVWS1JzOHgxZmgwR1FPSExmeDJGYzVxajBidkxQdzVCSWJvTHkxdFhMaGkxaE5oV2s3azIzZnktSmN0ei1NRlpYRlJqQUtwVkdCRDJFM25uaXFKcUlqTVktVdIBsAJBVV95cUxOVUc0RFJwbnFCSjNWMURCUmNFLXMzaUZFaGJHbW9sRldBcEk1WFVZZnJwby1aTXZFcndQWGNCTkxDdmFJRC0tT293d2xYMEcycHF6TFRQNlNrbWRrNzlPcGpzQ3dueWJEcGdiRUlwZzlZemlGMG9seTZFU0dOdk5BaGVCbTJnR0FIOFdJNUxnZWJGODhBN191NlZEM1psM20xYVd4a0d6RDV0VTZyME03S3FGU2EwSFhOdlFncDhlVnRFcm9KR0dXMm01YnVMTDdJbHdqcWN3NEFJZy16VXREZUNmZk1rbjBGR2dobUx5MGNBVlJmdGlEa0JzTzUxSXFHSWtISWt1N3lBZE5hby1UQzB3MU1zb1g4Tk5hLV8tQzVpMUt6OGFpMktKNnE3YTNG?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOQlRnZlpTS3JOX0lWTFR0LVFOV3k5MEhSUzFrdC1URGlEQnhrUWpzT3dqVUpyZm9LUjdjSmUwMDd6aEVjV1ZtSUk2aVpqd2tyZFNzTWRoM2d6M1dnX09oLWVDZ2hfbFYxdExKNGpReENrbUhWWGNnN21MRFoxRDVTeUw1SjZqaHBWQ3lCTG4wWDIyMzJnT2RfSE9zc19LSFZjRFhidkp1LXgzd3ZMQ09Mdmk3SXk2eTNxNldDNVpVV3NjUXdCTGFuUmk5ckRPZGljZlVWS1JzOHgxZmgwR1FPSExmeDJGYzVxajBidkxQdzVCSWJvTHkxdFhMaGkxaE5oV2s3azIzZnktSmN0ei1NRlpYRlJqQUtwVkdCRDJFM25uaXFKcUlqTVktVdIBsAJBVV95cUxOVUc0RFJwbnFCSjNWMURCUmNFLXMzaUZFaGJHbW9sRldBcEk1WFVZZnJwby1aTXZFcndQWGNCTkxDdmFJRC0tT293d2xYMEcycHF6TFRQNlNrbWRrNzlPcGpzQ3dueWJEcGdiRUlwZzlZemlGMG9seTZFU0dOdk5BaGVCbTJnR0FIOFdJNUxnZWJGODhBN191NlZEM1psM20xYVd4a0d6RDV0VTZyME03S3FGU2EwSFhOdlFncDhlVnRFcm9KR0dXMm01YnVMTDdJbHdqcWN3NEFJZy16VXREZUNmZk1rbjBGR2dobUx5MGNBVlJmdGlEa0JzTzUxSXFHSWtISWt1N3lBZE5hby1UQzB3MU1zb1g4Tk5hLV8tQzVpMUt6OGFpMktKNnE3YTNG?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Tiempo",
    "fecha": "2026-12-07T23:45:33.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía confirma recibimiento de denuncia contra expresidente Petro por parte de abogados penalistas",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOREl3LTQtUFhFNklQTzlQd2VWZ3JrM3cyZ3I0NzNscE0zNFM0bmRvX0hQaThhT1NNb3FnY0JuWFlHSmNMN2ZCWGxTeWhiN1pUQ1dTVmtiYVlsQ3RVODdCOVItZDNFNFIxazJieVJtMWtfYlFlUXB5NWVneVUyaXdWaDlJbGk4WTZfZGp3OXp6YzI4czNhUDlTUElJZlduaTdlZnlCa1dpVGt5SXNtNFFpX0lQWDlKRkx1NmhwN1VmdTBhTGxwS21COHJVenNCeDU2c3RpZ2xUVGtzd04wVVplQg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOREl3LTQtUFhFNklQTzlQd2VWZ3JrM3cyZ3I0NzNscE0zNFM0bmRvX0hQaThhT1NNb3FnY0JuWFlHSmNMN2ZCWGxTeWhiN1pUQ1dTVmtiYVlsQ3RVODdCOVItZDNFNFIxazJieVJtMWtfYlFlUXB5NWVneVUyaXdWaDlJbGk4WTZfZGp3OXp6YzI4czNhUDlTUElJZlduaTdlZnlCa1dpVGt5SXNtNFFpX0lQWDlKRkx1NmhwN1VmdTBhTGxwS21COHJVenNCeDU2c3RpZ2xUVGtzd04wVVplQg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "ELHERALDO.CO",
    "fecha": "2026-12-07T23:26:19.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía investiga denuncia contra expresidente Gustavo Petro por promover un ‘golpe de Estado’",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTlA2OXFTaUdhcldzaUp3aXcySFdMM3A4T0NKM2RpeEZIX0xOUVM2QnpwOHVObWNXcm8zeUVYUzdlb3BGWXhPeVpaVWJrSktSZzUwOVFOWVdkX2kzUWJlUTN3S19XbF9IWnBkM2RoTXdOT2VkZnVybzB5TlFPRFBJV1lFZVp0eU9Xc213bWM2N0RtUlB3blNnSHNrbFFXVUpRemxUV295Ulo3VFVZWVc5b1JtQW5aTkR1MFE5dlZwUnItaGFGM1ZXOHVWN01jZl9xLVh1WdIB1AFBVV95cUxPZEhMSkNJd2lMV29sSDY3X2hvUFdpTWdXWDM4RzZoQlNrcDdNMkNSV01Pb3dPWXAwNU5kRnIwYXNuMlB5MUVrYmRGWm9BcGxYTkZXUHpILVZjcHNWZ0wwN0JLN2FaeFRLeHI3UVpPOE1qVE1aWGdoZmljZF9wMGVLWTl4bEJVdVZHVmhmT0xFTEMzcnJqRDdSaDZPRXd4NDQ1Y2o5SWlNaGx5VHZianFGRTQwLXkzWkpMcjc1VEtjbUVtaUI3UUJUVmVYb01OdTh4ZDVTNw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTlA2OXFTaUdhcldzaUp3aXcySFdMM3A4T0NKM2RpeEZIX0xOUVM2QnpwOHVObWNXcm8zeUVYUzdlb3BGWXhPeVpaVWJrSktSZzUwOVFOWVdkX2kzUWJlUTN3S19XbF9IWnBkM2RoTXdOT2VkZnVybzB5TlFPRFBJV1lFZVp0eU9Xc213bWM2N0RtUlB3blNnSHNrbFFXVUpRemxUV295Ulo3VFVZWVc5b1JtQW5aTkR1MFE5dlZwUnItaGFGM1ZXOHVWN01jZl9xLVh1WdIB1AFBVV95cUxPZEhMSkNJd2lMV29sSDY3X2hvUFdpTWdXWDM4RzZoQlNrcDdNMkNSV01Pb3dPWXAwNU5kRnIwYXNuMlB5MUVrYmRGWm9BcGxYTkZXUHpILVZjcHNWZ0wwN0JLN2FaeFRLeHI3UVpPOE1qVE1aWGdoZmljZF9wMGVLWTl4bEJVdVZHVmhmT0xFTEMzcnJqRDdSaDZPRXd4NDQ1Y2o5SWlNaGx5VHZianFGRTQwLXkzWkpMcjc1VEtjbUVtaUI3UUJUVmVYb01OdTh4ZDVTNw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "La FM",
    "fecha": "2026-12-07T23:23:07.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía recibió denuncia contra Petro por sus llamados a movilizaciones contra el Gobierno",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVHQ1Y0R3YjNCSUNJdzV5UWh6LWVGTkxyd0FTTDBFWHhzeWt5Nk5PZDJaT2czMHN2a0FGdF9yT0JSR1hBS1hQbGhEMzNuaWEzbmFsa25IVWhQNzNzcVYwNVJjeTF3d2R1c0NjeTVWX0RjMVhfbVB0djh5N0U1TUtKZVBlRllER2lQd0x5VmNnMEQydkhId3ZCQzZXVWtsUkh0cTBMX1lHZ1BNQWZkRGJfeWV4MWZXUXF3emFZNVhiRDhZODdleDZpZlMzcnFUQjRwZ29QRUFhaDRIa2otbXln?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVHQ1Y0R3YjNCSUNJdzV5UWh6LWVGTkxyd0FTTDBFWHhzeWt5Nk5PZDJaT2czMHN2a0FGdF9yT0JSR1hBS1hQbGhEMzNuaWEzbmFsa25IVWhQNzNzcVYwNVJjeTF3d2R1c0NjeTVWX0RjMVhfbVB0djh5N0U1TUtKZVBlRllER2lQd0x5VmNnMEQydkhId3ZCQzZXVWtsUkh0cTBMX1lHZ1BNQWZkRGJfeWV4MWZXUXF3emFZNVhiRDhZODdleDZpZlMzcnFUQjRwZ29QRUFhaDRIa2otbXln?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "hoy diario del magdalena",
    "fecha": "2026-12-07T22:43:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Tras denuncia de abogados, Fiscalía abre indagación contra Petro por \"promover golpe de Estado\"",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTTM0bHFMOXdNRlhUT1kxaExPVm4zdmlZZ1FJNFJIbDBEak9VQmJST0RQT2ttQzQ5MXJSbmpGWXM2NEgzckZEbFlSRmMtTlpsV3RBQXlvQmk0MVJrQVk5Z0NjbEgwVG9UdWpUVm1vZmluaVdvYndlTGNHaG9DamdxYWZNVTVBUzdQTVY5SDRjSFNzYU5SNXp3R2FNa1oxZkpJTVBZZHFTeW1mbTBZaGdoNXdkSjgtVzA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTTM0bHFMOXdNRlhUT1kxaExPVm4zdmlZZ1FJNFJIbDBEak9VQmJST0RQT2ttQzQ5MXJSbmpGWXM2NEgzckZEbFlSRmMtTlpsV3RBQXlvQmk0MVJrQVk5Z0NjbEgwVG9UdWpUVm1vZmluaVdvYndlTGNHaG9DamdxYWZNVTVBUzdQTVY5SDRjSFNzYU5SNXp3R2FNa1oxZkpJTVBZZHFTeW1mbTBZaGdoNXdkSjgtVzA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Zona Cero",
    "fecha": "2026-12-07T22:03:46.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía abre indagación contra Gustavo Petro por presuntamente promover un golpe de Estado",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXdoV3RzWUxlOE5hTXM5Z3JjT2IwR3BjYW1TWnVhLUxLSXJkUHN2Si1IRkZRQTdUR2J1RzhfN1MxWFc2LWNITVFqX1lHT3V5TjJQUkRnM0FKRlZMam1DY1ZoQUNaaGk2Mm9WbEUwd3llcVZtOC0wV040WGpKOXE5LUoxNmFDOHQzcVNwSmFOeHlFYkcwc2VXVEhOdDhhNlFSWWl1RFhEQVNpOXRnTjIxZg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXdoV3RzWUxlOE5hTXM5Z3JjT2IwR3BjYW1TWnVhLUxLSXJkUHN2Si1IRkZRQTdUR2J1RzhfN1MxWFc2LWNITVFqX1lHT3V5TjJQUkRnM0FKRlZMam1DY1ZoQUNaaGk2Mm9WbEUwd3llcVZtOC0wV040WGpKOXE5LUoxNmFDOHQzcVNwSmFOeHlFYkcwc2VXVEhOdDhhNlFSWWl1RFhEQVNpOXRnTjIxZg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Minuto60",
    "fecha": "2026-12-07T21:25:20.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía investiga a Petro por presunto golpe de Estado",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUhvS2NmZGV5cHA3NlItU1JZUHNYOVRzNUFfSnhiUnpOX2JXVkMyN3hTMHBkSktjcHM1eElhTTNMV1h5WVE5RXRMOUtVZ1AtX3oxVklGaWI3d01QYWtNeUlsZEQ5a2drTmF5RktZdEprckpkUUs3MEI5SDZ2X2dlUF9IMnc0dlNWTlg2VVF6cFhsUTFDNzdZaXR1b3NpR0U?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUhvS2NmZGV5cHA3NlItU1JZUHNYOVRzNUFfSnhiUnpOX2JXVkMyN3hTMHBkSktjcHM1eElhTTNMV1h5WVE5RXRMOUtVZ1AtX3oxVklGaWI3d01QYWtNeUlsZEQ5a2drTmF5RktZdEprckpkUUs3MEI5SDZ2X2dlUF9IMnc0dlNWTlg2VVF6cFhsUTFDNzdZaXR1b3NpR0U?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Diario del Cauca",
    "fecha": "2026-12-07T21:06:11.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía abre indagación contra Gustavo Petro: lo denuncian por promover la salida de Abelardo de la Espriella",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDRiOHVuVXNIaE5uTVBLcjVEZG9XZW40anZ1Yng2N2dfQllSYkxlX01rMTNDU3BvYmJzTDRvVGtxTXpzYU5jVmRoMG9GWk5QWlVrU0lPTmN5ZWdtaUxqZkJPMjRUa0RoVXdILWRUNlVQTWpyNkFvRHNCcjR6UlNyeEdRQUd3YlJFVUQ1VkNrN1JLVVRyb19XUDZLakF3c0V0dWpHcTl0QXpHTFk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDRiOHVuVXNIaE5uTVBLcjVEZG9XZW40anZ1Yng2N2dfQllSYkxlX01rMTNDU3BvYmJzTDRvVGtxTXpzYU5jVmRoMG9GWk5QWlVrU0lPTmN5ZWdtaUxqZkJPMjRUa0RoVXdILWRUNlVQTWpyNkFvRHNCcjR6UlNyeEdRQUd3YlJFVUQ1VkNrN1JLVVRyb19XUDZLakF3c0V0dWpHcTl0QXpHTFk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Colombia.com",
    "fecha": "2026-12-07T20:40:22.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía abre indagación a Gustavo Petro por presunto llamado a promover un golpe de Estado",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRk8wem0xUzNIY2pzbDB5MEdpV21PdXdOaHVTUWZwTEIzV29xN2JVSUcwRU1zeUE4Q3NvS0lUTXNmVW04NGNTZzk2QWZCcXI1SVcxUXExdjh5VTBhNWttQ3F3SzJoZWFXT3FheWdwRll6SENHSF84cU8zdXZhS1pGaUZtUldIYUptOWRQUllnRGpRc0toYmNPcTQ2RXRwX19ldHdTX3F4ZEpURGota1ZaTGRZR18yR1AwSXJuNm9fQXRPZ3NYR0ZQWA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRk8wem0xUzNIY2pzbDB5MEdpV21PdXdOaHVTUWZwTEIzV29xN2JVSUcwRU1zeUE4Q3NvS0lUTXNmVW04NGNTZzk2QWZCcXI1SVcxUXExdjh5VTBhNWttQ3F3SzJoZWFXT3FheWdwRll6SENHSF84cU8zdXZhS1pGaUZtUldIYUptOWRQUllnRGpRc0toYmNPcTQ2RXRwX19ldHdTX3F4ZEpURGota1ZaTGRZR18yR1AwSXJuNm9fQXRPZ3NYR0ZQWA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Agencia de Periodismo Investigativo",
    "fecha": "2026-12-07T20:25:21.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía abre indagación contra Gustavo Petro por denuncia de presunto golpe de Estado",
@@ -460,17 +497,19 @@
   },
   {
    "titulo": "Fiscalía investiga a Gustavo Petro por denuncia que lo señala de promover la salida del presidente De La Espriella",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLXhJQlY1dEhOUmY3YkxLVEJ4TmxacWtJZExwWkY1NlBST0FoMk5TYUloYjJXMl9mNjB1YUxCWVN5VHBNWFpBM1JRZ3VrRi1ZZEVlZGtSVlFyWHJNaHhvLUNWcHFMYk16VkpsQlZIbFI4RC1ONDhodWlCOGFjR283Z0IxWGVObEtKTVFhQmlYd1lLWWk0Qk44R0ZqcVY4ZFF3SG9xUmV4YWpTT2JzVTRyenRCa2JTek1ob2N1SGtGSEdLSjZvQmlNNklqSkIwa09IeFRrMw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLXhJQlY1dEhOUmY3YkxLVEJ4TmxacWtJZExwWkY1NlBST0FoMk5TYUloYjJXMl9mNjB1YUxCWVN5VHBNWFpBM1JRZ3VrRi1ZZEVlZGtSVlFyWHJNaHhvLUNWcHFMYk16VkpsQlZIbFI4RC1ONDhodWlCOGFjR283Z0IxWGVObEtKTVFhQmlYd1lLWWk0Qk44R0ZqcVY4ZFF3SG9xUmV4YWpTT2JzVTRyenRCa2JTek1ob2N1SGtGSEdLSjZvQmlNNklqSkIwa09IeFRrMw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "LaVibrante.Com",
    "fecha": "2026-12-07T19:58:50.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Denuncian al expresidente Petro por promover un supuesto golpe de Estado: estas son las pruebas que analiza la Fiscalía | El Colombiano",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHMxTnpEeC1uUTNLWXZwZ0dLQzlDUUxyWW1Ybzh4RjBWUlVCeEZPTXJkMnRVaVpJcWhrRXJLamRiWVh5OEhHYW9OcHV6TmVwVDAtQWxkVVYxdUVlYTR3LU8tM2hMU0dJZXRiZUJLWm96cWpnbF9QMHlRZWc1VFpGM2FLVDNua1J5dllXRTFqRC1PTU8wbGN4WmpkUUo1NGdsVHdsSGltZVpKNWcxN2NFa0dKTG9hV1M3b1Nkd1RYNTFPU2VV0gHKAUFVX3lxTE9DUG0yRXFJSnB1dGxxQmYySmxyRnNFUVNzamhxN3dYSEVLMlNfeTBkZHBtZHhaZU04d3hseHZ5VGw2ZTJZSk56Y3dYdDJtTU5FM2VQSnRBZ2ktNjhyMC05WkYtNWp6OEpVOGJ3VnZTclNucnlSTjZQanpfWEYtOUlocDFkVGxRalpUQURxZGN2Ukp3UTl5bEFuNXBPbVN6RkFuZ3BvV0NBb1phWWE4RmtUTFJ4WkJoeE8wajNYR3lkUGRGdUR1ZzZyOEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHMxTnpEeC1uUTNLWXZwZ0dLQzlDUUxyWW1Ybzh4RjBWUlVCeEZPTXJkMnRVaVpJcWhrRXJLamRiWVh5OEhHYW9OcHV6TmVwVDAtQWxkVVYxdUVlYTR3LU8tM2hMU0dJZXRiZUJLWm96cWpnbF9QMHlRZWc1VFpGM2FLVDNua1J5dllXRTFqRC1PTU8wbGN4WmpkUUo1NGdsVHdsSGltZVpKNWcxN2NFa0dKTG9hV1M3b1Nkd1RYNTFPU2VV0gHKAUFVX3lxTE9DUG0yRXFJSnB1dGxxQmYySmxyRnNFUVNzamhxN3dYSEVLMlNfeTBkZHBtZHhaZU04d3hseHZ5VGw2ZTJZSk56Y3dYdDJtTU5FM2VQSnRBZ2ktNjhyMC05WkYtNWp6OEpVOGJ3VnZTclNucnlSTjZQanpfWEYtOUlocDFkVGxRalpUQURxZGN2Ukp3UTl5bEFuNXBPbVN6RkFuZ3BvV0NBb1phWWE4RmtUTFJ4WkJoeE8wajNYR3lkUGRGdUR1ZzZyOEE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Colombiano",
    "fecha": "2026-12-07T19:33:48.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Fiscalía de Colombia abre indagación contra expresidente Petro",
@@ -1771,13 +1810,6 @@
    "titulo": "Instituto Anticorrupción denuncia a Petro por presuntos contratos ligados a favores sexuales",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGRFUlBXbVBYcUxlN0pOZTJOdUNyZUxWRFpvSjA4c1hZWnc5SnI3QWUtT0ExWFduUDhUNGJCX0ZLRWFFeVRyTS1tb2l6Nm1HR1FSR0EzUXpEQlFoVi1rdjlnaTZ2Y1g1R2sxNG1CTkRlb2xsVVdYYS0zSVozdVU1V2NreTNHM2dNRTdtNTZTMk1OZ0piWWt0TTR2c3RDSzk3Zk13UTZFcnNXVE9MclFyOENEUFV1bUVrTHAw0gHPAUFVX3lxTE9rYUs0eWlPNC1RS0psd0ZTYVJRd3prVlV6TjQ5bjJ2UUhJRXZxTS1od2JsWWdabGxIanZUZWZrOTZkeUQyMUlHYXFJMmZKNDFZNVl3dHdoSkxvcUI1eVpPbWtqVmJ5YkpTTUtGOXlFVi1lRzBESm9acGRUY1hxQVFUX1RWRGhDLS1DajREOVdoc3VhejJtRndTWUZDNThFcGhsTHJtNFlXVVdHenNIbFk2VzJtcUQ0R09SdE9PelpfcWZuNjBmZkRKYWtRZGJmRQ?oc=5",
    "fuente": "Caracol Radio",
-   "fecha": "2026-10-25T07:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Instituto Anticorrupción pide a la Comisión de Acusación investigar a Petro tras denuncias de Deicy Jiménez",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcE1fb1RQRTEwVTJCV3JNVHNWUkRobVFhd0VJWl9vSGtwYlpkdGFUNnRUb1ROb0pjOTRxb0gzZklqWWRKUEdObjB5b29Ubm1YU3dYVnJQOTFGdk5oUUxvb3I3b0tERnptU0lHdkJJU2JnbTk0akpKQjAxWUt6UXA4RnZzN1BfZ3RoSTQxNzVQZl9MYVFaYmhUakg3MDQ3c1hCSHdxRWpZTDczWGw1czhGMGVQZlh2Ty10S242MndDcEpfRFB2VTFZM3Job3prSjVWYnpyRlNn0gHWAUFVX3lxTE5mTGFDNTZOWmR4OGVlc0RYNE1CQld6Tlg4cmtHODVNUTBBRW4wWDFnN1NTVG5CWEt4MndlSUVobUVjWkNlRGJUSHlwV2hHbEtFdUJFQ2RKUDhTRnNlRWx3bzlxLUFyYVZYaUZDd2NVSnNkd2NRNmRmTmltZlNockR6b2JoNi1RTDBPeTVraWxMSlBuNXRhUEl4bkFDZXUwVDJmNVRuZVpKcnkwZG1UejVTdUJrX2E1N2FvUlBnQ1lwTjV5eGd1a2lRMG1fR2NHVzZtaGZQZ0E?oc=5",
-   "fuente": "La FM",
    "fecha": "2026-10-25T07:00:00.000Z",
    "imagen": ""
   }
