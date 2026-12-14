@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "archivo": "img/soldados.jpg",
+  "slot": "soldados",
+  "titulo": "File:Colombian Army soldiers prepare for cold load training, SV27 (10079315).jpg",
+  "autor": "U.S. Army 326MPAD by Pfc. Isabella Youngblood",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Colombian_Army_soldiers_prepare_for_cold_load_training,_SV27_(10079315).jpg"
+ },
+ {
+  "archivo": "img/desfile.jpg",
+  "slot": "desfile",
+  "titulo": "File:20260720 Desfile militar y policial del 20 de julio -Andrea Puentes (8).jpg",
+  "autor": "Fotografía oficial de la Presidencia de Colombia",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:20260720_Desfile_militar_y_policial_del_20_de_julio_-Andrea_Puentes_(8).jpg"
+ },
+ {
+  "archivo": "img/plaza.jpg",
+  "slot": "plaza",
+  "titulo": "File:Postal - Plaza de Bolívar - Capitolio Nacional - Bogota.jpg",
+  "autor": "Librería y Papelería El Mensajero",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Postal_-_Plaza_de_Bol%C3%ADvar_-_Capitolio_Nacional_-_Bogota.jpg"
+ },
+ {
+  "archivo": "img/narino.jpg",
+  "slot": "narino",
+  "titulo": "File:Casa-narino-1-fachada.jpg",
+  "autor": "Juanjo70000",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Casa-narino-1-fachada.jpg"
+ },
+ {
+  "archivo": "img/campesinos.jpg",
+  "slot": "campesinos",
+  "titulo": "File:Cultivos de pancojer.jpg",
+  "autor": "HarveyQuintero",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cultivos_de_pancojer.jpg"
+ },
+ {
+  "archivo": "img/pereira.jpg",
+  "slot": "pereira",
+  "titulo": "File:Plaza Bolivar Pereira Colombia.jpg",
+  "autor": "No machine-readable author provided. Juanpablo321 assumed (based on copyright claims).",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Plaza_Bolivar_Pereira_Colombia.jpg"
+ }
+]
