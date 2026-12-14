@@ -10,8 +10,8 @@ const CONSULTAS = [
 ];
 const MAX_DIAS = 365; // solo videos del último año
 const RELEVANTE = /petro|mora|ministro de defensa|espriella|ej[eé]rcito|militar|fuerza p[uú]blica|soldad/i;
-const LUGAR = /soldad|militar|ej[eé]rcito|tropa|antidron|dron|instigaci|sedici|delibera|fiscal|denuncia|golpe|colombia/i;
-const FUERA = /m[eé]xic|per[uú]|chile|argentin|espa[ñn]a|venezuel|bolivia|ucrania|rusia|israel|gaza|minecraft|roblox|free fire|call of duty/i;
+const LUGAR = /soldad|militar|ej[eé]rcito|tropa|antidron|dron|instigaci|sedici|delibera|golpe|fuerza p[uú]blica/i;
+const FUERA = /m[eé]xic|per[uú]|chile|argentin|espa[ñn]a|venezuel|bolivia|ucrania|rusia|israel|gaza|minecraft|roblox|free fire|call of duty|48 mujeres|sexual|sexo|delcy|deicy/i;
 
 function diasDesde(hace) {
   const t = (hace || '').toLowerCase().replace('transmitido', '');

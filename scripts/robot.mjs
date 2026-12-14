@@ -26,8 +26,8 @@ const CONSULTAS = [
 ];
 
 const ACTOR = /petro|mora\b|ministro de defensa|mindefensa|espriella|ej[eé]rcito|fuerzas? militar|fuerza p[uú]blica|comandante/i;
-const TEMA = /soldad|militar|ej[eé]rcito|fuerza p[uú]blica|tropa|uniformad|antidron|drones?\b|instigaci|sedici|delibera|219|fiscal[ií]a|denuncia|golpe|comisi[oó]n de acusaci|obreros|campesinos/i;
-const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|venezuel|bolivia|guatemala|honduras|estados unidos|ee\.? ?uu|ucrania|rusia|israel|gaza|f[uú]tbol|liga betplay/i;
+const TEMA = /soldad|militar|ej[eé]rcito|fuerza p[uú]blica|tropa|uniformad|antidron|drones?\b|219|delibera|sedici|instigaci|golpe|obreros|campesinos/i;
+const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|venezuel|bolivia|guatemala|honduras|estados unidos|ee\.? ?uu|ucrania|rusia|israel|gaza|f[uú]tbol|liga betplay|sexual|sexo|48 mujeres|delcy|deicy|contratos a cambio/i;
 const relevante = (t, f = '') => ACTOR.test(t) && TEMA.test(t) && !FUERA.test(t + ' ' + f);
 
 function limpiar(t = '') {

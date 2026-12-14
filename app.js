@@ -154,8 +154,8 @@ const fotosBase = () => ['soldados', 'desfile', 'plaza', 'narino', 'campesinos',
 
 /* ---------- Búsqueda en vivo (Google News + Bing por proxies) ---------- */
 const ACTOR = /petro|mora\b|ministro de defensa|mindefensa|espriella|ej[eé]rcito|fuerzas? militar|fuerza p[uú]blica/i;
-const TEMA = /soldad|militar|ej[eé]rcito|fuerza p[uú]blica|tropa|uniformad|antidron|drones?\b|instigaci|sedici|delibera|219|fiscal[ií]a|denuncia|golpe|acusaci|obreros|campesinos/i;
-const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|venezuel|bolivia|guatemala|honduras|estados unidos|ee\.? ?uu|ucrania|rusia|israel|gaza/i;
+const TEMA = /soldad|militar|ej[eé]rcito|fuerza p[uú]blica|tropa|uniformad|antidron|drones?\b|instigaci|sedici|delibera|219|golpe|obreros|campesinos/i;
+const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|venezuel|bolivia|guatemala|honduras|estados unidos|ee\.? ?uu|ucrania|rusia|israel|gaza|sexual|48 mujeres|delcy|deicy/i;
 const PROXIES = [
   u => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
   u => `https://corsproxy.io/?url=${encodeURIComponent(u)}`,
