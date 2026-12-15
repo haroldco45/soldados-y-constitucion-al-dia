@@ -1,12 +1,13 @@
 {
- "actualizado": "2026-12-14T23:35:30.778Z",
+ "actualizado": "2026-12-15T16:52:33.298Z",
  "items": [
   {
    "titulo": "\"Usted no tiene autoridad moral\": MinDefensa a Petro por los $800.000 millones del escudo antidrones",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sN0k4dFo0X0hyclVwUlRFVmR6R2JKd3AtSEdsLVBXUzNGdlJ6LW9KS3dNb0VSaHQzZ09F?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sN0k4dFo0X0hyclVwUlRFVmR6R2JKd3AtSEdsLVBXUzNGdlJ6LW9KS3dNb0VSaHQzZ09F?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Howl.Link",
    "fecha": "2026-12-14T23:04:37.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ministro de Defensa envió duro mensaje a Gustavo Petro por sistema antidrones",
@@ -17,12 +18,26 @@
    "_intentado": true
   },
   {
+   "titulo": "De la Espriella propone reincorporar a militares y policías en retiro ante déficit de uniformados",
+   "url": "https://www.eluniversal.com.co/colombia/2026/12/14/de-la-espriella-propone-reincorporar-a-militares-y-policias-en-retiro-ante-deficit-de-uniformados/",
+   "fuente": "El Universal",
+   "fecha": "2026-12-14T20:56:00.000Z",
+   "imagen": "https://www.eluniversal.com.co/resizer/v2/6BQIBS3MVFEW5JRHQUNGKWZ2FY.jpg?auth=16ff077c6dd3d0c9a93d3d8a93d2835df0d8760555a64437dd47df5dddc86140&smart=true&width=1200&height=630&quality=70"
+  },
+  {
    "titulo": "Ministro de Defensa reta a Petro a demostrar que dejó $800.000 millones para sistemas antidrones",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2dfRzFGUEJqYU1wSFczcWpPSjRiREtHQl9KR2txa1JCY1ZlTEZhaVY3aFBjZjBHcFd1NEN2RnRkaVkwZ1dOSHpFOUszMks2UHlMclQwZWFPVUhucTEzN1JoTkNRbDVUUlMxcHVWRWpQY1VLd1dwZDctWDZDbEhuNGYyUi15M1VIMTdHNXotT1ZKV0k0U2UzWElwekY2Q196d2hJU1ZrSTJhVHNua1Fva2ViM0xBZF9jTlZiUzNMQmY1NlB1VFEzT2lCc09aQ0E?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "elespaciodigital",
    "fecha": "2026-12-14T20:25:45.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Gustavo Petro cuestionó las capturas por el ataque con drones en Pasto y señaló a Abelardo De La Espriella por presuntos vínculos con el narcotráfico.",
+   "url": "https://www.colombia.com/actualidad/politica/petro-cuestiono-el-ataque-en-pasto-y-senalo-a-de-la-espriella-616744",
+   "fuente": "Colombia.com",
+   "fecha": "2026-12-14T20:15:00.000Z",
+   "imagen": "https://cdn.colombia.com/sdi/2026/12/15/petro-cuestiono-el-ataque-en-pasto-y-senalo-a-de-la-espriella-1370040.jpg"
   },
   {
    "titulo": "Ministro de Defensa retó a Gustavo Petro a probar si dejó $800.000 millones para sistemas antidrones",
@@ -81,7 +96,8 @@
    "url": "https://cambiocolombia.com/poder/articulo/2026/12/defensora-califica-de-teatrales-los-gestos-de-de-la-espriella-y-advierte-por-posibles-represalias-contra-civiles-y-soldados",
    "fuente": "Cambio Colombia",
    "fecha": "2026-12-14T11:50:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Oleada de ataques contra la Fuerza Pública deja seis militares muertos en Colombia",
@@ -126,6 +142,22 @@
    "fuente": "El Tiempo",
    "fecha": "2026-12-14T03:56:00.000Z",
    "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/16/6aaaebc4ed1c7.r_d.641-326-0.jpeg"
+  },
+  {
+   "titulo": "Procuraduría conmina al Ejército a suspender proceso de adquisición de sistema de drones y antidrones por más de $38 mil millones",
+   "url": "https://www.radiosantafe.com/2026/12/14/procuraduria-conmina-al-ejercito-a-suspender-proceso-de-adquisicion-de-sistema-de-drones-y-antidrones-por-mas-de-38-mil-millones/",
+   "fuente": "Radio Santa Fe",
+   "fecha": "2026-12-14T03:43:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella ordenó perseguir “con todas las capacidades del Estado” a responsables de ataque en Cauca que dejó seis militares heridos",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVExCcndQUkxhWlN6X2hUZVhvQ3ZUbVl6eWQ5RnZiTDFjMjJkZmFMY01UUC0xeEx4QkxkdGh5QW0xU1lueTk0aENkRkZ3ZENwcXNvUGU2dTBVMU5jUUxHakhIamtDQmpvYjlRdU5acTJxbHhIQ09Jdy1CYXUxUV9rbHNUblc5dk9Sci00YjBkTVAtajlmemFmYUg3MjNveWI5SnlUa0Vra3NxclJUaWdoZGVVS2Z1TlhmcVJUaGV0SVh0WXl5V2o4S1JlaG9yS0hmNW44Sl9zTmpndzBYaUpJMW9vYmRhUHhBRDZ5T1VaZndxZ1NiQWx0UmQwTW8xZE9ZaUxRWVpnVDdnVGtk0gGnAkFVX3lxTE1GN0NkZkNjMlVVT2xrQXh0MWI0WG5MUmZmNUtHUFNnaFVxZXlsX1p0X3lib1V4VU9yTkVoNHowUlRWQ0RlZHZVUDEyTUV2QV9CTGUzVFZnemxxMVdRdmxvTVIzaVhBZkYwQS16c3Q3TjlfVDE5a3NZaDZFSE0tOWY1VjUxU3pOTkJJa1pMTDk5RVZ1QVFyejNKekVCZjVQNWlETGNsSTcwYjI5WXY1by1nNU5WM3JFVTlzWHJ0T05OdHR1b1YwQm83dG5jenpXSE9rRnZZTG1wSXdIbE4yaURPbGZsSWVKdTVRMFdJeGlqaHpUX0t2OV9yQmF4a0hiYVZINVhTY1IyMXpTcFMxaUU2MjdyUEhCTEVrNjNqV2s1eWhtTVpqeEE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-12-14T03:25:00.000Z",
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Seis militares muertos por un ataque con drones en Colombia: De la Espriella segura que los responsables \"pagarán con sangre\"",
@@ -248,6 +280,14 @@
    "fuente": "Caracol Radio",
    "fecha": "2026-12-10T08:40:00.000Z",
    "imagen": "https://caracol.com.co/resizer/v2/M4KYNUZZ6ZE5PE3DXNMWGGLGTU.jpeg?auth=118ff036c47217be72a40451678dcb22bf6b09a970be73b92e09afcad86cec5a&quality=70&width=1200&height=675&smart=true"
+  },
+  {
+   "titulo": "Abelardo de la Espriella lanzó ultimátum a la fuerza pública si permite cierres en la vía Panamericana: “No acepto bloqueos, ni de 10 minutos”",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWDhRSVYzelBIOUZxR0VBR3FxVXFLcWNERnhDUV9NUjJaUFd3U19IZjdvZ2Z3eVFaMTFFR01oLXpGdzBXTFZWSVlPVDJPYkdUMUxJQTlLMkZPTzZrN20yTkNxOWF4ODFGZE4xMTBRZ1lXMWRmYnNMdlV6OU5rWjcza3dqNEI3eG0zM2o1RDJRVU9hZm1kQ2d5cDI2T24zUHhBWEJOdkE3ZFd4c180bzUtTzVVLW9zdWhZNDBNQ0l5cWs3NlozX01wckg3UUM4OGlQQ1ZjczZVU2lZWXBKb2pmM2g3cFNSTmFWWThjX3UwUWMzOFBQWm5UcGxfTmZMVFhoVXV2UmpDbHIzLXAwSGlqVtIBqwJBVV95cUxPUlRRdGFTTWxHdEc2bGRoQjdfLUJWSDRja09NSmllZTNUYlhwX1Y3eVZ3VEpBbHJGTS16azJmSk5IRmxPN3RpMTR6amtDdnd4bXNNMnJmelVRanQ2aENYZVFLWUVpUGtZaUE0ZXp6OWc5YTREWVMyQmlfd2VQd3Z0eEVzNm1RajgyTDlzV3l4dXRNWVBkbGh6dFRoUU5DZEZNSExyVDVmSjVjakpkRkdRbWpWOEhwSk9maUp4T0J5d1ZpaE45ZVFfNGlmeURnN3FCbDl1YWMyajdYcko1V0JURW5kVHdYU3Z4d1pwb3dwMW5pbmlxSEtsRG5wbUNQbHBhdEtDNS1IblpkejhZQmVaQUpjYmd6WXladHFlakRxZF8ycldoQUFMU1d1NA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-12-09T22:39:00.000Z",
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "MinDefensa insiste en la urgencia del CONPES antidrones tras nuevo ataque que dejó cuatro militares heridos en el Cesar",
@@ -559,6 +599,14 @@
    "_intentado": true
   },
   {
+   "titulo": "Estos son los oficiales que Abelardo de la Espriella ascendió: entre ellos están el comandante general de las Fuerzas Militares, el jefe del Estado Mayor Conjunto y el comandante del Ejército",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPVVRzSndVMGFiQTJLaWlQSjZjejIzX3R2QkpnaGpBTVo4X3d4VUpEMFRsQ3Z6bVVZaXFpdHQ5ZGdKTk04YUhXb256VjZDNUppNGp4QW0tb1BNUWZ4VXktWU5Ka1pZb2FQX2xQV0NLeEdUdjlPb21tcUVXQjVTODhSckhjZVRLamZNZnZaOW9Za2RybXlsaFlraFF3emtCSllLZmIxWHhYZGxnWGxqZTRhTENQTEw5VEstSlJGRTlYZEtOUUpGbi0tbUlmZHQ4OVU0TWk2RzFxZ0Z5UGNwZGhQYVM5ZDRMNXpYZm9HT0NlS3ZBSW1WcXQxSXBKNmdZMEl6WWhfSE4tdjhGUWdoUFJuMnFPQXI5VWVlWHE0ZHBDdDM2azY3UVZfRmUxamhrMmNUTTlpV3RMLWlYM1ZNS2pkNDhMdkw0dlRvemxhbHdoZWd2YW5j0gHvAkFVX3lxTE9BSzdmUC1rQ0d1Q25RT3BPVERIcDktajlxT3BadGVVSVFyN3NqTUEzcTNJSUhsNnhMQXRlckZscmhVZUVfMU5Bc1BxVFJVTDVIajBacTlSZVBqVUFjMlNFd1pBamhjaXVnZ1lyc3hmY3RjQUdoSHptTHpMNVprMExIY0lvWU5IRGhkb1l4T1VsLWFBcUpmUTU5bmpXRXpFTUhtdS1fMHVzYndCMlVZQmZaZ3loaGhXVnNFVmRvdDIwOFRONmV3Ujd2UEVwX3FvOEJpeTM3dHZ4dkNFUjNNWWRmQms4R0dEZ3NIa1N1RTh0SWp1TDNoUWVyRmw4V2tiNU05M09QOFlHVk8zcWNoYlRNMHRfcEx2eE1VTU1qaGFqTXI0bVdwQUJ5cUZOTk9JM2xNWDI0cWVuSVp3LWR6U0RmenlXRWZFdGVoR19UTk4xWl9mcVVKeExtbWQ0ZXVqNk5LWVhKdFBrMlZWdGl6V2M?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-12-04T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Gustavo Petro reaccionó a las críticas del ministro de Defensa al fusil Jaguar: “No quiere soberanía militar”",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWVkVVpSN2hQTFlvMldjc1RNTVhmZzZFcGJfQ0Fxd0tHQk9CbExsdTdlRlJoczNsRFBnajlBVFM4eW5zTkxhQzRiVmIzYVVMUmM5dng5eFdoUjBXWTRTMFZfdGJodmZoczZuSkVncy1tc3owdXB5WWhWTXJGSUc4c0lfc0l3T1prT1d2Q3kycURCZjBnbXdWa3dyWlVhcUk0ZTU0U19rcXAwNF9ndzRwYlVfeW1pdlpZQlhsbnA4MFZvWmZBbWRDcEJqQXg2elhnMVp1Tm41S1NkaFF1bXNYbU1uTG1Pd9IBgAJBVV95cUxNZ3VlMFByd2RKS09DMnRjSDBMb2FXNTAzNnY0MlJsLWliOWxmTlBjbmNPcVhRMUFGM0tXNUdETzktZGp6NWtkS0R3Y3N5SHFxVG5vN2kzWFBOaC1tb0lncXdPTW9VcWZWUkpFNVR1bEpnV1FaZTlzdHYwRlhMNHhma1pyOGo4eV9wekRpRjd4YXl6VlU1Q1BLVllranVnZGR2dUFCQzYyZXVDWjdwbW8tWHJ4WjA1QUxRQ0RPVDlha0I3UXczRzJDV2FwWXhXelJ4b01ydnRJdFlWRGtWNnNzelFpcWtfM0tianlaZ2ZVaGtiTHpvY3dMZzB4TUZpSlZO?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
@@ -671,6 +719,14 @@
    "_intentado": true
   },
   {
+   "titulo": "Ministro de Defensa y Abelardo de la Espriella destacan labor de la Fuerza Pública tras rescate en el Éxito: “Cuando el Estado se decide, nunca pierde”",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOS0N2WEU0UnVCUTNBT3h3eElzNFN5cG04S2MxZUQ3d2RvMk15V2Nia0J5dnBLdUdDb2NIRGRwNDVteVNUeEtkS0REYUdwX0xUdkg1RldzVTM4NmVFZ0J3UGxvVllIaC1JT2VMYmM3MGZsMkF6dlZZUEVPLVpWU3BvOHFQSGVGSzlSRVBoemwxNGdKYVhETWhMdmhHcjFDS0dBQ21SdkFxUTNvcUhCTllFNVFVeDFjUy16M3dtdDc5TTJmbWdhZ3NFY1NZMHE3aDB6Zl8xMDQ0OXZha184MVZJQktwMm9IeUpzMjgxb3E4RzN6TF9HMmdieWhfU3hxNXlGNUhoWlVsYW5zR0psUFlWNG5SR2FiMTNqc2FQcdIBtwJBVV95cUxOMlR0c0t2Y3dEVU1veVRDRld4djlmaUlnNmR4c1BIamw2anl1TGd6czhzMVhlSGwxb1ZRM0Q3VzU2dldubzhtWDBzUU9oa1hmcW5vZkhKdjJfR21Fb2dpTlkwOW93OXlNejB1T0tfWnJzN1N1Sk9EYzFEUGhNSndQNVhheFRSeFp5a1B4ZmZibjZXcVJtVjFqN3hDLXlmUmdPUkRBMktJZzBnN1RUNU9hYXQ5UEZ0ZnpXSExUbW5oWm5KdENqdDFMQzQ5SGVGTktjLW1kQkhKQ2lJOU5BN2NUNmE4Y2hKbnUyUUZXVExBRzZ6N1RRTTBoaG5HVEJ5S0R6NXh0aGt0ZXBUdThKLXV0TTdYbm1iYXpVOEFKRXQ2NWxxZzg2bUxGbEh5TUdWNDVscXNuV1hmMA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-11-25T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Gobierno debió fortalecer primero Fuerzas Militares debilitadas por Petro: Pizarro",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNblBOYU1mTkF3RUxPanJac2JsNDZmOHdhdG55V1B0WW5nUS1XR1NycFRQSS0yRy1VZ29ZblFkNU9paWR3cVB6RDNWX3U5a1RWLURjdWNKMzc2bjZzcnRsMmlwRl9YUGxfTXhHenNYeGVkaG04a3FyRXhhaXpaNDVQX284b2NNNXNXUHpaVEw2UlREd180bUhTYVhGa2lkenZERWVrRktMV2g1cWhrbWtZeWxVUFBSSWZBOGVJREh3Z2owMG1DSUE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Nuevo Siglo",
@@ -695,9 +751,25 @@
    "_intentado": true
   },
   {
+   "titulo": "Abelardo de la Espriella rechazó el ataque terrorista en el Cesar que dejó un soldado muerto y 12 más heridos: “Van a pagar con sangre”",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSW1VbThhWl9KMWVtQ05oV3VGUzZwRFh0MTU1NE94M2N6REtjd0FhRmpfRjJZTjBhWlNZZnJWYkgwaXBWWVEzZkU1bmZ1MDJOUVZPM2IxNDExMkRMc29IQ3g4VURadG1DNVJaTEd4ejBIZ2ZnTzR1RUdaU3UwUm0tVWpmc2oyTGZ6WjlPX0dCUUgwdzdONEVHNXBXWDN1aW1BQUM1Q3l2b0hNd3hnLU93Ti11bnhpZXZhMkFvTGF2SXp2MGpzdXFLdVRMU3kzcmNSRUJlVlhucW5vczJqLTBMb2pyUm9mSWdQX2RNQy0xVVdOMjJxWVQ0Z25scU9MRmZBeWFVZEx3Q1rSAaMCQVVfeXFMT256a0xveTRPdHVIOGFTX0lHcWdMN3o5UjJqU2N6YXpsb3FRN3dZR1hXUnp4WUhmcmpvUnNRR0l4NFB5c0FoT1RvREdXNGU3NzRJTlBWX01XRzRJaVhULXppS2NUNl9FZURNdThSbEFrLVc1YkJQX193TTVOVWRicHBLUUVLamZ2MkllZFA0QmZ6bmJFVXd5azBuVlFtSEc2WDJLdGZSbUpSSUdaaFVzenU4LVpTYkF6cjBQZVdOZ1NReGdIRnhoYzdJaHRCVDVTOC1DTFktMFItTngxV0tYdEk0dkU5V1pOV2o1Q3pOSzZzeEI1X1dRUVRfTzNmbmVDa29rX0VLbzdZZDg3R1JvY0xFN0ZPV1I3clRZbGRmTTZPbWx3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-11-22T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "De la Espriella acusa a Petro de promover un golpe de Estado tras su discurso en Cali",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYV9IUWc2a0VvVEdmRnZtNktJRERieW11cktpRXdyRDdOenVoNmlkdFB0NXhHQVJwU3M1Nm5lVlRvMDBoSkoxcWpiNzViZ1VNd2o5QmFMa2Mwdm9CNDVDU3VDUzFSWW9rQjRZaWwyamRsUGZpVjVwYWViUzlvMG05eXJqbHduLUtMU01xb08wSFlRc0J0?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "cablenoticias",
+   "fecha": "2026-11-20T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "The New York Times insistió en que Abelardo de La Espriella sí le dijo a Washington que no era posible que militares estadounidenses participaran en operaciones en Colombia: “Mantenemos nuestra información”",
+   "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPQkZIVWtDcVoxMXEwcW9QOXRVdHlpUk5nWjFzNHdqMWNtR2RZSHR2RTgyOE9NMXQyTnFwNWQ4SXZkcVhsVWVpSUJ6em14TFFMeUN3RW55T3VDTW1vTE5nalhUZ3k3dlU1Mk9aRkNZdE96YlkxNWpDQ1ByMUJRMmpaYjVpNTFHdE1qWXNvSVNZVTctSlBTNXdhM1ZnZ3JVVzdMUWhwamE4V3Z2N1V1VHFuSFFhV3BrcVdvNXJEM2VSLWd4SmthdEwzWU1SeFY3Y0tDNXNQSFlWZmhza2lybHU3dmtrTi0wVERGV2o0NnV6b2NwX2liZUFEZ0tVWElhd2hDRTMwTkNLenExaF9LSk1CejgxUVNSOGtIQTBrdmZoZ2lPQzh3WTVXanNXMllEc08tTXJ4cjFoZTB4UjRBRnlya2VhOEpiWVJ2Xzg3V1V5eFhIZjFrMHpIWmtaWHZaUGN5QVg4T3hpY9IBggNBVV95cUxPQ1ZYcVBaaWp1Y05IcnhmYl9vMXdZZTJ0d0x5SDdoOXNNenVVUkZjUFlFRzBOWndNdzAxUmdzY3ZTcjdnejljanB2RTExaVB5Z1RjVXM2aEpTcGlSSVBDX011U2VadFFpMmRwVFI1VzlJMllHMW9WY0dWMWppVUVOY01ORjFSb1hSX3lrdWVGRHM4ZFhuRVdNUmx3UXNtdEZNUVJTRVJpZVEyNXpNbWxwSDd4elBNMHlTMVZ6Y0NyVWtCZU91S3lBVHVrLVA2eTBSTWtPNzMtSkRVOW9icVpxZmlmZVpteFJjalFnNlphR0hEZlpLbTd1akFraWVzcWJ5b3NSOVljeVBjc184WlIzYUlLQ1ZZQWMyUVU1TF85aVhWZlR6ZnJGU0dJTUhxcE40ZGZkdWptRG9lbkVFUVlsVzBaQncyVDhrdUZNa3doOWpxb1hqLWFydmtHMXdwb3R2RGFYbkJmMzlWeUNrYzFlaXhTdWI2aTNlTGxJbTRPcjhLdw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
    "fecha": "2026-11-20T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
@@ -983,6 +1055,14 @@
    "_intentado": true
   },
   {
+   "titulo": "De la Espriella se pronunció tras ataque contra batallón en Tibú, que dejó cuatro militares asesinados: “Van a pagar cada gota de sangre”",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQUkx1b1ZDX292TG9idVlHcWd2ZjRYaEJRQ3hWWlNGMFFMN0I5QjFveDZDeFRBSVdOcWpseGlxczZINWlfYU1pN3Fwdy0xX1hNaGtZeXZ2WGFSV3g4S0JMelpMQ1phZmp4cHpBU25wcXF1T0dxWjRoTTU1LXVYUy13LWY5UXU3SXluOEMyeGhRSjBsQjZJS0VyZXRTVkVPaWxhS3ZnYUpuMEJfc3RIZlRRaFIyUmoxZWpvaWZQVTVFSUNqaXJNanNJaDJjTnNDODJqRFhJdURjMTlkRzJpb016LW1sUktTOTNIXzlwbHM3cm1qOE1WbTd6ajJRXzRtbmVoWWxhQ3AxRDhUUdIBpAJBVV95cUxPeFhzMC00bmZTbEFQRVhhUUtOVEptSWN3WWU2R2xLTUpwQlpRMDBmd3NfLXFHVHBQU1RzZ05kY2tnYjlNX0NCdVBHLUZldUl5SGwyN3J6ZzZ3bllsWUlrLW12Q2VjZ0RPNTVfV00zVVRFU0hQNGowNGtMR290N0JvclVsYW5UbTd3cGV6dzByWEVBYjVWdDVlRDQ5OTltajBiUXc5QzhBMkQ5QTRaOHgzNThIZXhLM2NhWU9WYXVPdmNHbGxObFNTQ3FoUGxsckc0ZWg0S0dSNGtOYnZ6MzF0MlRlV0EtaU5fSDVINy12UG5BYVZyRlJkVjRBZ2luLTFxX1hOZ01hVEo1ZXBJSUlSbm9faFVnZXVtZjYtSkRTU3VvZ1ZE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-11-12T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Gustavo Petro cuestionó la presencia de tropas militares en Ecopetrol y señaló que tendría relación con una eventual privatización: “Votaron por el fascismo”",
    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNS2NOSlZFbmZJZ1lwRkhTek1tRFVKN0sxcWRlbHl1QmN3MUNramVjajBfaHlNN2h2NjlqQUxNRFBJY1QzQ3M3bVNRRXJNR3ByYlA1WUVrVW9wZWFKYlZzTFFrSlFKUF9ZQkhBNG14MTVBaWpGX2UyOWdpZmlYZ1IxRWRscUFXZ3ZueDJRZjdsVExrWUpYMC1lVTZMTEZrTTVjNTJ1cUdRT3lWdkExeVB5MmlwdkVOOHU4MXJhOFEwMmh3Ui1kX2Q0MUtlSWVjaWYyYTlwNkZqNlVadGxhbFJwTWV2M0RMNVcwOFQ5NFdqeVZlOEM4VkJ1b3hCNDBfa0dLclN3aGk1Uk1WU0xYRmZPX3Nkdy1vVjVyaUw2bDVURUY4OWpnaGfSAcACQVVfeXFMTVNGYVhfY3pHVlkxa0tGWE5EbjZsdmVKY3VTV1hZTnI4WXBCLWdkU0plS2JiZTBPTkFTWGkyc2pzNlEwOGJDT3VoaWg3ZnVXejBDQ2xrek9TRi02YTFFRmJNRlJ2SEFHVDVBUjFyWUdlSjRqUFBSWXozV1d4ZXNyZXd3YVh2cVVqRUZnS3p5R2QzTEE3cGIwX2Zoa05Kei1BcmxUa245b1BGYVZicUpqWUlZVDE1RXNqMjNIeUJjZHk3aWptUFg4MTFwVVJEdEFzU0tJMFlQbG9wT1JLakxCcENva2RuUVFfVXh6TzdfN19UQjhzRU5IZXNxX0FRSW1NcUxJUzBvZ2FUOWRGVFhaRXY3eDF0SGxYWnRZSHRsQS1BalMyMUw1NlZmZXJfRnNDVDJRbm80akFTd0tuaXlNR0Q?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
@@ -994,6 +1074,14 @@
    "titulo": "El Ejército colombiano enfrenta desafíos tecnológicos tras ataque con drones atribuido al Eln en Bolívar",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmtCdnR1bUV3UE4xeFFYQjdZTVNVRE41YW12Y0hKdDZRRTRadzdaWFBUbkFLeDQyc2RjRm8xNXp6NDRJTDJUMmx5TWZ1b0FHQW5MVWZlN1kwSXZMaFpsd3ZlODlRVHBfbFNxWWpkM2xIUGNFOFdDeGczZEo0cEtaY3BrSEg2QkFJQlg2WkZUd3pOb2pQLTVraVoxa21EamZ3VXJNRkZkcE9CS3BTa1ptX0JPMWVJTkdHZ2pCMNIBwgFBVV95cUxQQTdVTEc5TF9NeS00cFFwSVBrMERXTGdZTWZaS19XOEtxdjY5OUxtcnpuWW1OMEFyUW1Lb3RWa3ExLW0tbzBHZ1duUHJ1bUk2UGFxdWpRTXNYb01nOC02NDVJenVrOGZIc2JENUctSEY2LU84UEFHREJYZnMzaTVKLXFqUGZEa0NQVE5JUXVNVFV4U1ZjZmRHTmJLbXlqaTZWLWtvZDJnTTFuUm9ZSWRWcF9MUk1pSDNZYU9PY01Od3VkUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Pulzo",
+   "fecha": "2026-11-11T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Abelardo de la Espriella respondió a quienes lo critican por usar uniforme del Ejército en operativo contra las disidencias de las Farc: “Soy un soldado de la patria”",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNbGEyMGJtVU11SU9jejh0emlRUHg3cVdlaUhDMGExZ19KUnlmeWotWTN2RmszZ1h4Y2hWQWZBanVhNW1uemwtUVk5Zmk1NnNiVks3MVZIUWFiRTYyTy1fd1VHc1RwbkNiNWhoTzh1YnI5UEp5Sno2VlNyc2NTZy1sVGVTanFpS3VmcFZsajByR1ExaVliU191SkN3YnNmVmNKNVplVm8tdFZuZGFfRnZ4NUowLWFlcDJYdVBhSlpLYVBvdzdtNDRTZy1CSXVpN3FRVFFTRnYzS1NoMGliTzRxMGlVTEZiVjA5YVBxVXRGWk1JTmt3dE9DZHVTWHhCcTlCRkVuVHFlMGQzVEswUW03SXhzTjVhSTFqemRmUWItY3hkRUU2Q0p0MllkdzlMWjFiQnfSAcwCQVVfeXFMT0x6X2VYYjk5NVlBdE1BX1VGMTFNVzNNbmxZQmtqRG1KNllOV3ppX3ZXNExZQ0R5clNObDhiUXcyejNPdEcySkRtTVEtVXNJSmV3dUhDNDFGdE8yeno3c0t3aUdHWUhwWFJUd3dhMHNxZmROdC1WSlNobERFd0pqZTl4ZzYxT19YXzBfN1VrOGU4LW1OSzZLS3M5dklNLXprYnVhaDNMbjdiNlhWV2kwTFlsdHZqckl6TmhxdVVpbnFNTVBJckhwUTFSVDhFUEVKWktxcWJSNkkyeXdzMGIyQmpTTDRjTEZoaTROTFBKRWlpNzJ5SF9ibXc0Y3hwQndpM21sRDFpNUJsRmNwc1h4bklFLWlNUzZhZllJZ3hMRFBSSTVLaXZpSi1WX1NmMXFGUFAzZkktTEs4VlR0MlFBdWtzMi1FdXZ1eXN5cmY?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
    "fecha": "2026-11-11T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
@@ -1034,6 +1122,14 @@
    "titulo": "38 uniformados asesinados y 213 heridos: el balance de los primeros 90 días de De la Espriella",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVTIyc2F3bzh1aEo3R1R0OGFTRTlmeXZrZUlEMnJwZVQyaHpLbWRqZHlCdDV2VUNWdFBqZS1XbTJ2TllCVGVVRXdzdVBYX1czN0ktV1poVFB3OVdiT2VManU5Rnl2OUJuRU1Hc2wxTWVTSFE5Y3R4clBNS2tvU0UySUItaXR6bU9zRDZvRDgwSlpvX25QVVdkZG5EZUdTQnhPMEpoYzNNRlRLVWxhLW5UQ2lmckRncnBBa3NLYmZ5ZnpIUm1WY0pXUFVRZ1AxdkE5NlQ4TVlhMUJ6UHozY1c0MXJ5TnlIVVdUM0Fn?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Colombia.com",
+   "fecha": "2026-11-10T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Santos cuestiona a De La Espriella por forma de mostrar resultados de operaciones militares",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd2g4cmVfS2xqT3paQjk1UEt4d3U4Z2lEZkhPZUJGQm9rMjNfX1NpQThXQWFsb0REY2cwNTZmcnlIMW5IaVpNQUI2OGtlcnFpSXN5SFRZM0JGeEFYUVg1VGI1akk1d21wNUlLUEtBZGdwa3lWY3RqRU54NzVsNWFldk9lUnhiMFo1SjVrQmVUWXRCLU5tZExEVHl2TjNvT3JBU2g1U1BSTlVGRXE1Y1RMUkhFZWw3c2JpNzZjekREYmhrWlZ3TnZGbktZeXVoWDFIUHfSAewBQVVfeXFMTWRRN2kyX29WbTdyNkpyNkVjUkhUOER6S3kzZGFKU1VzUzBnN0FYMGJKVkpTd3NOQjJud2hWcUFXQy00Rk5nd2I3NUdRT25GNHJEdXNsUjV6WllXQVJacVAtZkhzWkNvTV9wajE3X2JjZTJma1RKX1dBYUdFclFEM2Z4c2tDc0x2VnR4dDZuUWwxRXNrVVhlTW9YRWVfcy1JU3JyWjNubkkwckhBMGNTc1NzSUZIT1d5VVFiY3J3aHdNQVd0SjhQSWNBZm5mOHBFdjctQ1pON2otMy14eDMxcWpwLUpGQTdnNmZBLVQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
    "fecha": "2026-11-10T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
@@ -1160,10 +1256,11 @@
   },
   {
    "titulo": "MinDefensa asegura que recibió el proyecto antidrones sin “financiación ni viabilidad técnica”",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUzZVMTFMZmVEUTVacm44R0VLazluYWExeVpNUmFtemMxMkdMUkV3UGhfQ3B3YUgtR1hyWUtTSjk1LVdETzltT0JkWWtyOUJXelBIS3RXVnhoU1RtRDZKMFRXTGZDeWxENmR2dkE1ZEVkUjVGVEdqaHh0QmN5a3VFM1pRODZQdGMtRVhpYWpSelFIX3d2ajVKWV9xQ3JLOWdVV003MEVzS01HQ01pX3FsQlpVMC14Rkw1bENjazV0UVN1cWRHYWfSAdoBQVVfeXFMTVd5MkptSEFZRFNyNko1R0RzcGxnOTJTUmlsMEkyN295WTd0M1JWSENOUVRmbnBObVVYQTFqaF9VSldhbjV5c0NQTW9CVlgxQVJkNzdZRTFCQ3RVaDhSYnNHTnZpeWxBQlJaRDRXUGttNjZ6Qk5MbUxwci11a0NoUDdvVmdzTjNfaWpGR0hvWEk2REVDcVBHTkdXUVdfQzhJeEFiY0lzYVpPbE9zUjlmOGxtbFBlbmVXTVlFMXpxcU42TTNGVWFaOGo5SVBFNUNiekhsNTl6ZU5XM1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUzZVMTFMZmVEUTVacm44R0VLazluYWExeVpNUmFtemMxMkdMUkV3UGhfQ3B3YUgtR1hyWUtTSjk1LVdETzltT0JkWWtyOUJXelBIS3RXVnhoU1RtRDZKMFRXTGZDeWxENmR2dkE1ZEVkUjVGVEdqaHh0QmN5a3VFM1pRODZQdGMtRVhpYWpSelFIX3d2ajVKWV9xQ3JLOWdVV003MEVzS01HQ01pX3FsQlpVMC14Rkw1bENjazV0UVN1cWRHYWfSAdoBQVVfeXFMTVd5MkptSEFZRFNyNko1R0RzcGxnOTJTUmlsMEkyN295WTd0M1JWSENOUVRmbnBObVVYQTFqaF9VSldhbjV5c0NQTW9CVlgxQVJkNzdZRTFCQ3RVaDhSYnNHTnZpeWxBQlJaRDRXUGttNjZ6Qk5MbUxwci11a0NoUDdvVmdzTjNfaWpGR0hvWEk2REVDcVBHTkdXUVdfQzhJeEFiY0lzYVpPbE9zUjlmOGxtbFBlbmVXTVlFMXpxcU42TTNGVWFaOGo5SVBFNUNiekhsNTl6ZU5XM1E?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Caracol Radio",
    "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Mindefensa desmiente a Petro sobre recursos para antidrones",
@@ -1278,6 +1375,14 @@
    "_intentado": true
   },
   {
+   "titulo": "Ejército Nacional neutralizó ataque terrorista con dron mediante tecnología antidrones en Tadó, Chocó",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHdDaWRhS2R4ZW5DcFlFNlVzb2dFQjlveFF5OEFVYnRSbjdoOHNDUE5SMUtjbWVEZEpZZk1fWWdvZ29NMWZqbG1waGZ5Xzk4Vy16cks1dmdXQm9hdEl4LVYySXpKeV9XZVdxT1N5MzdHMkMzeTladVBwcGs1ekN0QzVDU0NsQTJBbTVaaEcxVW9rMnpueDg0R3R2YlRQN2Q3M3o2WVJZYk1IMzc1S3dEMGk4Vk5VbzU0SUlTeDNIVkZyUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Ejército Nacional de Colombia",
+   "fecha": "2026-11-08T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "José Jaime Uscátegui pidió a Abelardo de la Espriella restituir condecoraciones militares al general (r) Arias Cabrales, retiradas en el Gobierno Petro",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPaXMyQkNSdXkyQUxaZmt5YmFPcFBfVDNZSG9XX1ZRZmh5bEF4Vm0wV3FXZ3M0OW5mckVpbkdRODUxWUtlSy1LTWo1UDhTbFZyVWN3STk2ZWVCQVZ1Ymp6RFJ0OVFDVm9TVEhCR184cFZva3g3VmJuVUJEeFhCTVRtT3lGQ2ZudXdISmhvYm15NGJmWFhzS1F3OElpc2FTeC1BZGlwLU5HV0VyZmxISk1ZRW0tM2JFQWZ3R0h4OC1EN2cxUEpqZGpneEpzMVVSOGxEUGd5aGhDUTIyN0VCRXFqc3F6MklCYVRMNXdZekQza3VwUGlGYWI3RHBKYnh4d2ZlLXhuNTFXQzNxQk1pVkxhZFpkNENrelB0aW9wOXJR0gG4AkFVX3lxTE5fN3AwV3VfSTJmbWU3dE5FbExmVnYzbEd4Y0FiNENPNTBRU1JxU1hIRk5SeEllLVZxWmd6MW83Vk4tXzRSR2s3aGJDNlhJNi1LelJCVUpnYnFOeFV1UXpkY0dxbFhvR3RTMDVDeVRSWVViTVVLSHEzbGtsOXhaQnIwNGhoSzFtdFFXeXZValNOb2dYdnhkcTFpc0U3djRSVFZpNEZxZUtwbkc2QTFFMnhRVnNSdDBNUTNyVG5wNDBxQ05wbjR0Q2R5Y19SZ1dhTXFfaVNNSlZRTmVHNHo2akJ6X2NmNDZrVmZyVS1XWkdjTmxRTnJXQTVDYmx4SUtVSkxqM2ZHMGFuYzZvWDFzTkhoZHlfZjlLNHROOTdWTTdsYm9PdmV0SGdibUk2M0FaLURFUy1qcU9jOA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
@@ -1290,6 +1395,22 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTlDOGtZVklCb1JqSnFlSjlVN2ZnWHRGWTlXMVMxdGk4bWlMYW9uUE96dndGZ3hGbnlPQ3dKQTM2V2tXeXB2VHpMZnZJbVRuVndqX0xkN0lIQ2JFNTZoMEMyT0JTcjJzcDliUVFwb1JrZDhPYzZZUXI4LUtlaGhXeVdPaXBrb2JwclNKV2tSa05Jc2t4ZDVjamdhOVhJRS1P0gGmAUFVX3lxTFAxMXlvT1FxVi13UERPS0o5cGpIY2hXV0ZGd0N3RlVTa25TYnBmT1czbVlSeXRnMWtpOFJIQnJpM2czMF83dU9ZajVxY2p6S21sS1l2NE1jQmVTdVllbzhHc2k4Vk5LWTFqMjl0SFZCVVZxOUlwS3V6bVdZdHphMEpJNEJOOGtoclVYZVJwZ2xadHNmQ2kxYkg0QkJmY3FxRDBzalNYeWc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Colombiano",
    "fecha": "2026-11-03T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella ordenó a la fuerza pública “recuperar la autoridad” en el Catatumbo y capturar o dar de baja a cabecillas de grupos armados",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZmF6SWJCcHNseW9La1JpTkh5MFl2eXI1cmtDUjZ1NHQ0WDRaRlE5TmJNUmVhVjU1R2xjZzhwOWxmNER3ZUJQRURpUXFsZi12SFAtbXlKNER4WG50TS1KRzg2U2ZiU29TNFA2WmRvbzZkWmh3b2RmSjZfZmhPX2NlSEk4YXZBcHMzbWQ0UXVlREtGbkhrMVppLTk2RDJsYmdMci01MnVYTXRpbGMxVUtWMnJUcHhvQ1FZOHFPZWptSmJnX19hUmJxWmNTMU9yYUNtUEJ2Y1pzX0Z0S1RKYkx5YkUyYWdqLUpzR2xNMW9xTGMyeTVEZUtGdGpvQkRGaEhBVEc3bGdYSFB1VUZFRGEw0gGqAkFVX3lxTFBPX3RRdGJvUlFMelVJaE9xNlFzSnFDLUt2bG5GV3J1R29uWlZiWlVLZ3pUR0FqdjBBVGxvZk1nUWl3WmlWdEttdVg5blk4d2ltQUg0NFZLc0tZVDRpZFlCWW5pZzBPNGpCYThOcnktWldMVkp2dE5xOXZrQXQxTGYzbjNfamNlelFHR0hwbWJ2NHd0RTA0SExMbHlndG91TnlHN2gxRHZOUkRSVDh1bmtzcjRhaXNBVG5DSTNBNGJjSUxNUHdJN3hSTldNLUxPbzUwNGMwOFdaaEc4OWo3OFN1UkNjalRKVVNvYnRBY3lsdHlFeU9Ed3RFemhKSmRnVWRVS09fMzBCNFlsUFR1OWVNODU1RlRYbHY5UHF4NUtrUEVac2JTNktJMVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-11-03T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "General Esparza, estratega de la Operación Jaque, criticó propuesta de militarizar Bogotá que habría sido apoyada por Abelardo de la Espriella: “Es una medida populista”",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUXNvMFcxQTJBTFRRclpqTTJHYXNBY3Mzb1NITUVIVWhkd0lwS3hWRFpsaWhBUDRlM0JEQ2xKM0lxWW94YjAwNWxxX0xubTRJeUhsNFRWclA0Q1I5Y1hWb0VUS19feUIxcDNRMEJuQnBCRXhSME1sc29vYmF0ZzhVUVM0Sk05bWJxWmQ0SlRkNjZVUkVWX0U3dDhxcXJWMlh6d3hlUkVfUDYxMEFJMzdQd0lDT25YOUV0WGhUOU9LTTFTLWZ4MTgzdHUyTmNmUWxaTUNfTDU1b29iMTRmMklWakFmMld2QTc5NndybHpsWld2bktUMnVVdEptbVZNdlEzQnR3dHotajVBVVBka2otQXJ2M2F4bUt0T2tEQUVfN08yLUpJTUtsbHY4SDk4cWtQaHBj0gHOAkFVX3lxTE5fQW9UUUx1OGRqZy0xU0xMY1h4Z185SEtUcFZaYnYxcndXeWRRYS01WFRzQ2tMdkY4akNBS2hmVV9tMjlsZlZ3NU0xdmdFajBwcVIwTzdEZ1RCTEhZeXROVXlwUTdYeTQ0ZFpFT09fSzlJREtBbjJLMGRHTllBdjB1U2lkMlB4REJ0WW9IUTF0S3FPOXNIbFNYdUphaWcwVGY5bFd0bHJoYW9idk1rNzFRdjE0S2ZQZU4xRXk5TGlzdXBaQWlYRWc5N1kzWUlSUkNuLXFnX2RaTEdicTIzeXdicVVqcGxVMkpEbk9YUHRrTXhGWE5ub1hfdndsZmpBWFJxLVowQ3F0eFIyOFVlaDVFWHFnN1ByWHA0WDNGRWt1OGYyNmFkallKbC00aThOOTBqVHBzTXN1WG41N2VlTWV0Z2JlVUR4SU4yWnd0Smc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-10-29T07:00:00.000Z",
    "imagen": "",
    "_intentado": true
   },
@@ -1345,6 +1466,14 @@
    "titulo": "Pacto de Valledupar: radican denuncia contra Gustavo Petro por reunión con exjefes paramilitares",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOHl5OTlXQ1hoTHJVVmNzcDZRTmMwbzJndkV4QTdNdjl4OGJnbVRlaGVLWFg5YjZjVXczbTJ1d0VvZFE2bnZ6NHBRVzVNZVVkMkhUdjlnNkVydFI5S285RGFfRjdGejQxS0x4VFQtTHBnSUxTS0NWck5IRlZ1VzYwOXZ5Nkdiel9MZlFCLW42eVU4VnYwSWFUS0c1YXM3cEVEWWRKYllSUlpTVHozREtJOXZmTEk2dERMMkY2YTJrMFRBR0pvOEVlRmZEY2Z1UWVmZmEtR1BIUzkzeG5M0gHiAUFVX3lxTE1WOG1IaWpPUmdxQmtMMDNZNFB4cENlNmMyWFhlVWdUXzh0bWEwWVAtOXJTSlV1VEZZQWJJaHZrSjdNdE9GSVZBcTlYOUZBbXRGWVE0TVpadU5yLWtoQy1mN0k3U05NRV96NTNLanREV2tXeTZRMGZZTG5FM18zV0NIUUhnN3FZUFh6b2dIX1A5bWRtamE5b2RzckFnUlRWOHRDU2VvbnJHVnZSSm5nTXRENjNuakZuUUNNNXp3a3h2M1EwYUI5bngtQVQ2emFhX1FKcDFrT1lVdGc5MkdjSzFDenc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Revista Semana",
+   "fecha": "2026-10-20T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Arauca registró una caída de 56,3% en homicidios y 71% en ataques a la fuerza pública en 70 días, según Abelardo de la Espriella",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUWV6VEhZTWlGRHRsRWdOOExPcGptS3hqNk5fWjk2cnc3Rko2YVluRnlDNlNlWGZGQ2h3c2Q3dXRKWmdrbXEySnlUdU9vS1U2elk0ZDB4MkpROVN6XzdUbmxjcUFldEItVkRuYUZtOV85bW1EblgxU1IzUV81eWptUUxnQTI2bXlwcjFDa2JkS01QR2laRjdlcmRUVjRjRGlwckZrdkhHdDZfMGs3eEY4NkRxZWRPU3FjNk05T2M2OEkxLWdhTnlzUGhTWlJqcTBfa3FqUkJBanVscG43enpLdm12Tm9qVWUzak9xOHpjOWl1aTRTdmFNb1lGS3lFd9IBmAJBVV95cUxNZmZjdHduTjZ2QllxVTRPVjJ6NWhQaVZoems5djVRTVFtUk85OUtmcUJ4U3lYRFp4SHI2Y0tQUGx6RU82ZHJfMzJLaVNnOHJiT0g2QnBFTzJkVE40Yk0zY3R1VE56VXJaNk9tTGEtcXhqc1BLRWFrSkNyTnFlZko5ekVFVnE2Mm1YWlQ2VUpUQkFlWXBnS3lwZTE3OUFwNzJKc253a3UxYlFFN2NnVFVfSG9hZWgwU01takZNeTNtVFZPOVZUN0JSMk1rdWFTVGxfVlNGSFZWaHY2WHNjVFpScHFQUTNmSjJVVG9ZTWdMTE1NcU0zLUJWUG5GNTFWTkxNazR6Y2NNalM4Y3RTckRNdEdNSVJGVTl6?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
    "fecha": "2026-10-20T07:00:00.000Z",
    "imagen": "",
    "_intentado": true
