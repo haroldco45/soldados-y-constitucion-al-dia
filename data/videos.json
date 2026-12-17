@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-17T06:41:48.922Z",
+ "actualizado": "2026-12-17T13:50:34.060Z",
  "items": [
+  {
+   "publicado": "2026-12-17T13:50:26.624Z",
+   "id": "Pceou6Hr9W0",
+   "titulo": "Más de 60 personas heridas en ataques contra civiles y la fuerza pública en Colombia",
+   "canal": "DW Español",
+   "hace": "hace 22 h",
+   "duracion": "1:03",
+   "visto": "2026-12-17T13:50:31.332Z"
+  },
   {
    "publicado": "2026-12-17T06:41:41.604Z",
    "id": "2IOsqU9-LK8",
@@ -45,6 +54,15 @@
    "hace": "hace 16 h",
    "duracion": "2:56",
    "visto": "2026-12-15T16:52:40.661Z"
+  },
+  {
+   "publicado": "2026-12-15T13:50:26.624Z",
+   "id": "wByMNW1DOx4",
+   "titulo": "🚨🔥 ¡PETRO LLAMA A LOS SOLDADOS A UNIRSE CONTRA ABELARDO! EL MENSAJE QUE SACUDE A COLOMBIA",
+   "canal": "Dorado Crítico",
+   "hace": "hace 2 días",
+   "duracion": "2:13",
+   "visto": "2026-12-17T13:50:28.048Z"
   },
   {
    "publicado": "2026-12-15T07:48:41.065Z",
@@ -173,6 +191,15 @@
    "visto": "2026-12-14T22:57:53.082Z"
   },
   {
+   "publicado": "2026-12-14T13:50:26.624Z",
+   "id": "vhEqZLnovRU",
+   "titulo": "'SOLDADOS, ÚNANSE PORQUE LOS ESTÁN MANDANDO AL MATADERO': EXPRESIDENTE PETRO",
+   "canal": "Animal Político",
+   "hace": "hace 3 días",
+   "duracion": "2:13",
+   "visto": "2026-12-17T13:50:27.397Z"
+  },
+  {
    "publicado": "2026-12-14T00:39:03.125Z",
    "id": "4y_nQtfqJkw",
    "titulo": "¡Seis militares muertos por drones bomba en Ábrego!",
@@ -243,33 +270,6 @@
    "hace": "hace 6 días",
    "duracion": "12:46",
    "visto": "2026-12-15T16:52:39.165Z"
-  },
-  {
-   "publicado": "2026-12-08T22:57:45.794Z",
-   "id": "8heiP5X_xX4",
-   "titulo": "🚨PETRO ALERTÓ DERROTA MILITAR!! EXIGIÓ RENUNCIA CÚPULA MILITAR. Perderemos 16 Batallones conAbelard0",
-   "canal": "Alejo Vergel",
-   "hace": "Transmitido hace 6 días",
-   "duracion": "22:17",
-   "visto": "2026-12-14T22:57:46.455Z"
-  },
-  {
-   "publicado": "2026-12-03T22:57:45.794Z",
-   "id": "Pu1dti4gVwg",
-   "titulo": "JEP imputó crímenes a tres integrantes de Fuerza Pública por omisión en incursiones paramilitares",
-   "canal": "Caracol Radio",
-   "hace": "hace 11 días",
-   "duracion": "9:09",
-   "visto": "2026-12-14T22:57:50.272Z"
-  },
-  {
-   "publicado": "2026-12-03T06:41:41.604Z",
-   "id": "ImKM_-lvjxA",
-   "titulo": "5 PUNTOS CLAVE PARA VETERANOS: Anuncios de la convención para militares y policías",
-   "canal": "SARGENTO  MAYORGA  VETERANO",
-   "hace": "hace 2 sem.",
-   "duracion": "7:05",
-   "visto": "2026-12-17T06:41:46.340Z"
   }
  ]
 }
