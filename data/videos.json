@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:41:52.324Z",
+ "actualizado": "2026-12-17T22:33:38.546Z",
  "items": [
   {
    "publicado": "2026-12-17T18:41:44.364Z",
@@ -99,6 +99,33 @@
    "hace": "hace 1 día",
    "duracion": "7:43",
    "visto": "2026-12-17T00:39:04.900Z"
+  },
+  {
+   "publicado": "2026-12-15T22:33:31.227Z",
+   "id": "JFWbrAMO1g8",
+   "titulo": "Abelardo llama a militares y policías retirados: este es el plan de reincorporación",
+   "canal": "Rojo Studio",
+   "hace": "hace 2 días",
+   "duracion": "14:23",
+   "visto": "2026-12-17T22:33:36.110Z"
+  },
+  {
+   "publicado": "2026-12-15T22:33:31.227Z",
+   "id": "D8ryv7dwn18",
+   "titulo": "Reservas de las Fuerzas Militares respaldaron la propuesta de reincorporación voluntaria en Colombia",
+   "canal": "CityTv",
+   "hace": "hace 2 días",
+   "duracion": "9:03",
+   "visto": "2026-12-17T22:33:36.110Z"
+  },
+  {
+   "publicado": "2026-12-15T22:33:31.227Z",
+   "id": "nwgdLAiZjpo",
+   "titulo": "De La Espriella propone REINCORPORAR a 100.000 MILITARES y POLICÍAS retirados en Colombia",
+   "canal": "Blu Radio",
+   "hace": "hace 2 días",
+   "duracion": "10:45",
+   "visto": "2026-12-17T22:33:36.110Z"
   },
   {
    "publicado": "2026-12-15T18:41:44.364Z",
@@ -243,33 +270,6 @@
    "hace": "hace 7 h",
    "duracion": "0:26",
    "visto": "2026-12-14T22:57:50.272Z"
-  },
-  {
-   "publicado": "2026-12-14T22:57:45.794Z",
-   "id": "qbzIUJfjgeQ",
-   "titulo": "🇨🇴 Colombia: ola de atentados con drones y ataques dejan soldados muertos y heridos | DNews",
-   "canal": "DNews",
-   "hace": "hace 2 h",
-   "duracion": "6:16",
-   "visto": "2026-12-14T22:57:53.082Z"
-  },
-  {
-   "publicado": "2026-12-14T22:57:45.794Z",
-   "id": "HtBLAgC-J3s",
-   "titulo": "Drones explosivos matan a seis militares en Colombia",
-   "canal": "El Tablero Militar TV",
-   "hace": "hace 10 h",
-   "duracion": "0:35",
-   "visto": "2026-12-14T22:57:53.082Z"
-  },
-  {
-   "publicado": "2026-12-14T18:41:44.364Z",
-   "id": "KL1zC58ycPk",
-   "titulo": "Por qué el Ejército de Colombia no logra frenar los drones",
-   "canal": "El Tablero Militar TV",
-   "hace": "hace 3 días",
-   "duracion": "2:41",
-   "visto": "2026-12-17T18:41:47.629Z"
   }
  ]
 }
