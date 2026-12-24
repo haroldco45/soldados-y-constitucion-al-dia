@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T06:48:30.329Z",
+ "actualizado": "2026-12-24T14:26:50.515Z",
  "items": [
   {
    "titulo": "Petro no lo vio venir: De la Espriella le da otro contundente golpe al expresidente donde menos lo pensaba",
@@ -863,6 +863,14 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUhvS2NmZGV5cHA3NlItU1JZUHNYOVRzNUFfSnhiUnpOX2JXVkMyN3hTMHBkSktjcHM1eElhTTNMV1h5WVE5RXRMOUtVZ1AtX3oxVklGaWI3d01QYWtNeUlsZEQ5a2drTmF5RktZdEprckpkUUs3MEI5SDZ2X2dlUF9IMnc0dlNWTlg2VVF6cFhsUTFDNzdZaXR1b3NpR0U?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Diario del Cauca",
    "fecha": "2026-12-07T21:06:11.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Fiscalía abre indagación contra Petro por presunto golpe de Estado",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFJtR1JCQVJzbGlqeVZUZUdENGZpT0IxdEdjLXFKa1pabjNFcEFLZmdkN2FZWEk5MHFEZU1BZEd4VG9iVmtjdEsxTG9CVm11RkpyenBPTndZTThoSG5Ba0dUS05Vdm93WU8xWlVCcnFBcEZNUW02NHlDS2lVYWc2OER6OFloSVBRbWFOQ1NEQW4xNThC?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Kienyke",
+   "fecha": "2026-12-07T21:02:26.000Z",
    "imagen": "",
    "_intentado": true
   },
@@ -1937,14 +1945,6 @@
   {
    "titulo": "Exministro Pedro Sánchez explicó por qué no se compraron antidrones durante el Gobierno Petro tras críticas de De la Espriella: “Respeté esa recomendación”",
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZUo1Vl9vZ3JjalZrTnVHOThsbEVENXR3UzlGMWpIV3d0QTJVdGtGazZldUh3bGtxeF9Zbkk3RW1Qc3ExWFM5TWFtWWxDMS1rWDZjZmIxYnY4dTVxTUgyOVlaTWZDZWhMTlFQak5VMllvX2JTV0pBR0RmdWhzSEtOZWVHek5pWEU3U0lLa3EtMGJCVk9EcjUxeGdBNFlKdXl3NE5ZU2d4ZjdOeElRb2NfTlZuWnBuQ2ExYUxkOEM1Y05SbjJFbWluY0ppZTNEZXYxdVB3U3RCdXF3OGlCVmdNR2ZlWmxqVmNSaDNPekY3TFFqSlpJQmlhNVozUWdBNVl0UDhpTHRiVGFyeE5nWVM1YVMyXzJMQ1d5UGxWQW52WlMwQ0nSAb4CQVVfeXFMTnV6ZjhxV0RiSnFzc3NNbld4ek5BcTVHSk1hT2VHb1pnVlkwcmRoWnpfWlFDaHB2dlJod2ZsZ1FaUTl4OUR6OXc3Ymw2WEI1VWVhekRNQ1dLZl8zT0w3STNGVnBoTTFrM0pYd1lOTGs5dW5adG9oMFB6WkZzek1ZT1NjdXdzbWJmSlpFMy1zUVJocnJHMFY4WTg1dnE5N0IzaGpjeUQ3c1ZhdEZxSTFlTjNZNFR4M0xxZTdvbDQ1QzhnbzVETXdvRlB5ZWRSS3c0cUxRNnh6R01veWFBWmpCelFGeFJubmtTdFJJc1BZbld4YUFZZnpfUjhhQktnOGlXaXpzeEU4UERVeklQaXpNczZDa0NhWThveUlaaXZlSHlBVmtUQnp6bUN6VnY2Q0NQRWRHSkJvMWxGX2k0TS1R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Infobae",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Abelardo de la Espriella culpó a Petro por la falta de escudos antidrones tras atentado a cantón militar en Bolívar: “Mitómano”",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaE5VcXIycDhkS1E2VHpQS29DNmhneVg4VUlOQy03ZDZUa1ljdE5Wa3RNakxaeWp5d3JaNEpNZC1wMU5YUkM3R0JmLW42SWZNNWp5Zl8zd2dRM3N0cktTSWhQZmVqR19Bckd0Z0NFb2FvWVhYeEVjem1kV2lZUDJJbndPSTVkaTR6bjNVUXVaNGNZWGpyN280Q0R3aTNsXzFtbndTcnZqbkNjLTVXUE5SRE5ocFcySWtEbng3X0xVVHNUZmlZbFkzeFpRX0s2d0l3MnJHVTVGWVZCQXY5WVhXRGZ2dUFlNnlSN3dJUGpyQ2hsVkozZTA1ZmNqamxMUdIBmAJBVV95cUxNN3p3NTJDQlBhVHpqU21uSlk0RVVVM3lOQjVnYnhheG1FWEo1UnNIa0I5VTlZd1Z6WFZ3QjhvWnFaRzNELS1HN25tOHZtdEpxY1BPWE9PREhVaDBRSzk4OW45QW5jX3V4RldfYmlBSnZ4TFd5TWxXeGVjMHFialBveTNMTlZxNmQ2RUlpNGRnRUFEUHN3NW1NS1UtX2dCYjFJTTRnejRkb3I1OF9TdTRRMFZVdlhEWDNZaU0yY3pZTEZtcjV6a3Y4TFZJQ0JzYzhrRnZGYURycldyQl9oTXVQNkt6ZUI4alQwRjNxNXdXUFFvU2x6ZklQaTU5OGFBaElkcEd0WHByY3ZVWFFHX2JVN1dudi1nQ0Y1?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-11-08T08:00:00.000Z",
    "imagen": "",
