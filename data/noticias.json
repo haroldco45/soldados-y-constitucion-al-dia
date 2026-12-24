@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T00:28:21.906Z",
+ "actualizado": "2026-12-24T06:48:30.329Z",
  "items": [
   {
    "titulo": "Petro no lo vio venir: De la Espriella le da otro contundente golpe al expresidente donde menos lo pensaba",
@@ -14,6 +14,14 @@
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeEdVeWZpbzhYX0pJX29DcnZ1a2RvNjZud0RyZnFJc0ZRZHh5WEhTN1M4VjB5SnBYTzhQMl9ad2pkZm4ySjhqS1doN0NqMXRIdXhCWWJGRlVXREpYai1ZTDNRaGxlVnhPdXcyUnpRUWNzOF9jd2szbVotTDlzc1ZPZzY1ZWxMalJHUjNXSzQycGhiUUxpV2Z5SDJKT0JuUE8zZHM0QlFZRUlLTjZKOWh6TzduUVZJcEJBM3FNX1pLVERRWXlkNzlmOFJic1ZDZnZBRFdKT0NNRlFHaG5iWl9meFpWN2NSVkN0UnZDMU40RG1hS1k?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Diario La Libertad",
    "fecha": "2026-12-23T18:45:17.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella frena la compra de drones en plena oleada de ataques en Colombia",
+   "url": "https://www.msn.com/es-es/noticias/otras/de-la-espriella-frena-la-compra-de-drones-en-plena-oleada-de-ataques-en-colombia/ar-AA2keLAR",
+   "fuente": "Mundiario on MSN",
+   "fecha": "2026-12-23T17:15:28.000Z",
    "imagen": "",
    "_intentado": true
   },
@@ -1938,14 +1946,6 @@
    "titulo": "Abelardo de la Espriella culpó a Petro por la falta de escudos antidrones tras atentado a cantón militar en Bolívar: “Mitómano”",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaE5VcXIycDhkS1E2VHpQS29DNmhneVg4VUlOQy03ZDZUa1ljdE5Wa3RNakxaeWp5d3JaNEpNZC1wMU5YUkM3R0JmLW42SWZNNWp5Zl8zd2dRM3N0cktTSWhQZmVqR19Bckd0Z0NFb2FvWVhYeEVjem1kV2lZUDJJbndPSTVkaTR6bjNVUXVaNGNZWGpyN280Q0R3aTNsXzFtbndTcnZqbkNjLTVXUE5SRE5ocFcySWtEbng3X0xVVHNUZmlZbFkzeFpRX0s2d0l3MnJHVTVGWVZCQXY5WVhXRGZ2dUFlNnlSN3dJUGpyQ2hsVkozZTA1ZmNqamxMUdIBmAJBVV95cUxNN3p3NTJDQlBhVHpqU21uSlk0RVVVM3lOQjVnYnhheG1FWEo1UnNIa0I5VTlZd1Z6WFZ3QjhvWnFaRzNELS1HN25tOHZtdEpxY1BPWE9PREhVaDBRSzk4OW45QW5jX3V4RldfYmlBSnZ4TFd5TWxXeGVjMHFialBveTNMTlZxNmQ2RUlpNGRnRUFEUHN3NW1NS1UtX2dCYjFJTTRnejRkb3I1OF9TdTRRMFZVdlhEWDNZaU0yY3pZTEZtcjV6a3Y4TFZJQ0JzYzhrRnZGYURycldyQl9oTXVQNkt6ZUI4alQwRjNxNXdXUFFvU2x6ZklQaTU5OGFBaElkcEd0WHByY3ZVWFFHX2JVN1dudi1nQ0Y1?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De la Espriella desmiente a Petro sobre el escudo antidrones y anuncia nuevas capacidades para la Fuerza Pública",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUVlieE10WDczQnRzRU9HcmhyOGNIUXVzd1ZzcHVrQWszU3d0d0hLTEtXeHNGQk16VWJfS1JoRXlnSEhtNEY5TXVwZFc3Ym9JVEg2eFk4RGZiN2tXaXpUdS15N3NBV0JCTk50T1l3UnR0bHdDRkZKTWdLbXBoNllTazdaZFBEempxbG1iV19xR1Ayb1JXMFBycnEtQ2R3MzFRZU1PSUttaXhobzQ1U1BDS2JRY0FJazAtczY0MUdVaDVwdmQtQmN6Tzg5WnrSAcwBQVVfeXFMT09UZ1NmclNCdGJUV0Z6VmV1VUc2MGxFTjZycHBVcGhGaWl6VnFQLU9SN1NuaHRtY1BYZEZzcHdZdlRnT1B1enRLeWFnaVBTcGlTdGhzUmpwdUpnUjQ5b0tHNmN0MFlXN3RQSDJDbGZBVDlxRkZKLXNva2ZybWZJdG1yV0trYk5Scm5XM1RQTHBIcnpUSEtGTHF4Rl80SEpyWmQxQ3FRZUZHZnRSQU16cFRaeFlwUXQ0Ml9Da1NwMnVJTTVlVlNZcDBvWVot?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "La FM",
    "fecha": "2026-11-08T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
