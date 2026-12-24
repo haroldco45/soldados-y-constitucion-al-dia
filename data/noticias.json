@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T14:26:50.515Z",
+ "actualizado": "2026-12-24T20:19:18.737Z",
  "items": [
   {
    "titulo": "Petro no lo vio venir: De la Espriella le da otro contundente golpe al expresidente donde menos lo pensaba",
@@ -24,6 +24,13 @@
    "fecha": "2026-12-23T17:15:28.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "MinDefensa frena comisiones al exterior de la cúpula militar del anterior Gobierno",
+   "url": "https://emisoranuevaepoca.com.co/mindefensa-frena-comisiones-exterior",
+   "fuente": "emisoranuevaepoca",
+   "fecha": "2026-12-23T16:00:00.000Z",
+   "imagen": "https://emisoranuevaepoca.com.co/documents/91616/0/ejercito1.jpg/39fef60c-9e10-5088-e348-d3828578930f?version=1.0&t=1798034472957&imagePreview=1"
   },
   {
    "titulo": "Retiran al coronel Héctor Domínguez del Ejército por contrato de drones de inteligencia",
@@ -1215,6 +1222,14 @@
    "_intentado": true
   },
   {
+   "titulo": "Iván Duque habla sobre De la Espriella y su uso de armas y prendas de las Fuerzas Militares",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGJTWnVtWnNmQVNvZmtzSU1ualZkX3dvSTMyOS1KZkhQUnlLTkpCVnlFVzBYVkg5bVI0cG5rSElXcUdicU9oSURVb3VTWUloRnY1SVQ0d3BDcnNBSkpaVV9iOUhEeEV4akxRbmRnanlfSjBaaWxvb3o4LUJxUG1UVWVWSTZQcjViMVJfM1RZNVRjSmtrNGdFQWZaN24yc1di0gGmAUFVX3lxTE1hLV9GUlMxamJCTjM1Ql93NHNic3g3QWxBZ1VjUi1mcmJFbFMyc2Vtd19YYzVaSGw1dTlsNTMxU1FHS3JlWEJubXlsR3c4bmlNYU9BWEo5QzJQclZ5cW1DUnpRSFhuVHFaaWI4VW5ydDFhRXNUT3Q4MnhVMU1PZXhnS244MXI1UnEtemQ0YnFqYTlNUmc2SjM5ZXhLWEdEUHU0MXZ4cEE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Pulzo",
+   "fecha": "2026-11-29T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "La escalada de violencia en Colombia refuerza las críticas a la estrategia militar de De la Espriella: “Las guerras no se ganan en los micrófonos”",
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPTFMyUWtuMGhKVC1wbzZJVGhhOUxvU2JOa2NwMjByNS02akl5SHo2cFBtemxqcDgxT2FFdUV2bXVJcGF6R19ib1NmaThXQnZTNmt4RklnQklKY01sOGsyNGJlR2tmMVNtaFd6N04wNDRkLUdpUmhDQzhudDJKVmphODdlRUY5NFlmODZjdE44NC1jWkh0N0cwQmdmNGhKTEN6akhxazRwcEswc0EzOWVpT3BVRFphS25YS2YtSC1WaDg3WDItbHNYUERvZTlKaWgxVVp4VDMxOTJoYlRwb09nY0l1UF9uaFAyX2pXUWlZNWRtbWFUUmFxRVdReUp6OHVPYU9jUFFlRzdZZnJPMlgxYThLN2hLRnJtNWdobkE3cnPSAbQCQVVfeXFMTktsRnFkZFhaLS1pUDB1YzRET0tTZ24wNUhzVEh5cDhQTEtrQlZlUEtTODlFa1RwM1pfRzYzMFNJcTQ5aWg4eDNLd0F3U0VhTVBFVkdjdF9pZnNZdThwZFdvNTZBX0RTUVh6cHV0Y1lMVUFPN3l3aElzWjRRM0hKSXRLQ0F1Z1ZNUTk3Z2dWeU9YYkRSUDhybHEtTHJwN2g0dkdEYUhKT011WlpvUjQ4V2k4NHI2aHdGNkZNakZqSEFsa0owanhyZFd0N2pzelVGQ2ZtcDdhcmIwNU1TWjhWUG0xWkRZcTg4LUpyZzFEdjJYdmFUZXlkS0RwY1FPUHR4RWJOdzUxYlVDWWIxeVUwSXVqUHh6bmswQ0JoRVkxYUhlRnVwTTd6ZDVhQ0xkX2Y1ZkJNS3g?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "EL PAÍS",
@@ -1930,22 +1945,6 @@
    "titulo": "Mindefensa desmiente a Petro sobre recursos para antidrones",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmJXMzVQb1hrNnN3SDVkNVBmSkF3ZXU2RENJanZ1YXpLWURZSFhYUTBQN1J2RjVWVGc2WUpCZE5zcjh0RUtqbENzMUpRLVlHMkhIandZckFoNmhKbUh4OHdpU0hyN1BpbUFXWF9ieFFGUzdXeHlFQkVBbnkzM3Zad0N0Ym51NWJJNUpHZk9fbml0Uk1JcHVwM1B2V1BJQm9xbWfSAacBQVVfeXFMTnp0VVZvWmVYQzNNNHpHNUNVOF9sdVJhazd4M3JXYVZaUHFoRUlhVVZEMlJJZ0tfaHhvSy0tcjlJZGNnVF9FbkZ1OXNfUUl5dlN3Vmw3Q2VsWlJad3hyUzRRRlU1OC1EYVc1dS1xbG9vd2xGZEJrcFVGUDlmRWNDdHJtb2g0S3Vubk5HUFlPN0N6MkhXRnFadlJmT0dCYThxeWtwczgtQnM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Canal 1 En vivo",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De La Espriella anuncia ofensiva con drones contra grupos armados y arremete contra el gobierno Petro: “¡Mentira!”",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeEIwQWVRWkZyWlJad1Fqc2ZrNFgxekxIM0syNXlvbEZGMVN2MHBsUF9vWHZSV2duak9BbjNFMW4xY3JNNmVPa1lKYl95QWtwYkp1MkNLSXpUSy1DMThCRUdCZmhTaXEzTnUzaHd4dmxUVFd3d05lV1JHLUFmcW5IdEVaRHd3YjBqTUl4bjl4TzVOU2VSbTV4bTJRUm45QTNpOERTcEpFd2l4UktsUjRVLW1VMjh4aUh2U2hJUFc5M2V0d1Rkd1QtemkyNng3d2Q1RHZNX1hWVGRuSU9pbkFQY1VIa042UTBDeTNUMQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Revista Semana",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Exministro Pedro Sánchez explicó por qué no se compraron antidrones durante el Gobierno Petro tras críticas de De la Espriella: “Respeté esa recomendación”",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZUo1Vl9vZ3JjalZrTnVHOThsbEVENXR3UzlGMWpIV3d0QTJVdGtGazZldUh3bGtxeF9Zbkk3RW1Qc3ExWFM5TWFtWWxDMS1rWDZjZmIxYnY4dTVxTUgyOVlaTWZDZWhMTlFQak5VMllvX2JTV0pBR0RmdWhzSEtOZWVHek5pWEU3U0lLa3EtMGJCVk9EcjUxeGdBNFlKdXl3NE5ZU2d4ZjdOeElRb2NfTlZuWnBuQ2ExYUxkOEM1Y05SbjJFbWluY0ppZTNEZXYxdVB3U3RCdXF3OGlCVmdNR2ZlWmxqVmNSaDNPekY3TFFqSlpJQmlhNVozUWdBNVl0UDhpTHRiVGFyeE5nWVM1YVMyXzJMQ1d5UGxWQW52WlMwQ0nSAb4CQVVfeXFMTnV6ZjhxV0RiSnFzc3NNbld4ek5BcTVHSk1hT2VHb1pnVlkwcmRoWnpfWlFDaHB2dlJod2ZsZ1FaUTl4OUR6OXc3Ymw2WEI1VWVhekRNQ1dLZl8zT0w3STNGVnBoTTFrM0pYd1lOTGs5dW5adG9oMFB6WkZzek1ZT1NjdXdzbWJmSlpFMy1zUVJocnJHMFY4WTg1dnE5N0IzaGpjeUQ3c1ZhdEZxSTFlTjNZNFR4M0xxZTdvbDQ1QzhnbzVETXdvRlB5ZWRSS3c0cUxRNnh6R01veWFBWmpCelFGeFJubmtTdFJJc1BZbld4YUFZZnpfUjhhQktnOGlXaXpzeEU4UERVeklQaXpNczZDa0NhWThveUlaaXZlSHlBVmtUQnp6bUN6VnY2Q0NQRWRHSkJvMWxGX2k0TS1R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Infobae",
    "fecha": "2026-11-08T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
