@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:28:53.001Z",
+ "actualizado": "2026-12-25T14:20:58.936Z",
  "items": [
   {
    "titulo": "Ministro de Defensa señaló al Gobierno anterior de haber sido negligente con la adquisición del Escudo Nacional Antidrones: “No dejó absolutamente nada”",
@@ -111,6 +111,13 @@
    "fuente": "Pulzo",
    "fecha": "2026-12-22T16:01:00.000Z",
    "imagen": "https://d2yoo3qu6vrk5d.cloudfront.net/images/20261223002334/de-la-espriella-confirmo-muerte-de-oscar-barreto-de-segunda-marquetalia.jpg"
+  },
+  {
+   "titulo": "Los detalles de la salida del director de adquisiciones del Ejército por contrato de drones",
+   "url": "https://www.elespectador.com/judicial/los-detalles-de-la-salida-del-director-de-adquisiciones-del-ejercito-por-contrato-de-drones/",
+   "fuente": "El Espectador",
+   "fecha": "2026-12-22T16:01:00.000Z",
+   "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/N6EP3V6NLRGNRH6YQJGUSVYWXQ.JPG?resize=1200,630"
   },
   {
    "titulo": "\"No permitiré que sean perseguidos injustamente\": De la Espriella a la Fuerza Pública",
@@ -1629,6 +1636,14 @@
    "_intentado": true
   },
   {
+   "titulo": "Comité técnico de las Fuerzas Militares recomendó aplazar compra de sistemas antidrones - El Diario",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOODdxSkpqVmp4ZEFpbmJSRlRtelM3ZVJaZXJNYUhWZUhLR3lPVDZOZTNZNkhaR25CNlQ0V2hmdi1tSGEzbXA2ZkZDUmN0SUhxeU5iSXZrNmkyMTZvUjJKdHdiTkZMR2JiX1BQSmRwd2lrMnFsY3FYenNLVVd5dHFrUWIyTTkwSTVJbElnTzI2YnpoN2lqTEdwZXFmMUtyTndUTXBPVFNKdEQzLXlwWEN2aFR5WjNZbVVtdGJXczVZSmtNQVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Diario - Noticias Pereira, Colombia y el Mundo",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "MinDefensa, Jorge Mora, denunció que el gobierno Petro “bloqueó la compra de sistemas antidrones”",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTHNyVVkyUGFBellfOGpLZmx4YXR6TTVxV1h6WjZnaFpqZ0pCdHp0bnREUm1pNkFMVmhjZVJDdFVnMkU4Z19nYk1CUWJFdUhKcURiN0Q1Nm5sNmd3dkwxdnA2VFhpNVhucUdYVkUtUHh2c0daOUl2S3dJclRGT2l6TGlsUjVvQzlpS3I5eGRwMmhQZXE5ZFhEbXhqWTBDSHlSYTEzanRTVS1rZF8xMHlnM3FELXd3RlRDaEs4R3Q3MTAxV2VCbVlncktWWFhwWjJsSnNUaGN30gHbAUFVX3lxTE8wOG90OUIzdDF3c281b1dXUHM0czNEcnpGQzFXTXJnM09ZOFU3dlktSzVlVkQ4bW95MDlEa0czUmk2M0dJNkpKUnBDajJBbTg3TlA0WWdMcE1DRnlkTkFjRDlpSm5FMHE2WWNxbktxODd5NEhPd0E5TVNLUV93YnJ2bTY5ajJUazE1Q3JjMjZUMVFsalFHU09ibXNxM2ZDVWlEd0VUYW9xSk5hS1JOdmw3Q3R5ZTZsVVRNSnZWLUxFN1hhRkU5WEI5RnUxWDlMall2NW82ZjRkQzVaMA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Revista Semana",
@@ -1928,22 +1943,6 @@
    "titulo": "Ejército colombiano prueba mallas antidrones para proteger a sus soldados de ataques con explosivos",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uMzNHd3M0eVNhcGVJbDY4RUdvS0xwcjZIZkVSZUQwTmNqVl9zaUhIR29WWFo1MDRoclk4VHgxcG9xbWt0amgwYVdQcmkxSHVGWUdiR3FwZ3ZVMkcwYTZHX1hpcHFsLWpGTFBJQThtLXVtVGs?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Chica Noticias",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Ministro de Defensa cuestiona viabilidad y gestión del proyecto Escudo Nacional Antidrones tras ataque en Santa Rosa, Bolívar",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOXI2Z2kwcGl0Z3B2S1YtRzMtR2NHTTFHbFNLTzRDUlNINkxTeFNEV2NoV24zdjNxNG5iQlZ2UWtVeTBUS0hUZGxLdURFRk16N2pkd05TS1FPTXN4d0ZLbTBWcmtSSHpkSVVSUlZ0NzVlaUdZVlJ5UlkxMHFEdnlIWFdtbXRmUnJabFFmcXgwNU5mMENuM2pMbDRpTTNucllKYWt6Y3ZKbG9GZC1PSXYyWnpEdHN0U0tGTDRkOGhIUzV3WnNrZS1CQWdRNHZpY21BOHhScHNIQkjSAd4BQVVfeXFMTkNLNm9aY1FhR3BTUFFWeVBUNEJjMVN1MGdiczk2XzRRbmZCYWJNRk9QNWtRdWtFVW1hUHVsWWVEQk9sN0hUWlVSTFNqd2RmcnlPRENoZUVTV2pBOFgwVGZ4Q3lMZ3VzeE50UmtoeXhGUnFNb1JtNmNlUEVLejJ5dVhzRUtkb0JkcE1hd3U1REFLOE5PLVZYbkNOcXh3Z0VzMzNLdUp4MHkybFZqXzhWT1VLUV9MYjRldW53ZVY1S3VkMlNpWVUxM1VNUUFzSEFJc2hyckRUOURSQXd6bm5n?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Pulzo",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "MinDefensa asegura que recibió el proyecto antidrones sin “financiación ni viabilidad técnica”",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUzZVMTFMZmVEUTVacm44R0VLazluYWExeVpNUmFtemMxMkdMUkV3UGhfQ3B3YUgtR1hyWUtTSjk1LVdETzltT0JkWWtyOUJXelBIS3RXVnhoU1RtRDZKMFRXTGZDeWxENmR2dkE1ZEVkUjVGVEdqaHh0QmN5a3VFM1pRODZQdGMtRVhpYWpSelFIX3d2ajVKWV9xQ3JLOWdVV003MEVzS01HQ01pX3FsQlpVMC14Rkw1bENjazV0UVN1cWRHYWfSAdoBQVVfeXFMTVd5MkptSEFZRFNyNko1R0RzcGxnOTJTUmlsMEkyN295WTd0M1JWSENOUVRmbnBObVVYQTFqaF9VSldhbjV5c0NQTW9CVlgxQVJkNzdZRTFCQ3RVaDhSYnNHTnZpeWxBQlJaRDRXUGttNjZ6Qk5MbUxwci11a0NoUDdvVmdzTjNfaWpGR0hvWEk2REVDcVBHTkdXUVdfQzhJeEFiY0lzYVpPbE9zUjlmOGxtbFBlbmVXTVlFMXpxcU42TTNGVWFaOGo5SVBFNUNiekhsNTl6ZU5XM1E?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Caracol Radio",
    "fecha": "2026-11-09T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
