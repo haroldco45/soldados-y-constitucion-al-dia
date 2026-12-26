@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-26T18:12:39.628Z",
+ "actualizado": "2026-12-26T21:58:13.849Z",
  "items": [
+  {
+   "titulo": "Plan antidrones del Gobierno De La Espriella sigue sin recursos pese a necesidades estimadas en $7 billones",
+   "url": "https://diariolalibertad.com/2026/12/26/plan-antidrones-del-gobierno-de-la-espriella-sigue-sin-recursos-pese-a-necesidades-estimadas-en-7-billones/",
+   "fuente": "Diario La Libertad",
+   "fecha": "2026-12-26T10:53:00.000Z",
+   "imagen": "https://diariolalibertad.com/wp-content/uploads/2026/12/drones-2.webp"
+  },
+  {
+   "titulo": "MinDefensa reconoció que la estrategia antidrones no tiene financiación suficiente",
+   "url": "https://ifmnoticias.com/seguridad/mindefensa-reconocio-que-la-estrategia-antidrones-no-tiene-financiacion-suficiente/",
+   "fuente": "ifmnoticias",
+   "fecha": "2026-12-26T10:05:00.000Z",
+   "imagen": "https://storage.googleapis.com/ifmnoticias-media/articles/covers/mindefensa-reconocio-que-la-estrategia-antidrones-no-tiene-financiacion-suficiente-1798308338136.webp"
+  },
   {
    "titulo": "Gobierno De La Espriella reconoce que su nuevo plan antidrones sigue sin financiación",
    "url": "https://caracol.com.co/2026/12/26/gobierno-de-la-espriella-reconoce-que-su-nuevo-plan-antidrones-sigue-sin-financiacion/",
@@ -1925,22 +1939,6 @@
    "titulo": "MinDefensa, Jorge Mora, desmiente a Petro y cuenta la verdad de lo que pasó con el escudo antidrones: “Fracaso monumental”",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWGloWlNVMmhyVHJPdnBJd21LV0otd1hISlVOZ2xSNzJfeEo4RFB3aWdVREUwX2xaX2VzMlJaYWF0WXBYNXdKMVBNc3RlY3RIUDZxU2tIS24wemJ1THpVMmgtNG5WSWp6WVBrdkZ5RVZuWHBBa29tOXhlVUxSVnMzVU1pRVB4RmZYc2hxbVY4bnNoWm1aSDhYYjBXSWVWeVNrRjcyTU1JMEloR3NGSFZTekI5VG95QkY1ZUQzeFJNWFA1Rkk5UjgwcTFJOS1Bd1FRRHlQM01Zall2M1k5WG1DNFlEZURESFFzRjd1NTBxRm9sQzlJOVFSN1ZR0gH_AUFVX3lxTFBFWC1YNm91ZkJTRTgyUVBYUy1Fd3FQVVBkNDFTdlp2VFpkYjIxUDRJMk5sWFA2eGM3eHVfYW94d0R6NGFjMVZZb2xYUjRjR2RvTEhNSnlsT3FMMm5IRVBiZEtPVkUtdUhhcFVObjZUQXd3SzZTaVNXakQzQWdiNU1sOS1JeFlqcE1BQ2ZWYzg0Q0dBUjFybVEwV1l1S3U2c0l6cTBzdkFmcWZhbzgydkM3TlBDRkFOc2xZU3AtUWc2QjNrcFVaZHA2dC03V0V5NUdBWEZzMmJWMzUyV1BjWjJtWlF0cVRqTERRYUVHelh2OTV0YVBROUM4Z3hwX0Vldw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Revista Semana",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "¿Qué pasó con el escudo ‘antidrones’? Ministro de Defensa, Jorge Eduardo Mora, asegura que el proyecto no está estructurado ni financiado",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYlBBYXUtN2tkcUhwLTdfdktobk5iTTJRVXJ4bkxEZVlfUlp2WUtVek1HeGE2c1NIQTZjX1FRT09vb2swRnRNdV9XUi1MRmdUb2UtMDcxWnV0c1lZZjFHaWMtU1BKN0ZqX1FENndQVFdoaURnNHNLLUVoY203UDF5dUYxZ2FDWWtZMlVKSW1SYlFHSDN0LWdqRFY3Sk5najFJSjJnVWpKZDhUREtlVi1PRXVrNmhQYlA1bjROZnhKWTk1S05ERkR5Y29HNUZjVnhfWTRkV1ZyLTJFY2lJTHpHWU00Wmh6aGV2T05MM0o5YTNlR2huTzlBZ1VSRUw1eWRkTVJVSHBZaXl0SEVubXc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "CAMBIO Colombia",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Ministerio de Defensa afirmó que el Escudo Nacional Antidrones era un proyecto sin recursos ni contratos: el Gobierno Petro no habría garantizado su ejecución",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUU51M2szVDd1Z1JHQTg2eTlCbmRVMFNYa0V2RDN1aTFETHpTZEVXOEczRUptWTU0QTN6WEprcjdWdTZmRlpJbUUyYTNCQ0dJX3FLYmFQUUI0bmZtLXNHdGhTOFhqQ3NpbTl0NmppY0xRMXBid3hXci05aTZrWV9ZS3AzX2N3Y214LU5Kd1JpS21uMVBrZjlyOU9SRkZITWt1S3RHMDhsVmhQdk5hd2hyME1MVGdyV2JfNXphNFQyMnZiNHhBaTVCY1NEdkNjNld1MF84UUhyTXVSQ1dMeElZejhQcVg5VGYwMXhNUktCSHNlcHg4UTdXT1l2b3ZvV0psX0UyRlc0c2tXTzRpY09MQm42MGtPYWZ4ckJtV1A3c2lpVnZ6MVVDYmxB0gHEAkFVX3lxTE9JRUVsRTR3MDZha1Y0Qlc3NEtSSGRKSjM3X0dSbEFuYkZNY2lKLWFZXzY5Ri1md0F1czdyQ2hZTFl2Z2dvMTVWdEhTY2R2NlFYVFZzUTRnNVpkRGJXTG5YQXNCeVp6ME5kMnBSek4xZVF5RjBTMGxTQVBKbk0wLUgtbDVNR1lVd2NaTFhGSHM0blduaG9hR2JoZU5ScGpmV1dtT1FoSm1fdG92cFVWZUtCVkRzMXJ1cGpibE1wNGtpTW02MEZsSFNhVXgtakFZbENhM2w4aHFaS2FneWU4b1g0MTFPUURFbVVwRVdGak1taTEzdmFTZUJHVmRqRWdyRk5XY1I2NEVQNjk0WkdhRDdYMThHX0JGdTFGUzhpNnBzdTlnVngzRTkwSEViNVc4TVNzTUc0OXJucmxIeExVSXJGcWkzOA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Infobae",
    "fecha": "2026-11-09T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
