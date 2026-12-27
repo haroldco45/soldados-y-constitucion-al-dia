@@ -1,6 +1,28 @@
 {
- "actualizado": "2026-12-27T01:38:32.570Z",
+ "actualizado": "2026-12-27T07:50:24.486Z",
  "items": [
+  {
+   "titulo": "Gobierno anterior no dejó proyecto formal llamado ‘Escudo Nacional Antidrones’, ratifica Mindefensa",
+   "url": "https://www.bluradio.com/nacion/gobierno-anterior-no-dejo-proyecto-formal-llamado-escudo-nacional-antidrones-ratifica-mindefensa-rg10",
+   "fuente": "Blu Radio",
+   "fecha": "2026-12-26T20:06:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Mindefensa responde a Caracol Radio sobre el plan antidrones, pero no aclara si tiene financiación",
+   "url": "https://caracol.com.co/2026/12/27/mindefensa-responde-a-caracol-radio-sobre-el-plan-antidrones-pero-no-aclara-si-si-hay-financiacion/",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-26T14:18:00.000Z",
+   "imagen": "https://caracol.com.co/resizer/v2/MYD2HW5UARDXPGYVYIOT6CFRSM.jpeg?auth=81afe885f1cd615cd461eacf9754d24feebea7d85c360e6bfb77e08ccbe5d8db&quality=70&width=1200&height=675&smart=true"
+  },
+  {
+   "titulo": "Las conductas opacas de los hombres del expresidente Gustavo Petro en la DNI: hay nueva denuncia por operación contra militares",
+   "url": "https://www.eltiempo.com/unidad-investigativa/las-conductas-opacas-de-los-hombres-del-expresidente-gustavo-petro-en-la-dni-hay-nueva-denuncia-por-operacion-contra-militares-3611993",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-26T12:54:00.000Z",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/26/6b2fff924bb78.png"
+  },
   {
    "titulo": "Plan antidrones del Gobierno De La Espriella sigue sin recursos pese a necesidades estimadas en $7 billones",
    "url": "https://diariolalibertad.com/2026/12/26/plan-antidrones-del-gobierno-de-la-espriella-sigue-sin-recursos-pese-a-necesidades-estimadas-en-7-billones/",
@@ -1916,30 +1938,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjQwS1kzYVpwTE9CR01jX0h6VnN5b3hFLWdHX0JKSFdQQkRfV0ozLS1FYkpRWnhfYWp0bW1WY3dDN3JBZTFVcXVZZ3ZXNFlla1oxMlBKUy1rRWhlMUEzNEU3OXNoOVVoVVBBcUFqUDZUa2U5YW5ZZEwySmIxQ2hBVjAzTlY0Q2RMMDY1UUhNczI4SzBSMlozNzJsdk9FWUFhMmVaRG1KN1hzck1rRjlxQ2FCaVNVZFV3MFYxZ3YtdlRUYnRJalBSamc3NGR6RTJRb2d1cGd3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "LA RAZÓN.CO",
    "fecha": "2026-11-09T13:26:51.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Primeros 90 días del Gobierno De la Espriella: asesinatos de militares y policías aumentaron 58 %",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVjNETmFaaFN6WGtXVzZkYWw0eFFReUFYSFpWVElldGk3N3hDQzhRX1dzVzAxY1Q2NFBxelNzakNWeG1meGxOaGUxdm0zYVR0OC1QQk1ZUWlmVnhPS1N2UUF4YUlXc3VSX0twcnZXemloWVRmajQ2a19WM0RZUk10bGU3WVEteEFWVTNTdFJhVk85Y2d0YkhnWW1sbkE5ZGNzVG4xYUlySE0wRlpITkRmaW9WT2JWMHpVUHctZFNOc0NGcHRaZXd0QtIB3AFBVV95cUxON0NHODdtSXRjb1AyVmpuSjlnYnpYbTNyUGZXdTBwM3pVdm1pcWNhcFhzU0VsTk1qNkRkMHlsVjVqSloxa1FiUElpRHd6eE1lSWpWV3FQUzQ1dE8zbzBqM3A4cE1yV3UxYWo2d1N6bUtsWTNXZ2hHMWRGS0NSaVpZbHFHY19hQ1lOajNWNFBycnpnWnEwcW9wNFp3dkpSOVk5Q0hqYzBYakszVTJEdExtNXIxYXZUYnB5cnlxWE9FNkliN1pGTkhtdkFhdnBPbnA1aFUtTzdfbkZ6VVhG?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Nueva arremetida del Gobierno de De la Espriella contra Gustavo Petro y Pedro Sánchez por Escudo Nacional Antidrones",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVNleTB4S0liSXI0V1Z3OWF6c3psNHdmYTViZWpuMkFsN1NtRktaWXZMcVFCZXNrWjJVUkUxZThoLUNFb2pnWXRTdnl6eHB6aTBJV1AteGJTUjJjSVQ4Yjl0ejRfYkZjbmszVGZudEl6MjM3UlN4NVFHcHdrVG1KTVV4bmFKMHdMbFNjcWdvSWlHUWNmRlU0Z1BkVzFTdHA5YUFxVmYxd1BIaWs5M3ZlTXh4YWNId05fNlFPYW1zM3RfQWlPeUHSAcYBQVVfeXFMTTN4LWFqOXVEdTdTNDVlQVIzZGtqeTd4bXVEemVwbnBaeDB4NU1lU3VhUUtuNnlBN0RqM1hHS20yOFV5Z01tVEs2RHoyeWtRTV9KbUpYRnYtQ2V3aGgzRWhGdV9CMkxYTC05RDVOaHVJX0ZkbE94YTlzWFMteTJ0UlRabUtVS1B0MkR6OUhETWpReW52WF9fcFo4QnNaU2xnNWU3UjRydktESEwwVTFZUnpxb2RZTXNWY0JlZjAweElxX2VmOFRB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "La FM",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "MinDefensa, Jorge Mora, desmiente a Petro y cuenta la verdad de lo que pasó con el escudo antidrones: “Fracaso monumental”",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWGloWlNVMmhyVHJPdnBJd21LV0otd1hISlVOZ2xSNzJfeEo4RFB3aWdVREUwX2xaX2VzMlJaYWF0WXBYNXdKMVBNc3RlY3RIUDZxU2tIS24wemJ1THpVMmgtNG5WSWp6WVBrdkZ5RVZuWHBBa29tOXhlVUxSVnMzVU1pRVB4RmZYc2hxbVY4bnNoWm1aSDhYYjBXSWVWeVNrRjcyTU1JMEloR3NGSFZTekI5VG95QkY1ZUQzeFJNWFA1Rkk5UjgwcTFJOS1Bd1FRRHlQM01Zall2M1k5WG1DNFlEZURESFFzRjd1NTBxRm9sQzlJOVFSN1ZR0gH_AUFVX3lxTFBFWC1YNm91ZkJTRTgyUVBYUy1Fd3FQVVBkNDFTdlp2VFpkYjIxUDRJMk5sWFA2eGM3eHVfYW94d0R6NGFjMVZZb2xYUjRjR2RvTEhNSnlsT3FMMm5IRVBiZEtPVkUtdUhhcFVObjZUQXd3SzZTaVNXakQzQWdiNU1sOS1JeFlqcE1BQ2ZWYzg0Q0dBUjFybVEwV1l1S3U2c0l6cTBzdkFmcWZhbzgydkM3TlBDRkFOc2xZU3AtUWc2QjNrcFVaZHA2dC03V0V5NUdBWEZzMmJWMzUyV1BjWjJtWlF0cVRqTERRYUVHelh2OTV0YVBROUM4Z3hwX0Vldw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Revista Semana",
-   "fecha": "2026-11-09T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
   }
