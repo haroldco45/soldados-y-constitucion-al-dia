@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:56:02.926Z",
+ "actualizado": "2026-12-28T02:53:49.991Z",
  "items": [
   {
    "titulo": "Mora revela qué encontró Petro sobre el escudo nacional antidrones",
@@ -8,6 +8,13 @@
    "fecha": "2026-12-27T18:16:04.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "\"¿Control político o manipulación?\": el ministro de Defensa responde en X al senador Escaf por los ataques con drones",
+   "url": "https://ifmnoticias.com/gobierno/control-politico-o-manipulacion-el-ministro-de-defensa-responde-en-x-al-senador-/",
+   "fuente": "ifmnoticias",
+   "fecha": "2026-12-27T15:46:00.000Z",
+   "imagen": "https://storage.googleapis.com/ifmnoticias-media/articles/ai-generated/ai-1798411693541.webp"
   },
   {
    "titulo": "Ministro de Defensa Jorge Mora aseguró que Gobierno Petro no dejó un proyecto formal de escudo antidrones en Colombia",
@@ -1587,10 +1594,11 @@
   },
   {
    "titulo": "Gobierno revela foto de cabecilla del Clan del Golfo abatido por la Fuerza Pública: esta es su identidad",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdHZBMlRTc3J5eGlOdFZfZ0ktZ1RSWEJHZTZQVUNEUHVfRGYwbGthWUc2UXFqeXU4R0lnQjd4ZXRnWVdiMElkRWs5anJ2T2ttbmRxX2ZlbXpGaHh3b3VlZkdhbEJmeGNOa0QzeTFMbnFrSXFWUjU2NXdURUJJazFsUHdDWE9kczBBSzdieElaVWZ6U2hXRHVBZ1pNa1lkU2xjT2NncExBeFNSNl9ncEZwTFlScVdGRjk3Z1JSTG1paV9BUlFnVTFaU3lKRE5qU0pnUzJ2bDdJSlhxX0pMNWhrUXhoUlRWYWotYmfSAe8BQVVfeXFMT212UkpLOGpoV2x2SXN6c2FFTkZUcTJtTEJGRWJHWGFaTUJWWTJZc3lidktuWWI1NzhKVnR6TElaXzExTG1jNzlXc1dCa0dqNXc3TnlOemZSZWxTR2ZpUlBXYUxHRFk4SEJJWHVqenBnRE5wRVFMZ1p1dHdQZWpxazFWWlA2eGhadDc1UVQwaDhOWmUxSG9BZEhTd2hTbzVDYmVxd3Z2TWdtNjRyX0pLT3Q2TFRjcURSZ3ZDd2xHdURDZkVGaHFmVkg3c0VwcG8wTjZOZzJzYjZqWkpycm96ZVllX2VScXhvRmpvUUVJVDg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdHZBMlRTc3J5eGlOdFZfZ0ktZ1RSWEJHZTZQVUNEUHVfRGYwbGthWUc2UXFqeXU4R0lnQjd4ZXRnWVdiMElkRWs5anJ2T2ttbmRxX2ZlbXpGaHh3b3VlZkdhbEJmeGNOa0QzeTFMbnFrSXFWUjU2NXdURUJJazFsUHdDWE9kczBBSzdieElaVWZ6U2hXRHVBZ1pNa1lkU2xjT2NncExBeFNSNl9ncEZwTFlScVdGRjk3Z1JSTG1paV9BUlFnVTFaU3lKRE5qU0pnUzJ2bDdJSlhxX0pMNWhrUXhoUlRWYWotYmfSAe8BQVVfeXFMT212UkpLOGpoV2x2SXN6c2FFTkZUcTJtTEJGRWJHWGFaTUJWWTJZc3lidktuWWI1NzhKVnR6TElaXzExTG1jNzlXc1dCa0dqNXc3TnlOemZSZWxTR2ZpUlBXYUxHRFk4SEJJWHVqenBnRE5wRVFMZ1p1dHdQZWpxazFWWlA2eGhadDc1UVQwaDhOWmUxSG9BZEhTd2hTbzVDYmVxd3Z2TWdtNjRyX0pLT3Q2TFRjcURSZ3ZDd2xHdURDZkVGaHFmVkg3c0VwcG8wTjZOZzJzYjZqWkpycm96ZVllX2VScXhvRmpvUUVJVDg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Revista Semana",
    "fecha": "2026-11-20T08:00:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ministro de Defensa negó que Petro dejara financiado el plan antidrones: lo acusó de desinformar sobre recursos, contratos y autonomía de la fuerza pública",
@@ -1916,14 +1924,6 @@
    "titulo": "La polémica entre gobiernos De la Espriella y Petro por ausencia “Escudo Antidrones”",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXVzQlF5Y3lWTHRfY3czUDg2VC05WDA0NzBfNGNnY2hvRlpnREdyeHY3OF8tR3pZRWJJMkZxd0NPbHkyRE8zMlczcG9aVW9FOWFMMTRyT0h1SXl0S0ZvX3dhU2g5LTNKQmhSUVZyYlM0bm9DT2N1NFlWNW1JRUpLOVJtMDZNUU9Hb0J2OHlSaG81ZWZseDB3bElCZ1RlVHVzYkZubjJSSGlwTnp6VE5JUWpOckZTLTVwbnp6ajhB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Nuevo Siglo",
-   "fecha": "2026-11-13T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Ejército incauta sofisticado escudo antidrones al ELN en Tibú, Catatumbo",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmRUSjFxdF83djlaa2pSSWNvY2tQQXYzbVY1elVqclM3MXFMc2hDRWMtYVR2bWc4NkFPazN6WGx5Q3hEMWUyZFAxbmVEQXVEVjRxcU9qU0ZaSDlEejhQWnlDeUMxTlo3LW91bmVnOHh6aG9uYm9EZ0lzYklBX1gtMzFqak1MdUd4OFFYRzU1WHV5VF94aUx5T0VBTEhENTTSAZ8BQVVfeXFMUElLS0dUbEZnbmxLN0REV3BqUlhWVFp6dlp0UUttdDBMMFBtNExOMXNEb1prSWZqTjFBcFFOWnNFUmloNmlEYkl6Wk1ScXdLSU5PcTFfcVFBakdfT1BVYWVEU08wZjlWbVFhV1hId3l1anVtQi1fQmhrOGJCbWZmN2pfSFlscklCR3l5bHJXemtTR3BTNzlpSWltNGRwZWNN?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "La FM",
    "fecha": "2026-11-13T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
