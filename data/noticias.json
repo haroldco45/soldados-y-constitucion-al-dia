@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:42:49.782Z",
+ "actualizado": "2026-12-29T04:02:16.575Z",
  "items": [
   {
    "titulo": "SIC inspecciona al Ejército por millonarios contratos de drones",
@@ -8,6 +8,34 @@
    "fecha": "2026-12-28T17:57:25.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella ordena indagar si drones usados en ataques en Colombia vienen de Cuba",
+   "url": "https://www.elpais.com.co/politica/de-la-espriella-ordena-indagar-si-drones-usados-en-ataques-en-colombia-vienen-de-cuba-2855.html",
+   "fuente": "Diario El País",
+   "fecha": "2026-12-28T17:22:00.000Z",
+   "imagen": "https://www.elpais.com.co/resizer/v2/E4LNDJDPTJB5NC2BRNBSSEFYZU.jpg?auth=f30a372c81d7aebc092b00cf7292a9fc009717e842c704f5993060e5cbe805fb&smart=true&quality=75&width=1280&height=720"
+  },
+  {
+   "titulo": "De La Espriella pidió investigar si drones criminales vienen de Cuba y Petro le respondió",
+   "url": "https://www.minuto60.com/politica/espriella-petro-chocan-origen-drones-colombia/21823",
+   "fuente": "minuto60",
+   "fecha": "2026-12-28T15:59:00.000Z",
+   "imagen": "https://d33tk5b80rpokn.cloudfront.net/images/de-la-espriella-y-petro-20261228-210359_20261228_210359_twitter.jpg"
+  },
+  {
+   "titulo": "“Mucho est...”: Petro cuestionó la hipótesis de Abelardo sobre Cuba y el origen de los drones en Colombia",
+   "url": "https://www.publimetro.co/noticias/2026/12/29/mucho-est-petro-cuestiono-la-hipotesis-de-abelardo-sobre-cuba-y-el-origen-de-los-drones-en-colombia/",
+   "fuente": "Publimetro",
+   "fecha": "2026-12-28T15:59:00.000Z",
+   "imagen": "https://www.publimetro.co/resizer/v2/4BLHPF77FBARXF6VV7HQDIGG5Y.jpg?smart=true&auth=18261341c64e46d790b939d630aa712e4a6142bbeb20e529ec9d2502d3ba4464&width=1200&height=630"
+  },
+  {
+   "titulo": "De la Espriella ordenó investigar si los drones de los grupos armados salieron de Cuba",
+   "url": "https://www.minuto30.com/de-la-espriella-ordeno-investigar-si-los-drones-de-los-grupos-armados-salieron-de-cuba/2466836/",
+   "fuente": "Minuto30",
+   "fecha": "2026-12-28T15:59:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Atención: SIC inspecciona instalaciones del Ejército por presuntas irregularidades en compra de drones y sistemas antidrones reveladas por EL TIEMPO",
@@ -46,14 +74,15 @@
    "url": "https://www.radiosantafe.com/2026/12/28/superindustria-realiza-inspeccion-al-ejercito-nacional-por-posibles-irregularidades-en-la-compra-de-drones-y-sistemas-antidrones-por-110-750-millones/",
    "fuente": "Radio Santa Fe",
    "fecha": "2026-12-28T03:57:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Estas son las razones por las que la SIC inspecciona al Ejército en contratos para compra de drones y sistemas antidrones",
    "url": "https://www.eltiempo.com/justicia/investigacion/estas-son-las-razones-por-las-que-la-sic-inspecciona-al-ejercito-en-contratos-para-compra-de-drones-y-sistemas-antidrones-3612266",
    "fuente": "El Tiempo",
    "fecha": "2026-12-28T02:35:00.000Z",
-   "imagen": ""
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2023/04/12/6437454e2916c.r_d.642-358-0.jpeg"
   },
   {
    "titulo": "Presidente Abelardo De La Espriella destacó la trayectoria del nuevo jefe de la Casa Militar",
@@ -75,7 +104,7 @@
    "url": "https://www.noticiasrcn.com/colombia/inspeccion-sic-ejercito-compra-de-drones-y-sistema-antidrones-1095746",
    "fuente": "Noticias RCN",
    "fecha": "2026-12-27T17:20:00.000Z",
-   "imagen": ""
+   "imagen": "https://imagenes.noticiasrcn.com/cms/2026/12/28131937/inspeccion-sic-ejercito-drones-antidrones.webp?w=1280"
   },
   {
    "titulo": "\"¿Control político o manipulación?\": el ministro de Defensa responde en X al senador Escaf por los ataques con drones",
@@ -1888,38 +1917,6 @@
    "titulo": "Mindefensa asegura que Gobierno Petro frenó compra de inhibidores para escudo antidrones",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1J4Q3poT1FDX1BiVGxDanNzZVVnXzB0TlY0VkZzcXAwMUJQVnFreEpoYi1keGlvdnJsTnotQU5YeWpLWmZoR3JWZzR4dzdfTjBZbU9GQW01VzJoQVZIV19xV01WX290UTdKd0pBSGRMa2hLSXFDbEdlemhtSEdzN0xoam9NSUhxcW5sVkdXREFWWVdONzBkTnduNlhyMTl3LTFTSURxd0R2YnBGZ2QtWEE2SjFsRXJNQldJU0txVkpjT2ZuemfSAdoBQVVfeXFMTUJmZDJzNzYwdG4zVEdfMXJFb1JsOUkzM3lQZDNtczluNWdLSGVzTWttR1pnV01tS04xWVNtcU9UVXZ2cDVmMWRQZlRobHUzY1JaOWRsWW53Y09fYzFCRnBLeUljTlhHMFFhQ2lON1haU3FQdnBlODdKLWM0YXMxWi1EU3FSYnZ4UkRwdGdyOFhGY3FqVlhUeGlrcFBjYTNpc1NJalNJZWV4LTJyamtyQndaaGdMWUktVU5zd0phNEZiYmZaNUN4ckpFNVhZNW9lTWYyamVIa05aUEE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Espectador",
-   "fecha": "2026-11-18T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "MinDefensa denuncia que gobierno anterior frenó compra de inhibidores antidrones",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY1dRZHRpSnlzbmFIOEtBUDNZRXBQU2o0N25GSnhTOG5fYnJGdnNEVTd6NEtjbndiaFlVYXJmX0NiQVZlOGl3aDJrbG41eHJMUmtNdHNTR3A1alF0ZG1GUjFFc29hUjM3c0lTcldxN3RqaEV2X0p5Q0loOUFJVklBbVBDeGhrc2FQVmZlQ2NWU01sUDdEc2drMXBnd09tcEt5ZmE1YWY4dVdnM0d0b2s5NGtQWm5FSkFSNTRVRTR1Skc0dGtLWXF3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Vanguardia",
-   "fecha": "2026-11-18T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Exmindefensa Pedro Sánchez negó que el Gobierno Petro frenara la adquisición de escudo antidrones",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZm0yXzBzTjJ2NnRnclhVNUlCXzljWmZMamV1Uk51NkphamdtclE5ZkFqUEk3UGprTlRmdDJiZjhsTE1CLUowd25OZUhRVGdJeU5nQ1FpckVkY1ktZlVIRXc0Vk9yNFA4TEpRMGROV3VWb18xcVBMVW1nd1VMTXZpeHdWWGoyRHN1MTRQWTZzcXVPbUd0OGY0VUwwSnRUOGpmdDFDcUwyLWFmZy03ajVGb2VaOTVMRm5rYWR0TmFaOXJQV0NKVnJ0VlB0UVJDQ1HSAdwBQVVfeXFMUEFYbjdTWGhSLWpVX180ZkxJUVd1ZXVCa1JXU0RWVkZZTlVFNWlFZDVRTTk4cU52Zk5JWlRuNDh6aDZZYnVKVGUxZlk5aHVtWjJYZXBpUmI4NGRDWkdjek1QbGpRemZHV2VweUw2cGU5dVZqX3NaX0xQQmxlYlp0UEJuS2JCZWpRa1l5RE1kWW9XbGozTEJhaG5peWE3WXEyZ3FNRjczODl1LXRmTmxCX1gxeFQ4cXlaUmVNT1JDZzY1YWdfZVJxZGVQczhjWHFoWWZlUi10empJWlc1MA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Blu Radio",
-   "fecha": "2026-11-18T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "“Que las saquen con la fuerza pública”: Monti exige expulsar a mineras que operan en territorio catamarqueño - Diario Inforama",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOakg4Q09fTjRMRVR3WmJGUlRBbE8yd2xoMElRSDJnY0xScTNDaEI5UHppbXM5N0hOM3dMYW0wQk9TdUhuN09fMXV1R001d0pFSkI5bnNSWmNGamNwb1JFYzhuMWlEQmpkbWpYZ3pOSzhjajA4cXdxMldjZnVCa2dVMWlIN3dqdHJEa3d6THRHY3VxTy0teGMzTDdITE5KaEVtZURlYTZiWmhpWDV4Q0Fjcnd5Nnd6eXF4VmVJNlF3b1o3VkF2cVZna0xiaXRUM09nQVUtMnJkQnpNTUtzWGozcnBUNWI?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Diario Inforama - Catamarca",
-   "fecha": "2026-11-18T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Pedro Sánchez negó que el Gobierno Petro frenara la compra de sistemas antidrones: explicó por qué no se contrataron",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU1ZIS2lTa3Vvc2F4T3VaX1llUzZ5ZWZnaFNiUVAwZzNTSEE0c0diSDZxelBuNU9nN3plbmthUHlyMG9Hc285VTBjeE5xYi0wWTVCaXNsRGlYbmx4RFVucmkybWR4Sk10alFQcjNGWjRRMjMtLU4yT3k5THp1MjBiM01Lb2d1bnptbVdKWHYxai12T3otU3hWUmtxNF9hLTY0YWZqQTUwa1BITWtvLWl6cXdEZ1l1cHdEaFpMZ3ZONzVqWXV5ZHItbGZLNms1RDhtOENxcWVnSVNtN3ZZZ1E2RXdXWEJJUWxTVG5pa21QSUhGU2fSAY4CQVVfeXFMTmZ6UDIxcmFqNGhfZlNKcGtsQmlwZGd0Uk9iaHExSHNYYXctVTlTMTIwMW55RTVrbEZRSWdoMExEdUY4SEFiWTgyRXJDWmJGLXFCem5hX3B1VmR4TEZ2amM3by1zU21adHdjOXA1ckFVcndydUNFVWM4Q1RtekRiV25TRzBCa3FDVGVybENoZUFCQUZJOUdNbWFBbkxQbk1jb2VzUUM5OGhNdVRTOEU2dFNMLUlERzNndkppdjk5aGtUTkZERzM2dWlqNjBlMlJIaHRjWUV6akVuTWRhX2tESy10VDJYNUJxMzk5X0NmejhsUmVPa2kyR2VoclF2a1lENXc3TlR1SkJPXzE1WHJn?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "ELHERALDO.CO",
    "fecha": "2026-11-18T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
