@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T04:02:23.967Z",
+ "actualizado": "2026-12-29T12:43:15.375Z",
  "items": [
   {
    "publicado": "2026-12-28T21:42:49.826Z",
@@ -27,6 +27,15 @@
    "hace": "hace 5 h",
    "duracion": "7:32",
    "visto": "2026-12-28T21:43:00.454Z"
+  },
+  {
+   "publicado": "2026-12-28T12:43:08.306Z",
+   "id": "3p9QnOvZBlo",
+   "titulo": " La Fuerza Pública realizó 6 operaciones en 5 departamentos contra estructuras armadas ilegales. ",
+   "canal": "CTV Barranquilla",
+   "hace": "hace 1 día",
+   "duracion": "4:21",
+   "visto": "2026-12-29T12:43:12.746Z"
   },
   {
    "publicado": "2026-12-28T02:53:50.052Z",
@@ -63,6 +72,15 @@
    "hace": "hace 34 min",
    "duracion": "0:42",
    "visto": "2026-12-27T14:51:30.952Z"
+  },
+  {
+   "publicado": "2026-12-27T12:43:08.306Z",
+   "id": "qddeKzuPOhs",
+   "titulo": "¡Abelardo de la Espriella vuela a un Kfir y sacude el panorama militar con renovación de flota aérea",
+   "canal": "La Capital Vallenata",
+   "hace": "hace 2 días",
+   "duracion": "2:07",
+   "visto": "2026-12-29T12:43:14.060Z"
   },
   {
    "publicado": "2026-12-26T18:12:39.676Z",
@@ -252,24 +270,6 @@
    "hace": "hace 2 h",
    "duracion": "15:22",
    "visto": "2026-12-18T18:59:16.722Z"
-  },
-  {
-   "publicado": "2026-12-18T11:44:36.205Z",
-   "id": "zMph8OVYrFM",
-   "titulo": "\"¡EL 3LN NOS AT4CÓ CON DRONES!\": Así sobrevivió un soldado a la emboscada en el Catatumbo",
-   "canal": "Testigo Directo",
-   "hace": "hace 10 días",
-   "duracion": "1:43",
-   "visto": "2026-12-28T11:44:42.943Z"
-  },
-  {
-   "publicado": "2026-12-18T06:28:53.044Z",
-   "id": "iiuAcplRAn8",
-   "titulo": "Noviembre de 2026, el mes más violento para la Fuerza Pública: 23 uniformados asesinados",
-   "canal": "EL TIEMPO",
-   "hace": "hace 7 días",
-   "duracion": "1:53",
-   "visto": "2026-12-25T06:28:57.730Z"
   }
  ]
 }
