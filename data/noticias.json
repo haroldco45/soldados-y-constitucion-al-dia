@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T23:55:48.231Z",
+ "actualizado": "2027-01-01T07:06:36.911Z",
  "items": [
   {
    "titulo": "Nuevo ataque mortal contra el Ejército cierra año marcado por ataques con drones en Norte de Santander",
@@ -30,7 +30,7 @@
    "url": "https://larazon.co/gobernador-de-antioquia-pide-extender-los-antidrones-del-ejercito-al-nordeste-tras-ataque-que-mato-a-dos-militares/",
    "fuente": "LA RAZON.CO",
    "fecha": "2026-12-31T12:49:00.000Z",
-   "imagen": ""
+   "imagen": "https://larazon.co/wp-content/uploads/2025/12/Andres-Julian-Rendon.webp"
   },
   {
    "titulo": "Presidente Abelardo de la Espriella suspende compra de sistemas antidrones para priorizar seguridad de soldados en Colombia",
@@ -45,13 +45,20 @@
    "url": "https://www.elpais.com.co/judicial/seis-soldados-heridos-dejan-ataques-con-drones-explosivos-contra-el-ejercito-en-miranda-cauca-3137.html",
    "fuente": "Diario El País",
    "fecha": "2026-12-31T11:59:00.000Z",
-   "imagen": ""
+   "imagen": "https://www.elpais.com.co/resizer/v2/GZFCDHPHO5GGRAPSKD43DNKE7Q.jpg?auth=79bdbbe35b2640c8cf26576f8e5cc49888250caae63c58a9a0d514bb06dc1819&smart=true&quality=75&width=1280&height=720"
   },
   {
    "titulo": "Dos militares muertos y ocho heridos dejan nuevos ataques con explosivos contra el Ejército en Colombia",
    "url": "https://www.vanguardia.com/colombia/2026/12/31/dos-militares-muertos-y-ocho-heridos-dejan-nuevos-ataques-con-explosivos-contra-el-ejercito-en-colombia/",
    "fuente": "Vanguardia",
    "fecha": "2026-12-31T11:53:00.000Z",
+   "imagen": "https://www.vanguardia.com/resizer/v2/5PYGKQD23ZDU5CFNKBJQ75ZQYM.jpg?auth=fda8a24af81a0532206f857289c19d26afb03ccb9f5443a1ea91192eb6f08809&smart=true&width=1200&height=630&quality=70"
+  },
+  {
+   "titulo": "De la Espriella ordenó no ejecutar el contrato antidrones de 33.471 millones con Indumil",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczZJY1lKME04ejJUeVlxZjhkWXhSejgwVTBCS1Z2aXJxNjZvV2tObWRGMlpsdk1jNjlMXzBVY2daelZVUEpyc3RaR3lCTG5PbDRTZGVTR1ZiT2pJUUo1bklhMTQwRHhLRFlvMW5wbEpKa1gxWDROTFpQQlFocU9YZzVDY3d3VU9QZk9sRWtyQzB2aVpVU0xRY09MNlgwcHp2anotWERKNUg2ekNINkVYYWpZdU9QZjNMOVJhSXpqanlaTW5EeGNfQVZtWThwTEgzODZEVXNwdnZCZE9BUEM3cFhCYWd2dw?oc=5",
+   "fuente": "CAMBIO Colombia",
+   "fecha": "2026-12-31T11:50:14.000Z",
    "imagen": ""
   },
   {
@@ -137,6 +144,13 @@
    "fuente": "minuto60",
    "fecha": "2026-12-31T00:27:00.000Z",
    "imagen": "https://d33tk5b80rpokn.cloudfront.net/images/el-presidente-abelardo-de-la-espriella-ordeno-no-ejecutar-el-convenio-para-su-seguridad-20261231-112513_20261231_112513_twitter.jpg"
+  },
+  {
+   "titulo": "Tres soldados murieron en ataques con drones en Ocaña y Amalfi: Ejército señala al Eln",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDcwX2FjOEN1VG0wbFlEaEtIYm9odUZVX0NwSXljd3ZmZUZ1VUFMWjl3WUtqMmEyNmpBRjd6dkhCWFVFLUJlcjZSUnlpeDMwbkFFWTZlTm9ncDZyOWlBbFdxUDg4eTlDU1BObWJxVUJxbmpfYzBDVmpydjIteUcycGhCUXdPLTdPeHFtdzVWR0lOaWtRbENfZGhMaw?oc=5",
+   "fuente": "Minuto60",
+   "fecha": "2026-12-30T20:17:26.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Abelardo de la Espriella les dio 15 días a las Fuerzas Militares para desmantelar la minería ilegal en Colombia: “La autoridad está para ejercerla”",
@@ -1870,22 +1884,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSzZUQ3U4NUtqQUQwZVBSdHVRRzUwTkZTSWtXUkx3YVM2UGtEdm5ZS0VPeW9qLXp4QzloVW1PSHBsazdzcTczU0ZaQWlJNzJ3aTJ6UnVlbmlRZGt5b09rNEVlT2JYdUl4WGl1VWVvRkx1YjNhbVltNlNQRXpWanpNTk5RSTFtdVMwcktXYklKUkZ0dXJZT2hUdzFsME9zUjNsOS1kcUNVVEdueUh0UXBSTThIQmpZdElLWFc2WlFHVElmemE3UG40eFBsUlV4djd0NlZlSDhDN3Z1QkxSVHJuRFBCQW0xQ1VvcTZlR2w3bi1OamgwTmoyQjROdWxqN1Q0LWVTc2I1TWtEaEpvT2lfVm9OVEFzZ1Jn0gGzAkFVX3lxTE1Cd0d3WElpWGNnWnFiY1p5NTZuVW9ncWhMZEJjR2hic19OeE4yN1FMb29vSndPZXN2Z1JFWnYyd3M0RF9xWFpvbWUydFVmaUZ4bTZIeExlRDlkT0FLNlpmNFoyZDg1Y2gtZ29yWGt2TVJTLV9oeGcwM21fbkpacTZKQXhEVWF6Y0FNb0pHSU9tdXV2OGkxcFZxV3VUd0ZKMkJYVjFVSi1VLWlPRFZNRVo3OTRfNkI4elFnSnVQN3dybUtac09yMkl0bDBZV2h1MXA2eDVmcDRCUlJsREZBdU4zUk1KejVUTUhRWkgzY3Z3S19fclAyN2R4SHNoOWJMaFk0MDdTaWNmQy1kQXN1YlUtXzdTaEM4WGZvNWN2QVo3OWhYeDFuakt4YmFCRV9zRTRqT2M?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-12-02T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Gobierno comprará 120.000 fusiles y prepara un Conpes antidrones para la Fuerza Pública",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2VGcUZiTnkwQWFyNTFZMlZqdFhlRGxVZ2I2UUowRFhIUW9ORjE1VzlGaS1ieGxieDdFckppZU96T1MzQWdBWEZNdk03QlNFbDlGcU9jQzlLR1FsMk0yX3A4OEZqbks3RFpGa1JJT3pSdjhYaEdCbkVvcF9rNV8zUjBzcmNXcTd4OF9fb3JVQk1uNzhMYzlCUmQ2c1d4TEZ4aVYtS3pBdWhmTWZVd2szaEJubGJMTk5JYUNBRGJB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Minuto30",
-   "fecha": "2026-12-02T06:36:10.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Tras fallas del fusil Jaguar, denunciadas por La FM, MinDefensa confirma que comprarán 120 mil armas para las Fuerzas Militares",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3k1TFpDMjE5UkhIVmtFVUstOTFQZjFLQjdjeDgwbHR2QVhlQVlZbjNQcTRZd0FMTDVGZG42WTFmb0t5RnVRa09BMG5xMFYwZ3E4S1NWbkFIeDdjdnRuOUxaeFR4Qm9MMnpnYWhXUGM5WElobVJvUTdmS2JDaXdpU0E4V2psbXFqLUJQdEJ4cDd3dE56WEdZS0RnOUI5Z0ZDeWpsYWFxTUZyNkRUSHAyWEI4WTdIUGIyRnE1WmZR0gG-AUFVX3lxTE9zSlhYbkk1T3JqNnJoNDZkVEkxemdZZEJmODBFV2RtYlpJOU50X1oxQ21BX3VHVFJxaHgyVlZfMEJKYWZGZTFybGV2bDMyY2x4MDhzQU84VGtwNHZMY1FyanZCRGFvSzB1dWJSMlNHOTREbHMxaXg2bUt6RlMwR2RleURqeThpZ01ieUpQN2dLUWtFdHQtRlJobWo2UWFKLUxxQzFmM0VabHFKTFY0Zy1oRkUxWFc4ak5NeVotSWc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "La FM",
-   "fecha": "2026-12-01T22:06:17.000Z",
    "imagen": "",
    "_intentado": true
   }
