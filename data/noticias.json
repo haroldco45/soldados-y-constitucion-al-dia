@@ -1,6 +1,27 @@
 {
- "actualizado": "2027-01-01T07:06:36.911Z",
+ "actualizado": "2027-01-01T15:52:47.894Z",
  "items": [
+  {
+   "titulo": "Con carro bomba contra el Batallón García Rovira en Pamplona inicia el año en Colombia: el Ejército lo atribuye al ELN y deja civiles muertos en el primer día de 2027",
+   "url": "https://ifmnoticias.com/gobierno/carro-bomba-contra-el-batallon-garcia-rovira-en-pamplona-el-ejercito-lo-atribuye/",
+   "fuente": "ifmnoticias",
+   "fecha": "2027-01-01T07:30:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "La Guajira, lugar del primer bombardeo de 2027: Presidente De la Espriella confirmó operación militar contra el narcotráfico",
+   "url": "https://www.elpais.com.co/colombia/la-guajira-lugar-del-primer-bombardeo-de-2027-presidente-de-la-espriella-confirmo-operacion-militar-contra-el-narcotrafico-0158.html",
+   "fuente": "Diario El País",
+   "fecha": "2027-01-01T05:30:00.000Z",
+   "imagen": "https://www.elpais.com.co/resizer/v2/YGZK7FQLUVBBDACZ6UKTGPFZTM.jpg?auth=9c259d711199183e524c638eaf225283f747ed064e5ed18d611bfd979d03c3ce&smart=true&quality=75&width=1280&height=720"
+  },
+  {
+   "titulo": "Fuerzas Militares ejecutan nuevo bombardeo en La Guajira: ya son 16 las operaciones ordenadas por De la Espriella",
+   "url": "https://www.lafm.com.co/orden-publico/fuerzas-militares-bombardeo-la-guajira-abelardo-de-la-espriella-colombia-421724",
+   "fuente": "La FM",
+   "fecha": "2026-12-31T19:22:00.000Z",
+   "imagen": "https://files.lafm.com.co/media/news-images/2026/10/12/142325/fuerzas-militares-de-colombia-1200x675.png?w=1280"
+  },
   {
    "titulo": "Nuevo ataque mortal contra el Ejército cierra año marcado por ataques con drones en Norte de Santander",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEZUNnl3dkViRmNYWEQwSVRSc1UweGJLZW1ibkYybXI3RFJJT2dra2NreXlNV1pMRzBsS201WEVfSkhBNWZNNEhudHp6VURIM2NFbng3OERwc1FyemZwc2ZPRzVnaFpCS3NidnFzTFVwUVNodkJNVGc5T25oUS1IZUdfVHhaNzdlYm90aUhDU0xMNng3cHhqMk1TTlpvMUpGREhwMGhteWtIUklObUZubmxyc0lDalAxaTBV?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -56,10 +77,11 @@
   },
   {
    "titulo": "De la Espriella ordenó no ejecutar el contrato antidrones de 33.471 millones con Indumil",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczZJY1lKME04ejJUeVlxZjhkWXhSejgwVTBCS1Z2aXJxNjZvV2tObWRGMlpsdk1jNjlMXzBVY2daelZVUEpyc3RaR3lCTG5PbDRTZGVTR1ZiT2pJUUo1bklhMTQwRHhLRFlvMW5wbEpKa1gxWDROTFpQQlFocU9YZzVDY3d3VU9QZk9sRWtyQzB2aVpVU0xRY09MNlgwcHp2anotWERKNUg2ekNINkVYYWpZdU9QZjNMOVJhSXpqanlaTW5EeGNfQVZtWThwTEgzODZEVXNwdnZCZE9BUEM3cFhCYWd2dw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczZJY1lKME04ejJUeVlxZjhkWXhSejgwVTBCS1Z2aXJxNjZvV2tObWRGMlpsdk1jNjlMXzBVY2daelZVUEpyc3RaR3lCTG5PbDRTZGVTR1ZiT2pJUUo1bklhMTQwRHhLRFlvMW5wbEpKa1gxWDROTFpQQlFocU9YZzVDY3d3VU9QZk9sRWtyQzB2aVpVU0xRY09MNlgwcHp2anotWERKNUg2ekNINkVYYWpZdU9QZjNMOVJhSXpqanlaTW5EeGNfQVZtWThwTEgzODZEVXNwdnZCZE9BUEM3cFhCYWd2dw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "CAMBIO Colombia",
    "fecha": "2026-12-31T11:50:14.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De La Espriella ordena frenar compra de escudo antidrones de $33.471 millones para su seguridad",
@@ -147,10 +169,11 @@
   },
   {
    "titulo": "Tres soldados murieron en ataques con drones en Ocaña y Amalfi: Ejército señala al Eln",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDcwX2FjOEN1VG0wbFlEaEtIYm9odUZVX0NwSXljd3ZmZUZ1VUFMWjl3WUtqMmEyNmpBRjd6dkhCWFVFLUJlcjZSUnlpeDMwbkFFWTZlTm9ncDZyOWlBbFdxUDg4eTlDU1BObWJxVUJxbmpfYzBDVmpydjIteUcycGhCUXdPLTdPeHFtdzVWR0lOaWtRbENfZGhMaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDcwX2FjOEN1VG0wbFlEaEtIYm9odUZVX0NwSXljd3ZmZUZ1VUFMWjl3WUtqMmEyNmpBRjd6dkhCWFVFLUJlcjZSUnlpeDMwbkFFWTZlTm9ncDZyOWlBbFdxUDg4eTlDU1BObWJxVUJxbmpfYzBDVmpydjIteUcycGhCUXdPLTdPeHFtdzVWR0lOaWtRbENfZGhMaw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Minuto60",
    "fecha": "2026-12-30T20:17:26.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abelardo de la Espriella les dio 15 días a las Fuerzas Militares para desmantelar la minería ilegal en Colombia: “La autoridad está para ejercerla”",
@@ -1860,30 +1883,6 @@
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVUFWQ1RLZnRTSzVPX1g2NGU5alhKb3lPdzh6aEljMURfUVZGSjRTN2JuR3RpNGZnWmpCUlo0QzdNbE8zQjBld2ZtT3V4N0drbjNiejJUUnEzTlNwdHdhN0syUTZwcE4yVkFGbDZWaW9ZZ0xIekdJeXVDcEVtanhmdTNFWGZod3kxcC1WSW51Nkw2RTd4Q1lXdE9VNGYzSENKRnhVWTlubE1Jandsa1hOZXBGSllscG40cUxtcXpBLWNZZlM5NXFrZ29FMGtvUjZJUmVtNGMwU3VKSmdGWGJKNDVqLVB0Znh0clFkQ0VVOGg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "CAMBIO Colombia",
    "fecha": "2026-12-04T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Presidente Abelardo de la Espriella anuncia compra del Escudo Antidrones para reforzar defensa militar en Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeno5aS0wQ0VQZ25UX1YzdEpvRDVnSl9YLVFnY3I1amFoT2VRcVZZVXNwa3NXclVRUVNyY0MydUM1eEd0UGhXaFdrQkZHVUJIal85ZUlQdFZERG1oYUVESHRkcU5zNXAtMlRESGZwVWZISE5zemN2M2hMVzl4NENtNTc5em5MV0Z3T2hJMzN4dVV3QUZZbElhT3dKV1Npa21kd1N2X2Y3c1dQcTJ4MkhmM1pzRkQ3c202eUN4YXlMUDhNcjVVRElpY1hJTdIB0AFBVV95cUxNa29Ec2RLS2hKT1hma01JNkdIUVYtdGpMOXUzWk1NX1NoaHZvNXZmZEU3Z0YyMXFqejRmN09tYWduX3A1OW1WV1hOS000V3lIb3djN2pCSXJhMERoWTRCeGlHVUJNdDE4U2RpQXBEa0RhcjlWSzN4Y2JGbW41NUFzLVpXbjVJdzZUVGhWQmxueHA3ZmxkekNpUnRZcHUxSE50WWF1TTF2cWg1MEJkdnpOWTFVallaaU1meWZNR0pETE5BbmVzTldwemtjckF0R3gw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-04T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Gustavo Petro reaccionó a las críticas del ministro de Defensa al fusil Jaguar: “No quiere soberanía militar”",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWVkVVpSN2hQTFlvMldjc1RNTVhmZzZFcGJfQ0Fxd0tHQk9CbExsdTdlRlJoczNsRFBnajlBVFM4eW5zTkxhQzRiVmIzYVVMUmM5dng5eFdoUjBXWTRTMFZfdGJodmZoczZuSkVncy1tc3owdXB5WWhWTXJGSUc4c0lfc0l3T1prT1d2Q3kycURCZjBnbXdWa3dyWlVhcUk0ZTU0U19rcXAwNF9ndzRwYlVfeW1pdlpZQlhsbnA4MFZvWmZBbWRDcEJqQXg2elhnMVp1Tm41S1NkaFF1bXNYbU1uTG1Pd9IBgAJBVV95cUxNZ3VlMFByd2RKS09DMnRjSDBMb2FXNTAzNnY0MlJsLWliOWxmTlBjbmNPcVhRMUFGM0tXNUdETzktZGp6NWtkS0R3Y3N5SHFxVG5vN2kzWFBOaC1tb0lncXdPTW9VcWZWUkpFNVR1bEpnV1FaZTlzdHYwRlhMNHhma1pyOGo4eV9wekRpRjd4YXl6VlU1Q1BLVllranVnZGR2dUFCQzYyZXVDWjdwbW8tWHJ4WjA1QUxRQ0RPVDlha0I3UXczRzJDV2FwWXhXelJ4b01ydnRJdFlWRGtWNnNzelFpcWtfM0tianlaZ2ZVaGtiTHpvY3dMZzB4TUZpSlZO?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Petro sacó pecho por billonaria inversión que hizo su gobierno para modernizar la fuerza pública: habrían sido $13 billones",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSzZUQ3U4NUtqQUQwZVBSdHVRRzUwTkZTSWtXUkx3YVM2UGtEdm5ZS0VPeW9qLXp4QzloVW1PSHBsazdzcTczU0ZaQWlJNzJ3aTJ6UnVlbmlRZGt5b09rNEVlT2JYdUl4WGl1VWVvRkx1YjNhbVltNlNQRXpWanpNTk5RSTFtdVMwcktXYklKUkZ0dXJZT2hUdzFsME9zUjNsOS1kcUNVVEdueUh0UXBSTThIQmpZdElLWFc2WlFHVElmemE3UG40eFBsUlV4djd0NlZlSDhDN3Z1QkxSVHJuRFBCQW0xQ1VvcTZlR2w3bi1OamgwTmoyQjROdWxqN1Q0LWVTc2I1TWtEaEpvT2lfVm9OVEFzZ1Jn0gGzAkFVX3lxTE1Cd0d3WElpWGNnWnFiY1p5NTZuVW9ncWhMZEJjR2hic19OeE4yN1FMb29vSndPZXN2Z1JFWnYyd3M0RF9xWFpvbWUydFVmaUZ4bTZIeExlRDlkT0FLNlpmNFoyZDg1Y2gtZ29yWGt2TVJTLV9oeGcwM21fbkpacTZKQXhEVWF6Y0FNb0pHSU9tdXV2OGkxcFZxV3VUd0ZKMkJYVjFVSi1VLWlPRFZNRVo3OTRfNkI4elFnSnVQN3dybUtac09yMkl0bDBZV2h1MXA2eDVmcDRCUlJsREZBdU4zUk1KejVUTUhRWkgzY3Z3S19fclAyN2R4SHNoOWJMaFk0MDdTaWNmQy1kQXN1YlUtXzdTaEM4WGZvNWN2QVo3OWhYeDFuakt4YmFCRV9zRTRqT2M?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
   }
