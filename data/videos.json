@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T15:52:54.255Z",
+ "actualizado": "2027-01-01T21:51:45.358Z",
  "items": [
   {
    "publicado": "2027-01-01T15:52:47.942Z",
@@ -63,6 +63,24 @@
    "hace": "hace 1 h",
    "duracion": "9:12",
    "visto": "2026-12-30T22:32:44.233Z"
+  },
+  {
+   "publicado": "2026-12-30T21:51:38.245Z",
+   "id": "S0E2nm1E0ME",
+   "titulo": "ABELARDO ABANDONA A LA FUERZA PÚBLICA #colombia #abelardo #polémica #fuerzapública",
+   "canal": "Solo Izquierda",
+   "hace": "hace 2 días",
+   "duracion": "0:21",
+   "visto": "2027-01-01T21:51:42.434Z"
+  },
+  {
+   "publicado": "2026-12-30T21:51:38.245Z",
+   "id": "INFZ-clpR-8",
+   "titulo": "“No aceptaré excusas”: De La Espriella lanza ultimátum de 15 días a la fuerza pública",
+   "canal": "Blu Radio",
+   "hace": "hace 2 días",
+   "duracion": "10:38",
+   "visto": "2027-01-01T21:51:42.434Z"
   },
   {
    "publicado": "2026-12-30T16:37:49.255Z",
@@ -252,24 +270,6 @@
    "hace": "hace 2 días",
    "duracion": "11:18",
    "visto": "2026-12-27T07:50:28.917Z"
-  },
-  {
-   "publicado": "2026-12-25T00:10:34.963Z",
-   "id": "H0XR8XSDLG8",
-   "titulo": "¡PLOMO AL ELN EN EL CATATUMBO! Huyen del Ejército, dejan los fusiles y atacan con drones",
-   "canal": "COLOMBIA MILITAR ",
-   "hace": "hace 1 día",
-   "duracion": "8:02",
-   "visto": "2026-12-26T00:10:41.882Z"
-  },
-  {
-   "publicado": "2026-12-24T20:19:18.788Z",
-   "id": "1-yVC-9Ws8E",
-   "titulo": "¡10 DESCARGAS DE DRONES CONTRA EL BATALLÓN DE TIBÚ! EVACUARON ECOPETROL | PRENDE COLOMBIA",
-   "canal": "PRENDE COLOMBIA",
-   "hace": "hace 19 h",
-   "duracion": "0:49",
-   "visto": "2026-12-24T20:19:21.506Z"
   }
  ]
 }
