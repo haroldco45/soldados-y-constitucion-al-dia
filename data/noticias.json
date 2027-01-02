@@ -1,6 +1,13 @@
 {
- "actualizado": "2027-01-01T21:51:38.203Z",
+ "actualizado": "2027-01-02T02:16:52.236Z",
  "items": [
+  {
+   "titulo": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia",
+   "url": "https://www.lanacion.com.ar/el-mundo/un-bombardeo-del-ejercito-deja-29-muertos-de-un-grupo-ilegal-armado-en-colombia-nid01012027/",
+   "fuente": "LA NACION",
+   "fecha": "2027-01-01T15:14:00.000Z",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/edificios-danados-tras-un-ataque-de-la-guerrilla-A76UGKQEGBEF3DQYD2DMMY3TPU.JPG?auth=dcf53b055633c26930bfb67e47bdbece3b24d291d1b25dc314e738d38cc10a33&width=1200&height=800&quality=70&smart=false&focal=2532,1671"
+  },
   {
    "titulo": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano, el más letal del mandato de De La Espriella hasta la fecha",
    "url": "https://www.cope.es/actualidad/internacional/noticias/29-presuntos-paramilitares-muertos-bombardeo-gobierno-colombiano-letal-mandato-espriella-fecha-20270101_3502634.html",
@@ -1404,6 +1411,13 @@
    "_intentado": true
   },
   {
+   "titulo": "Especialistas estadounidenses en operaciones contra drones se reunirán con el ministro de Defensa colombiano: van 358 ataques en lo corrido del año",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPRWVKOGVXRTc4ZXBwNktPYnlfNDMyb0Q1TDl5Z2xNZEZaMlA4enRRRjgyU08zTk8yZlhwc3poeWZJNG81U202dnF6c1NkY2F0YVBPN2hlX0RfSHdLd203RVJNMUVJdFQ3TF9VcVNzZVhiWWUyYU1CQWhRNGwtSFBjMXJLcW9RdVZlSXZ0ZGRXN0FHR1VvSENoQkVYVlZVQnAzd1VCVVoydXE4VVplcFlwanRrWTlRdlhHMFlNNERjekpmSEtBaVFqUmt1WDhmNlhBTjlEOGxNaFFjYm9lejNfR0hqUDc5QWVSeDBVQS0weVk5anROSEJUXzZrdE9ZM0UxT3NNeWtqTE9uX2syalBSSTdqVVFKeGg3Rmw00gG2AkFVX3lxTE1BT0g2RUljRWxZemxFWExSdjJTMmh1NmM0aks2Mi12a1B4eVU4dWF4SGUzbF91MzQwNzllOGRmeDVMZExucm8wNXBxMHlkbXdjd082aGQ4anVmcUxPTzUzQ2xXWmhiUWg5a3JFVUMtOGhxaThtYUtSTnBfOWtTbUpQQlIwM1dnTjhmUTlULS04MVhVc0Jsa3JqUk9qejB0Z19ldTdxb0lpVlRtazQ2MEc5eU41M214RWRKYUdzZGVJT0NxRVJZWFkxdWZfcVRzX2tvVm82aUE0VXNPSlZITmw3Y3k2THlyVGVWYUlzU1NIdkhZZUpnZklGeFROaHRXdjg5TndwdktpYVoyaTJWUjJOTWtPSFdDZ1AxOGNGRFNJNHdzLW1ERm1GeVh0bW1NdEdQSHdzOUE?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-11T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Intento de atentado contra De la Espriella: ¿Necesita Colombia un sistema antidrones?",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGc0elZpdDhIdm1YWFA1Ump0Mlc0bnNxRC1yVVJ4cFhXb0VzY0VxMl8zRk5qWmVmVWRBSDRXRTZZMWhPa1F4ck80VGNVdW8wS2ptekFDT2Y3VU90QThnTmE0ejVMMEwxM3Q1NHU3OTMwT19YVENZUFZVeVF2MnZFQW5TTTBISDJwUzhrZnRTbzFHb1RibXZjdGhnRHJ2VGo3enlmNFVxbUdNc0k4TFVVa1ZPdWZRNjh6aXV3X3kwdnJnNkJiS01iUFlIc9IBywFBVV95cUxPdXp2S29jUVpuRjRCVHB6UWRPNmJyd3ZXQW9lYWxBMXpFcnd2b2dLdUlCY2I3S1hndHptb0pETmJjNHJ2S1pGNUY5YlZsUHN2V1pnNTlTZG9JWUY1TkpWSzN3Q2dlR0UtOG1yRUROTU91dllZXzNVN1l1VUZOOFJIUmJsVzNpbEtucllGcFhRbDVzT29DZDNTM1F6bjgyWW9aUHViN2NSajlmN2RMSlBhWFdDcTY4N2xjWGJMNUljZDhQMTM5Vy15cUhFZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "NTN24",
@@ -1484,6 +1498,14 @@
    "fuente": "El Norte",
    "fecha": "2026-12-09T09:04:00.000Z",
    "imagen": "https://elnorte.com.co/wp-content/uploads/2026/12/unnamed-6.jpg"
+  },
+  {
+   "titulo": "Ministro de Defensa aclaró si Colombia tendrá bases militares estadounidenses: “Un triple A, que es asistencia, asesoramiento y acompañamiento”",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOejczVFRkLUpXdTA1ZHBfZkY0RlpoLVFMZUJiSHAwcS0tQWdrcmR0SWFaSFBkMEJxbExqbFZYbGZLaHpZanpkTGwza1dvMjBrcU1fLU1nY2pxdkJ1RnFJdEVha3BQWkRVLV9YS1o3ZmpIUDNDb01xUm1WVVh4cEZ1UUFWdmlnT0YyMDFWTklnLXBsaXBwSFJQM1ZiblA4ekZYUmpUdTAxcng3RE1HY2doSEQ0Z2tpOFhLUFBjeDBlOHdKTW5xd3N6dGVrWUdFUlJyQ0tNYVBzWWxUdW5oMHowa0FyR2RRZzBTMUg3VEs0cExKbjQyeFpiekNWNF8yZ3pjaHhUTEVMX0NKRW9NVHZsadIBqwJBVV95cUxPTU90dUYwTnlQai1YX0Q4RWhiYm45bEJmZkh0ejNEeTYzTzhNc3FhZ0Z0bGNYQTRpTXgwdFBEUkZlZnU5eDZPSHo5dVlWMUZFMkpOb1F4Nmxjc01oVm56a3lOb1JkQS10ZTRhR0MyQl9xUjJvUkVnWmFqd1NzWUpkOXJwMWdtdm5HeXg2dWtDckdXOC1lYUwtemFwYXc2TzVPdWNrV2hkelAwTzhfMU5xZ2RNTmZ6VHd3SllrS295Q2kxUTVoSTBlWlF4UXo0SmdIbDg5VVJxVHFXTTFoUTF4alV1Q0E3ZHFyUm8ycHBFOS12Ym5wUjVIUXc4RjdvTTBrdUJYTm4yVTQ2aDhOaGl6TVJXRFZhTU4tVjlxOGRBSzlzMHNPT0ZCdFFIQQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-12-09T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Petro y el ministro Jorge Mora chocan por las cifras de militares muertos con De La Espriella",
@@ -1858,30 +1880,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMEROdnlEV0E0ZDlNTWsyR1dvSjZTNm1ZMjlRckNmeVdOU2lHYmxpMWpCeEswcFhhNlpQZDRCdEFFcmtULUphUGhuY3F0N1ZKOFBEYWpKVFk3S19hTVdLbFp3Uk1aeVhNUUFwSWdScE0yZFhoU1FqeVVGcXQ5SU9jRUFXZU9BZlNyWm9KTFA1dnZzMVhGN01XWFE0Vm9neG5NZDBHRWpIN0JmMWF2SUxXNXlxaVdJbFc3ZEt6R3JHYnBlV3lITGQ0eFktbG5XZzVrbUMxNjFPSUtfZ9IB4gFBVV95cUxQdFVSNEFfUUtEWXpzcmxkTHJWalhJNWNNWUdDbkRtNS1XRG9aXzJxUUNlZFhLbWtDNjRXeTJtRGpSTWFOTldHZ1FpRU1oeVpSUjV3bTNzbUg5NUdBM2dsMGNGT1k3ek9YbzNUQkpTcFpQSXpIZktXYUF5SGxoYXJOQUppWGlZUTRYaVdrUTk5dU1QQ1VscTB1bUxQX0c0QzBucjdidFpocGNqajdQMlpjMGdiZVEtc3NWbHVGRy1xS0RETXhhTzNKNWpqYnpvdkR3aUJ3aEdxY3luTUpfejVMaGR3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "viveelmeta.com",
    "fecha": "2026-12-04T14:14:35.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "El 40% de las bases militares no tiene defensa antidrones: De la Espriella dice que buscará “el presupuesto que no tenemos” | El Colombiano",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUk04S21oNEUtSHF4aExadHlLMVRwbHdZZE4zY3R6eWNuY0hjOEZ2TnhrZl9XcVVPUmZtblA5UWhxZDlaMzhveXlnVXMwV1FDV1pNSG5fMUFjQkJxX1U3UjQtd2JMWFFpdzlhd2padEg0a0tLV0xHSFJPSlkzbWQyZ3cwajJSeW9GWnZETFM2aE04VTM1UHFvVFFaQmxIaU1rOUtYbDA4LWlYWEZkU2JxOFcwemUxSlpKMFRwclJR0gHDAUFVX3lxTE95eEFYRTBaeHU2N2RYczdENGNMR1k5dk9Ib0pqRzN1UThkY213TTZCdUMyVVRtQmc4NnVXSXFYVnV1SzdZeXh1TERXbXpBWVFEREpLbko0SGpRenhpTWMxMW1oMllQVkd6c0JEajhvMnZTTTB2VlViWEt6Y2ljZDNPSUdOWXZncEdRTmN3V0FJRi1mT0QzS1BEclp3X2U0SXdnOGdjZk5rY0JoWkd1bTV5QmxzeVprTzJ5YnZGcGNCblprZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "El Colombiano",
-   "fecha": "2026-12-04T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De La Espriella anticipa recursos para Escudo Antidrones, a pesar de situación fiscal del país",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR3l5dFJCMWYzNjBRcE5jNkVVd0t4cFpyYUZpS2tGMVJtY3U4Q0JZZzJtVklXamJ6dGdvQjVHR3ByZUpBX2dtbFphZFhnQi1qQ0dSZk9hOXpQMmw3TWcwMzI1OW5vb2dXVXFsQ0txUEpVVDhJbWdFWXV0TzFLSFNNUkRlUmU0UW1ueWQ5X090c3lZam9nNXloTXl0d2pqMDc4UXlDdllWc2NSbTBhcWdhOXVBZm5NUHp0M3dFNnhjWVZpQ2pXNmJJeE5B0gHeAUFVX3lxTE9RYks3NzVHM1BMYVQ4RmZsdHdWUU05bGFfQlUzNng0ZkFKRk1pemFNZEJ6cnZzMF85eUU0M1l6M2JrcklydmQyb3UtbGVWUmVUQVRBbTJuX2FsWF84SFg1QldWMXFDd3h6QWpoX2FoTi0wRENobkhpRmdPY2V1aThLMkNES3NhUUZnaGpHdWxSQmk0bjR2QUdlQWZlVF9UOGRtVFgySlU2N0Vabk1hNmxwZ1RMdTl3N2JNOFdqUnZQS29GVzZqOXBYQ0hJYTlFbGRKYm1Md2ozOVp1OHg2Zw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-04T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Estos son los oficiales que Abelardo de la Espriella ascendió: entre ellos están el comandante general de las Fuerzas Militares, el jefe del Estado Mayor Conjunto y el comandante del Ejército",
-   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPVVRzSndVMGFiQTJLaWlQSjZjejIzX3R2QkpnaGpBTVo4X3d4VUpEMFRsQ3Z6bVVZaXFpdHQ5ZGdKTk04YUhXb256VjZDNUppNGp4QW0tb1BNUWZ4VXktWU5Ka1pZb2FQX2xQV0NLeEdUdjlPb21tcUVXQjVTODhSckhjZVRLamZNZnZaOW9Za2RybXlsaFlraFF3emtCSllLZmIxWHhYZGxnWGxqZTRhTENQTEw5VEstSlJGRTlYZEtOUUpGbi0tbUlmZHQ4OVU0TWk2RzFxZ0Z5UGNwZGhQYVM5ZDRMNXpYZm9HT0NlS3ZBSW1WcXQxSXBKNmdZMEl6WWhfSE4tdjhGUWdoUFJuMnFPQXI5VWVlWHE0ZHBDdDM2azY3UVZfRmUxamhrMmNUTTlpV3RMLWlYM1ZNS2pkNDhMdkw0dlRvemxhbHdoZWd2YW5j0gHvAkFVX3lxTE9BSzdmUC1rQ0d1Q25RT3BPVERIcDktajlxT3BadGVVSVFyN3NqTUEzcTNJSUhsNnhMQXRlckZscmhVZUVfMU5Bc1BxVFJVTDVIajBacTlSZVBqVUFjMlNFd1pBamhjaXVnZ1lyc3hmY3RjQUdoSHptTHpMNVprMExIY0lvWU5IRGhkb1l4T1VsLWFBcUpmUTU5bmpXRXpFTUhtdS1fMHVzYndCMlVZQmZaZ3loaGhXVnNFVmRvdDIwOFRONmV3Ujd2UEVwX3FvOEJpeTM3dHZ4dkNFUjNNWWRmQms4R0dEZ3NIa1N1RTh0SWp1TDNoUWVyRmw4V2tiNU05M09QOFlHVk8zcWNoYlRNMHRfcEx2eE1VTU1qaGFqTXI0bVdwQUJ5cUZOTk9JM2xNWDI0cWVuSVp3LWR6U0RmenlXRWZFdGVoR19UTk4xWl9mcVVKeExtbWQ0ZXVqNk5LWVhKdFBrMlZWdGl6V2M?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Infobae",
-   "fecha": "2026-12-04T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
   }
