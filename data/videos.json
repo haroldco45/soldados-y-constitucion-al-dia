@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T09:16:29.865Z",
+ "actualizado": "2027-01-02T16:22:48.265Z",
  "items": [
   {
    "publicado": "2027-01-02T09:16:23.120Z",
@@ -54,6 +54,15 @@
    "hace": "hace 3 h",
    "duracion": "0:18",
    "visto": "2026-12-31T18:51:59.375Z"
+  },
+  {
+   "publicado": "2026-12-31T16:22:40.741Z",
+   "id": "Dk_qyzUnBO0",
+   "titulo": "Drones del ELN matan a tres soldados en Colombia en menos de un día",
+   "canal": "Planeta Conectado",
+   "hace": "hace 2 días",
+   "duracion": "0:33",
+   "visto": "2027-01-02T16:22:48.265Z"
   },
   {
    "publicado": "2026-12-31T03:08:07.756Z",
@@ -135,6 +144,15 @@
    "hace": "hace 1 h",
    "duracion": "1:13",
    "visto": "2026-12-30T16:37:56.532Z"
+  },
+  {
+   "publicado": "2026-12-30T16:22:40.741Z",
+   "id": "Q5Cy_mh545A",
+   "titulo": "💔choque entre Petro y De La Espriella por el respaldo de Colombia a la operación militar de EE. UU🔥",
+   "canal": "Marlon y Emanuel  Actualidad Noticiosa Mundial ",
+   "hace": "hace 3 días",
+   "duracion": "0:40",
+   "visto": "2027-01-02T16:22:46.837Z"
   },
   {
    "publicado": "2026-12-30T15:52:47.942Z",
@@ -252,24 +270,6 @@
    "hace": "hace 34 min",
    "duracion": "0:42",
    "visto": "2026-12-27T14:51:30.952Z"
-  },
-  {
-   "publicado": "2026-12-27T12:43:08.306Z",
-   "id": "qddeKzuPOhs",
-   "titulo": "¡Abelardo de la Espriella vuela a un Kfir y sacude el panorama militar con renovación de flota aérea",
-   "canal": "La Capital Vallenata",
-   "hace": "hace 2 días",
-   "duracion": "2:07",
-   "visto": "2026-12-29T12:43:14.060Z"
-  },
-  {
-   "publicado": "2026-12-26T18:12:39.676Z",
-   "id": "vqUZoQWiF6g",
-   "titulo": "¡BOMBAZO! Fiscalía INVESTIGA a Gustavo Petro por Presunta Instigación a Delinquir",
-   "canal": "Colombia Sin Censura TV y 2 más",
-   "hace": "hace 1 h",
-   "duracion": "29:45",
-   "visto": "2026-12-26T18:12:42.822Z"
   }
  ]
 }
